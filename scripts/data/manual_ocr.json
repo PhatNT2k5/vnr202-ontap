@@ -1,0 +1,27 @@
+{
+  "fuexam/img/vnr202-su26-fe-re.968/18.webp": {
+    "number": 18,
+    "key": ["D"],
+    "question": "Phương châm tác chiến của Quân đội nhân dân Việt Nam trong chiến dịch Điện Biên Phủ là:",
+    "options": ["Đánh nhanh, thắng nhanh", "Đánh thần tốc, táo bạo, chắc thắng", "Đánh thần tốc, táo bạo, bất ngờ", "Đánh chắc, tiến chắc"]
+  },
+  "fuexam/img/vnr202-su26-fe-re.968/20.webp": {
+    "number": 20,
+    "key": ["B"],
+    "question": "Phiên họp đầu tiên của Chính phủ Lâm thời Việt Nam Dân chủ Cộng hòa ngày 3/9/1945 xác định mấy nhiệm vụ lớn trước mắt của chính quyền cách mạng?",
+    "options": ["2", "3", "4", "5"]
+  },
+  "fuexam/img/vnr202-su26-fe-re.968/22.webp": {
+    "number": 22,
+    "key": ["A"],
+    "question": "Sau cách mạng tháng Tám năm 1945 đến năm 1954, kẻ thù chính của nhân dân Việt Nam là ai?",
+    "options": ["Pháp", "Anh", "Mĩ", "Trung quốc"]
+  },
+  "fuexam/img/vnr202-su26-fe-re.968/54.webp": {
+    "number": 54,
+    "choose": 2,
+    "key": ["C", "D"],
+    "question": "Đâu là hạn chế của Đảng khi đề ra đường lối cách mạng xã hội chủ nghĩa tại Đại hội lần thứ III (9/1960)? Chọn 2 đáp án đúng.",
+    "options": ["Chưa hoàn chỉnh đường lối chiến lược chung của cách mạng Việt Nam", "Chưa đề ra chiến lược cách mạng riêng ở 2 miền", "Chưa có dự kiến về chặng đường đầu tiên của thời kỳ quá độ lên chủ nghĩa xã hội", "Nhận thức về con đường đi lên chủ nghĩa xã hội còn giản đơn"]
+  }
+}

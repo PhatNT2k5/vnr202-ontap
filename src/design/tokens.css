@@ -1,0 +1,97 @@
+/*
+ * Every colour of the app lives here. Light = sunny voxel island,
+ * dark = the same island at night. The 3D scene reads these at runtime.
+ */
+:root {
+  color-scheme: light;
+  --canvas: #f3f6ee;
+  --canvas-grid: rgba(95, 140, 60, 0.07);
+  --surface: #ffffff;
+  --surface-2: #f6f9f2;
+  --surface-3: #ecf2e5;
+  --line: #e0e8d8;
+  --line-strong: #cfdbc3;
+  --ink: #213021;
+  --ink-soft: #526351;
+  --ink-faint: #6b7a69;
+
+  --grass-top: #8cc63f;
+  --grass-side: #6aa834;
+  --grass-deep: #4e8a2a;
+  --dirt: #8b5a3c;
+  --dirt-deep: #6d4229;
+  --road: #d6cfbf;
+  --water: #9fd6ea;
+  --sign: #f6c343;
+  --sign-deep: #d9a21c;
+  --roof: #e8613c;
+
+  --accent-from: #8cc63f;
+  --accent-to: #5aa332;
+  --accent-side: #3f7f22;
+  --accent-ink: #2f6a17;
+  --on-accent: #10260a;
+
+  --good: #2f7a1f;
+  --good-bg: #e5f4da;
+  --good-line: #a8d58a;
+  --bad: #b8361f;
+  --bad-bg: #fde8e3;
+  --bad-line: #f1b3a5;
+  --warn: #8a5a00;
+  --warn-bg: #fff3cf;
+  --warn-line: #f2d27a;
+  --info: #1d5f86;
+  --info-bg: #e2f2fa;
+
+  --shadow-block: 0 4px 0 var(--line-strong);
+  --shadow-float: 0 14px 30px -12px rgba(40, 70, 25, 0.25);
+  --focus: #1d5f86;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #0e140e;
+  --canvas-grid: rgba(140, 198, 63, 0.06);
+  --surface: #161f16;
+  --surface-2: #1c271b;
+  --surface-3: #243223;
+  --line: #2a3a29;
+  --line-strong: #344833;
+  --ink: #e9f1e4;
+  --ink-soft: #b2c2ad;
+  --ink-faint: #93a48f;
+
+  --grass-top: #7bb53a;
+  --grass-side: #5a952d;
+  --grass-deep: #3e7422;
+  --dirt: #6b4630;
+  --dirt-deep: #4e301f;
+  --road: #5b574d;
+  --water: #3b7f9c;
+  --sign: #f2bd3a;
+  --sign-deep: #c9951a;
+  --roof: #d4553a;
+
+  --accent-from: #9bd451;
+  --accent-to: #6cb63c;
+  --accent-side: #3f7f22;
+  --accent-ink: #a7dd6a;
+  --on-accent: #0c1f06;
+
+  --good: #8fd86a;
+  --good-bg: #1d3317;
+  --good-line: #3f6e2b;
+  --bad: #ff9a85;
+  --bad-bg: #3a1b15;
+  --bad-line: #7a3a2c;
+  --warn: #f5cd6a;
+  --warn-bg: #352a10;
+  --warn-line: #6f5718;
+  --info: #8fcdf0;
+  --info-bg: #13293a;
+
+  --shadow-block: 0 4px 0 #0a0f0a;
+  --shadow-float: 0 18px 36px -14px rgba(0, 0, 0, 0.6);
+  --focus: #8fcdf0;
+}

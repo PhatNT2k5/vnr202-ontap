@@ -1,0 +1,178 @@
+@import 'tailwindcss';
+@import './fonts.css';
+@import './tokens.css';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme {
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-grass: var(--grass-top);
+  --color-grass-side: var(--grass-side);
+  --color-grass-deep: var(--grass-deep);
+  --color-dirt: var(--dirt);
+  --color-sign: var(--sign);
+  --color-sign-deep: var(--sign-deep);
+  --color-water: var(--water);
+  --color-roof: var(--roof);
+  --color-accent: var(--accent-to);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-good: var(--good);
+  --color-good-bg: var(--good-bg);
+  --color-good-line: var(--good-line);
+  --color-bad: var(--bad);
+  --color-bad-bg: var(--bad-bg);
+  --color-bad-line: var(--bad-line);
+  --color-warn: var(--warn);
+  --color-warn-bg: var(--warn-bg);
+  --color-warn-line: var(--warn-line);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+}
+
+@layer base {
+  html {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    min-height: 100dvh;
+    /* Isometric lattice, the ground plane of the whole app. */
+    background-image:
+      linear-gradient(30deg, var(--canvas-grid) 1px, transparent 1px),
+      linear-gradient(150deg, var(--canvas-grid) 1px, transparent 1px);
+    background-size: 56px 32px;
+    background-attachment: fixed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--grass-top) 45%, transparent);
+  }
+}
+
+@layer components {
+  .voxel-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+    user-select: none;
+  }
+  .voxel-btn:active:not(:disabled) {
+    transform: translateY(3px);
+  }
+  .voxel-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+  .voxel-primary {
+    color: var(--on-accent);
+    background: linear-gradient(180deg, var(--accent-from), var(--accent-to));
+    box-shadow: 0 5px 0 var(--accent-side), 0 10px 18px -8px rgba(40, 90, 20, 0.45);
+  }
+  .voxel-primary:active:not(:disabled) {
+    box-shadow: 0 2px 0 var(--accent-side);
+  }
+  .voxel-primary:hover:not(:disabled) {
+    filter: brightness(1.04);
+  }
+  .voxel-sign {
+    color: #2b2000;
+    background: var(--sign);
+    box-shadow: 0 5px 0 var(--sign-deep);
+  }
+  .voxel-sign:active:not(:disabled) {
+    box-shadow: 0 2px 0 var(--sign-deep);
+  }
+  .voxel-ghost {
+    color: var(--ink);
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    box-shadow: 0 4px 0 var(--line-strong);
+  }
+  .voxel-ghost:hover:not(:disabled) {
+    background: var(--surface-2);
+  }
+  .voxel-ghost:active:not(:disabled) {
+    box-shadow: 0 1px 0 var(--line-strong);
+  }
+  .voxel-danger {
+    color: #fff;
+    background: #c2412d;
+    box-shadow: 0 5px 0 #8a2a1a;
+  }
+  .voxel-danger:active:not(:disabled) {
+    box-shadow: 0 2px 0 #8a2a1a;
+  }
+
+  .block-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow-block);
+  }
+
+  /* Little isometric cube used as a bullet / icon base. */
+  .iso-cube {
+    width: 18px;
+    height: 18px;
+    position: relative;
+    flex: none;
+  }
+  .iso-cube::before,
+  .iso-cube::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .iso-cube::before {
+    background: var(--cube-top, var(--grass-top));
+    clip-path: polygon(50% 0, 100% 25%, 50% 50%, 0 25%);
+  }
+  .iso-cube::after {
+    background:
+      linear-gradient(90deg, var(--cube-left, var(--grass-side)) 50%, var(--cube-right, var(--dirt)) 50%);
+    clip-path: polygon(0 25%, 50% 50%, 100% 25%, 100% 75%, 50% 100%, 0 75%);
+  }
+
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,10 @@
+node_modules
+dist
+.cache
+dev-dist
+.vercel
+.env*
+*.local
+.claude
+*.pdf
+__pycache__

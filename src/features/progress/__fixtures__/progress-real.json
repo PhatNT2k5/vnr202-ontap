@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "q1a2b3c4": { "attempts": 3, "correct": 2, "lastCorrect": true, "lastAt": 1765500000000 },
+    "q9f8e7d6": { "attempts": 1, "correct": 0, "lastCorrect": false, "lastAt": 1765510000000 }
+  },
+  "wrong": ["q9f8e7d6"],
+  "sessions": [
+    { "id": "s-1", "mode": "exam", "label": "SU26 FE C2 · Phần 1", "examId": "su26-fe-c2", "part": 1, "total": 20, "correct": 17, "answered": 20, "durationSec": 410, "finishedAt": 1765510000000 }
+  ],
+  "active": {
+    "mock": { "key": "mock", "mode": "mock", "label": "Thi thử", "questionIds": ["q1a2b3c4", "q9f8e7d6"], "answers": { "q1a2b3c4": ["A"] }, "index": 1, "startedAt": 1765520000000, "deadline": 1765523600000, "finished": false }
+  },
+  "retry": ["q9f8e7d6"],
+  "seenMilestones": [1],
+  "futureFeature": { "enabled": true, "list": [1, 2, 3] }
+}
