@@ -18,6 +18,7 @@ export function setSoundEnabled(on: boolean): void {
   settings = { sfx: on }
   writeJson('sound', settings)
   listeners.forEach((fn) => fn())
+  if (on) play('correct') // audible confirmation that sound works
 }
 
 export function subscribeSound(fn: () => void): () => void {
@@ -62,6 +63,28 @@ const PHRASES: Record<Cue, Note[]> = {
   ],
 }
 
+// Per-note gains are mixed into one bus, boosted, then limited so chords never clip.
+const MASTER_GAIN = 2.6
+const LENGTH_SCALE = 1.5
+const ATTACK = 0.006
+
+let bus: AudioNode | null = null
+
+function output(audio: AudioContext): AudioNode {
+  if (bus) return bus
+  const master = audio.createGain()
+  master.gain.value = MASTER_GAIN
+  const limiter = audio.createDynamicsCompressor()
+  limiter.threshold.value = -10
+  limiter.knee.value = 6
+  limiter.ratio.value = 12
+  limiter.attack.value = 0.002
+  limiter.release.value = 0.1
+  master.connect(limiter).connect(audio.destination)
+  bus = master
+  return bus
+}
+
 export function play(cue: Cue): void {
   if (!settings.sfx || typeof window === 'undefined') return
   const AC = window.AudioContext ?? (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
@@ -69,17 +92,23 @@ export function play(cue: Cue): void {
   try {
     ctx ??= new AC()
     if (ctx.state === 'suspended') void ctx.resume()
-    const t0 = ctx.currentTime + 0.01
-    for (const [freq, start, dur, type = 'square', gain = 0.09] of PHRASES[cue]) {
+    const out = output(ctx)
+    const t0 = ctx.currentTime + 0.02
+    for (const [freq, rawStart, rawDur, type = 'square', gain = 0.09] of PHRASES[cue]) {
+      const start = t0 + rawStart * LENGTH_SCALE
+      const dur = rawDur * LENGTH_SCALE
       const osc = ctx.createOscillator()
       const g = ctx.createGain()
       osc.type = type
       osc.frequency.value = freq
-      g.gain.setValueAtTime(gain, t0 + start)
-      g.gain.exponentialRampToValueAtTime(0.0001, t0 + start + dur)
-      osc.connect(g).connect(ctx.destination)
-      osc.start(t0 + start)
-      osc.stop(t0 + start + dur + 0.02)
+      // Short attack avoids clicks; hold briefly, then decay so each note stays audible.
+      g.gain.setValueAtTime(0.0001, start)
+      g.gain.exponentialRampToValueAtTime(gain, start + ATTACK)
+      g.gain.setValueAtTime(gain, start + dur * 0.4)
+      g.gain.exponentialRampToValueAtTime(0.0001, start + dur)
+      osc.connect(g).connect(out)
+      osc.start(start)
+      osc.stop(start + dur + 0.02)
     }
   } catch {
     /* audio is decorative; ignore failures */
