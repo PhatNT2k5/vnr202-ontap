@@ -26,63 +26,79 @@ export function subscribeSound(fn: () => void): () => void {
   return () => listeners.delete(fn)
 }
 
-type Note = [freq: number, start: number, dur: number, type?: OscillatorType, gain?: number]
+type Note = [freq: number, start: number, dur: number, gain?: number]
 
-// Square/triangle chiptune phrases, synthesised on the fly (no audio files).
+// Soft mallet tones (sine + a quiet octave partial), synthesised on the fly (no audio files).
 const PHRASES: Record<Cue, Note[]> = {
   correct: [
-    [659.25, 0, 0.08, 'square', 0.08],
-    [987.77, 0.08, 0.14, 'square', 0.08],
+    [659.25, 0, 0.35],
+    [880, 0.1, 0.5],
   ],
   wrong: [
-    [220, 0, 0.12, 'square', 0.07],
-    [164.81, 0.12, 0.2, 'square', 0.07],
+    [329.63, 0, 0.3, 0.25],
+    [261.63, 0.13, 0.45, 0.25],
   ],
   great: [
-    [523.25, 0, 0.1, 'square'],
-    [659.25, 0.1, 0.1, 'square'],
-    [783.99, 0.2, 0.1, 'square'],
-    [1046.5, 0.3, 0.32, 'square'],
-    [523.25, 0.3, 0.32, 'triangle', 0.1],
+    [523.25, 0, 0.3],
+    [659.25, 0.11, 0.3],
+    [783.99, 0.22, 0.3],
+    [1046.5, 0.33, 0.8, 0.2],
   ],
   ok: [
-    [523.25, 0, 0.12, 'triangle', 0.12],
-    [659.25, 0.12, 0.12, 'triangle', 0.12],
-    [783.99, 0.24, 0.24, 'triangle', 0.12],
+    [523.25, 0, 0.35],
+    [659.25, 0.13, 0.35],
+    [783.99, 0.26, 0.6],
   ],
   sad: [
-    [392, 0, 0.18, 'triangle', 0.12],
-    [349.23, 0.18, 0.18, 'triangle', 0.12],
-    [293.66, 0.36, 0.4, 'triangle', 0.12],
+    [392, 0, 0.4, 0.24],
+    [349.23, 0.2, 0.4, 0.24],
+    [293.66, 0.4, 0.8, 0.24],
   ],
   unlock: [
-    [783.99, 0, 0.07, 'square', 0.06],
-    [1046.5, 0.07, 0.07, 'square', 0.06],
-    [1318.5, 0.14, 0.07, 'square', 0.06],
-    [1567.98, 0.21, 0.25, 'square', 0.06],
+    [523.25, 0, 0.25, 0.2],
+    [659.25, 0.08, 0.25, 0.2],
+    [783.99, 0.16, 0.25, 0.2],
+    [1046.5, 0.24, 0.6, 0.18],
   ],
 }
 
-// Per-note gains are mixed into one bus, boosted, then limited so chords never clip.
-const MASTER_GAIN = 2.6
-const LENGTH_SCALE = 1.5
-const ATTACK = 0.006
+const DEFAULT_GAIN = 0.2
+const OVERTONE = 0.18 // octave partial level relative to the fundamental; adds body without edge
+const ATTACK = 0.012
+const LOWPASS_HZ = 2600
 
 let bus: AudioNode | null = null
 
+/** Shared output: low-pass to take the edge off, then a gentle limiter so chords never clip. */
 function output(audio: AudioContext): AudioNode {
   if (bus) return bus
-  const master = audio.createGain()
-  master.gain.value = MASTER_GAIN
+  const lowpass = audio.createBiquadFilter()
+  lowpass.type = 'lowpass'
+  lowpass.frequency.value = LOWPASS_HZ
+  lowpass.Q.value = 0.5
   const limiter = audio.createDynamicsCompressor()
-  limiter.threshold.value = -10
-  limiter.knee.value = 6
-  limiter.ratio.value = 12
-  limiter.attack.value = 0.002
-  limiter.release.value = 0.1
-  master.connect(limiter).connect(audio.destination)
-  bus = master
+  limiter.threshold.value = -12
+  limiter.knee.value = 10
+  limiter.ratio.value = 6
+  limiter.attack.value = 0.003
+  limiter.release.value = 0.15
+  lowpass.connect(limiter).connect(audio.destination)
+  bus = lowpass
   return bus
+}
+
+function tone(audio: AudioContext, out: AudioNode, freq: number, start: number, dur: number, peak: number): void {
+  const g = audio.createGain()
+  g.gain.setValueAtTime(0.0001, start)
+  g.gain.exponentialRampToValueAtTime(peak, start + ATTACK)
+  g.gain.exponentialRampToValueAtTime(0.0001, start + dur) // plucked decay, like a mallet
+  g.connect(out)
+  const osc = audio.createOscillator()
+  osc.type = 'sine'
+  osc.frequency.value = freq
+  osc.connect(g)
+  osc.start(start)
+  osc.stop(start + dur + 0.02)
 }
 
 export function play(cue: Cue): void {
@@ -94,21 +110,9 @@ export function play(cue: Cue): void {
     if (ctx.state === 'suspended') void ctx.resume()
     const out = output(ctx)
     const t0 = ctx.currentTime + 0.02
-    for (const [freq, rawStart, rawDur, type = 'square', gain = 0.09] of PHRASES[cue]) {
-      const start = t0 + rawStart * LENGTH_SCALE
-      const dur = rawDur * LENGTH_SCALE
-      const osc = ctx.createOscillator()
-      const g = ctx.createGain()
-      osc.type = type
-      osc.frequency.value = freq
-      // Short attack avoids clicks; hold briefly, then decay so each note stays audible.
-      g.gain.setValueAtTime(0.0001, start)
-      g.gain.exponentialRampToValueAtTime(gain, start + ATTACK)
-      g.gain.setValueAtTime(gain, start + dur * 0.4)
-      g.gain.exponentialRampToValueAtTime(0.0001, start + dur)
-      osc.connect(g).connect(out)
-      osc.start(start)
-      osc.stop(start + dur + 0.02)
+    for (const [freq, start, dur, gain = DEFAULT_GAIN] of PHRASES[cue]) {
+      tone(ctx, out, freq, t0 + start, dur, gain)
+      tone(ctx, out, freq * 2, t0 + start, dur * 0.5, gain * OVERTONE)
     }
   } catch {
     /* audio is decorative; ignore failures */
