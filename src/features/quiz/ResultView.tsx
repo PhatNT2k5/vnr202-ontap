@@ -2,14 +2,24 @@ import { Clock, Image as ImageIcon, ListRestart, RotateCcw, Undo2 } from 'lucide
 import { useEffect, useRef, useState } from 'react'
 import { Button, LinkButton } from '../../design/components/Button'
 import { Card } from '../../design/components/Card'
+import { Confetti } from '../../design/components/Confetti'
 import { Pill } from '../../design/components/Pill'
+import { ScoreRing } from '../../design/components/ScoreRing'
 import { ScoreScale } from '../../design/components/ScoreScale'
 import type { Letter, Question } from '../../data/types'
+import { useCountUp } from '../../lib/motion'
 import { formatDuration, formatScore, pct, score10 } from '../../lib/numbers'
-import { play } from '../sound/sound'
+import { play, type Cue } from '../sound/sound'
 import { ExplanationPanel, useExplanations } from './ExplanationPanel'
 import { verdict, type Grade } from './grading'
 import { SourceImageDialog } from './SourceImageDialog'
+
+/** Every finished run gets a celebratory sound; strong scores get the full fanfare and confetti. */
+function celebration(s10: number): { cue: Cue; confetti: number } {
+  if (s10 >= 8) return { cue: 'fanfare', confetti: 160 }
+  if (s10 >= 6.5) return { cue: 'fanfare', confetti: 70 }
+  return { cue: 'complete', confetti: 0 }
+}
 
 interface Props {
   grade: Grade
@@ -25,6 +35,11 @@ interface Props {
 export function ResultView({ grade, questions, answers, durationSec, label, backHref, onRestart, retryHref }: Props) {
   const s10 = score10(grade.correct, grade.total)
   const v = verdict(s10)
+  const party = celebration(s10)
+  const rate = pct(grade.correct, grade.total)
+  const shownScore = useCountUp(s10, 1200, 150)
+  const shownRate = useCountUp(rate, 1200, 150)
+  const shownCorrect = useCountUp(grade.correct, 1200, 150)
   const data = useExplanations()
   const [openId, setOpenId] = useState<string | null>(null)
   const [imageQ, setImageQ] = useState<Question | null>(null)
@@ -34,18 +49,19 @@ export function ResultView({ grade, questions, answers, durationSec, label, back
   useEffect(() => {
     if (played.current) return
     played.current = true
-    play(v.tone)
-  }, [v.tone])
+    play(party.cue)
+  }, [party.cue])
 
   return (
     <div className="stagger flex flex-col gap-6">
+      {party.confetti > 0 && <Confetti count={party.confetti} />}
       <Card className="overflow-hidden">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-          <ScoreScale score={s10} />
+          <ScoreScale score={shownScore} />
           <div className="flex-1">
             <p className="eyebrow mb-1">Kết quả · {label}</p>
-            <p className="text-5xl font-extrabold tracking-tight text-ink">
-              {formatScore(s10)}
+            <p className="anim-score text-5xl font-extrabold tabular-nums tracking-tight text-ink" aria-label={`${formatScore(s10)} trên 10`}>
+              {formatScore(Math.round(shownScore * 10) / 10)}
               <span className="ml-1 text-xl font-bold text-ink-faint">/10</span>
             </p>
             <p className="mt-2 text-ink-soft">{v.text}</p>
@@ -53,12 +69,17 @@ export function ResultView({ grade, questions, answers, durationSec, label, back
               <div className="rounded-xl bg-good-bg p-3">
                 <dt className="text-xs text-good">Đúng</dt>
                 <dd className="text-lg font-bold text-good">
-                  {grade.correct}/{grade.total}
+                  {Math.round(shownCorrect)}/{grade.total}
                 </dd>
               </div>
-              <div className="rounded-xl bg-surface-2 p-3">
-                <dt className="text-xs text-ink-soft">Tỉ lệ</dt>
-                <dd className="text-lg font-bold">{pct(grade.correct, grade.total)}%</dd>
+              <div className="flex items-center gap-2 rounded-xl bg-surface-2 p-3">
+                <ScoreRing value={shownRate} size={36} />
+                <div>
+                  <dt className="text-xs text-ink-soft">Tỉ lệ</dt>
+                  <dd className="text-lg font-bold tabular-nums" aria-label={`${rate}%`}>
+                    {Math.round(shownRate)}%
+                  </dd>
+                </div>
               </div>
               <div className="rounded-xl bg-surface-2 p-3">
                 <dt className="text-xs text-ink-soft">Đã làm</dt>

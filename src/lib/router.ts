@@ -1,4 +1,6 @@
 import { useSyncExternalStore } from 'react'
+import { flushSync } from 'react-dom'
+import { prefersReducedMotion } from './motion'
 
 export interface Route {
   path: string
@@ -11,9 +13,39 @@ export function parseHash(hash: string): Route {
   return { path: path.startsWith('/') ? path : '/' + path, params: new URLSearchParams(query) }
 }
 
+const listeners = new Set<() => void>()
+
+function canTransition(): boolean {
+  return typeof document !== 'undefined' && typeof document.startViewTransition === 'function' && !prefersReducedMotion()
+}
+
+/**
+ * One hashchange handler for every subscriber, so a route change can run inside a single
+ * view transition: the browser snapshots the old page, React renders the new one synchronously.
+ */
+function onHashChange() {
+  const notify = () => listeners.forEach((fn) => fn())
+  if (!canTransition()) {
+    notify()
+    return
+  }
+  document.documentElement.classList.add('has-vt')
+  document.startViewTransition(() => flushSync(notify))
+}
+
 function subscribe(cb: () => void) {
-  window.addEventListener('hashchange', cb)
-  return () => window.removeEventListener('hashchange', cb)
+  if (listeners.size === 0) window.addEventListener('hashchange', onHashChange)
+  listeners.add(cb)
+  return () => {
+    listeners.delete(cb)
+    if (listeners.size === 0) window.removeEventListener('hashchange', onHashChange)
+  }
+}
+
+/** CSS `view-transition-name` shared by a set's card title and the quiz heading for that set. */
+export function vtName(kind: string, id: string | number | undefined): string | undefined {
+  if (id === undefined || id === 'all') return undefined
+  return `vt-${kind}-${String(id).replace(/[^a-zA-Z0-9_-]/g, '_')}`
 }
 
 export function useRoute(): Route {

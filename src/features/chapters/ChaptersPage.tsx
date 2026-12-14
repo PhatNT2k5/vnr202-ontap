@@ -5,7 +5,7 @@ import { Pill } from '../../design/components/Pill'
 import { RingBadge } from '../../design/components/RingBadge'
 import { CHAPTERS } from '../../data/chapters'
 import { questionsOfChapter } from '../../data/catalog'
-import { href } from '../../lib/router'
+import { href, vtName } from '../../lib/router'
 import { averageMastery, CHAPTER_DONE, coverage } from '../progress/mastery'
 import { useProgress } from '../progress/store'
 import { completedParts, nextPart } from '../quiz/partProgress'
@@ -43,7 +43,7 @@ export function ChaptersPage() {
                     <span className="text-xs text-ink-faint">{c.period}</span>
                     {score >= CHAPTER_DONE && <Pill tone="good">Hoàn thành</Pill>}
                   </div>
-                  <h2 className="text-lg font-bold">{c.title}</h2>
+                  <h2 className="text-lg font-bold" style={{ viewTransitionName: vtName('chapter', c.id) }}>{c.title}</h2>
                   <p className="mb-2 text-xs text-ink-soft">
                     {ids.length} câu · đã làm {cov.seen}
                   </p>

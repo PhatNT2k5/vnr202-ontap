@@ -5,7 +5,7 @@ import { EmptyState } from '../../design/components/EmptyState'
 import { Pill } from '../../design/components/Pill'
 import { ProgressBar } from '../../design/components/ProgressBar'
 import { MIDTERM_QUESTIONS, MIDTERM_SETS } from '../../data/catalog'
-import { href } from '../../lib/router'
+import { href, vtName } from '../../lib/router'
 import { useProgress } from '../progress/store'
 import { completedParts, nextPart } from '../quiz/partProgress'
 import { PartLinks } from '../shared/PartLinks'
@@ -54,7 +54,7 @@ export function MidtermPage() {
                 <Card className="hover-lift flex h-full flex-col gap-3">
                   <div className="flex items-start justify-between gap-2">
                     <div>
-                      <h2 className="text-lg font-bold">{s.title}</h2>
+                      <h2 className="text-lg font-bold" style={{ viewTransitionName: vtName('midterm', s.id) }}>{s.title}</h2>
                       <p className="text-xs text-ink-faint">{s.subtitle}</p>
                     </div>
                     {ok === total && total > 0 ? <Pill tone="good">Đã thuộc</Pill> : <Pill>{total} câu</Pill>}

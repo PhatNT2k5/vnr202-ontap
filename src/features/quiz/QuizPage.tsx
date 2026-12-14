@@ -13,12 +13,13 @@ import { LETTERS } from '../../data/types'
 import { cn } from '../../lib/cn'
 import { formatDuration } from '../../lib/numbers'
 import { randomId } from '../../lib/random'
-import { href } from '../../lib/router'
+import { href, vtName } from '../../lib/router'
 import { pickState, progressStore } from '../progress/store'
 import type { SavedSession, SessionRecord } from '../progress/types'
 import { setQuizActive } from '../pwa/pwa'
-import { play } from '../sound/sound'
+import { play, streakTranspose } from '../sound/sound'
 import { AUTONEXT_DELAYS, loadAutoNext, saveAutoNext, shouldAutoNext, type AutoNextDelay, type AutoNextSettings } from './autoNext'
+import { COMBO_START, ComboBadge, ComboFloat, isMilestone, nextCombo, type ComboState } from './Combo'
 import { ExplanationPanel, useExplanations } from './ExplanationPanel'
 import { gradeAll, isCorrect, isMulti, toggleLetter, type Grade } from './grading'
 import { QuestionCard } from './QuestionCard'
@@ -48,6 +49,13 @@ function backHrefFor(req: QuizRequest): string {
     default:
       return '#/'
   }
+}
+
+/** Matches the set card's title so it morphs into this heading on navigation. */
+function headingVt(req: QuizRequest): string | undefined {
+  if (req.mode === 'exam' || req.mode === 'extra' || req.mode === 'midterm') return vtName(req.mode, req.exam)
+  if (req.mode === 'chapter') return vtName('chapter', req.chapter)
+  return undefined
 }
 
 function backLabel(req: QuizRequest): string {
@@ -93,6 +101,8 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
   const [result, setResult] = useState<{ grade: Grade; durationSec: number; questions: Question[]; answers: Record<string, Letter[]> } | null>(null)
   const [autoNext, setAutoNext] = useState<AutoNextSettings>(loadAutoNext)
   const autoTimer = useRef<number | undefined>(undefined)
+  const [combo, setCombo] = useState<ComboState>(COMBO_START)
+  const comboRef = useRef<ComboState>(COMBO_START)
   const explanations = useExplanations()
 
   const mock = req.mode === 'mock'
@@ -164,8 +174,10 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
 
   const endOfRound = useCallback(
     (s: SavedSession) => {
-      if (rounds && pendingIds(questionsOf(s.questionIds), s.answers).length > 0) setRoundDone(true)
-      else finish(s)
+      if (rounds && pendingIds(questionsOf(s.questionIds), s.answers).length > 0) {
+        play('ok')
+        setRoundDone(true)
+      } else finish(s)
     },
     [finish, rounds],
   )
@@ -192,7 +204,12 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
       commit(updated)
       setPending([])
       setExplainOpen(false)
-      play(correct ? 'correct' : 'wrong')
+      const c = nextCombo(comboRef.current, correct)
+      comboRef.current = c
+      setCombo(c)
+      if (!correct) play('wrong')
+      else if (isMilestone(c.streak)) play('combo')
+      else play('correct', streakTranspose(c.streak))
       const last = updated.index >= questions.length - 1
       if (shouldAutoNext(autoNext, { correct, mock, last })) {
         autoTimer.current = window.setTimeout(() => {
@@ -235,6 +252,8 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
     if (!session) return
     const ids = nextRound(questionsOf(session.questionIds), session.answers)
     setRoundDone(false)
+    comboRef.current = COMBO_START
+    setCombo(COMBO_START)
     commit({ ...session, questionIds: ids, answers: {}, index: 0, round: (session.round ?? 1) + 1 })
   }
 
@@ -307,8 +326,8 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
     return (
       <>
         <Breadcrumb items={crumbs} />
-        <Card className="mx-auto max-w-xl text-center">
-          <Repeat className="mx-auto mb-3 text-accent-ink" size={32} aria-hidden />
+        <Card className="anim-rise mx-auto max-w-xl text-center">
+          <Repeat className="anim-badge mx-auto mb-3 text-accent-ink" size={32} aria-hidden />
           <p className="eyebrow mb-1">Hết vòng {session.round ?? 1}</p>
           <h2 className="mb-2 text-xl font-bold">Còn {left} câu chưa đúng</h2>
           <p className="mb-5 text-sm text-ink-soft">Làm vòng mới chỉ gồm các câu này (đã đảo thứ tự). Điểm vẫn tính theo lần làm đầu tiên.</p>
@@ -337,8 +356,15 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
     <>
       <Breadcrumb items={crumbs} />
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <h1 className="text-xl font-bold tracking-tight sm:text-2xl">{session.label}</h1>
+        <h1 className="text-xl font-bold tracking-tight sm:text-2xl" style={{ viewTransitionName: headingVt(req) }}>
+          {session.label}
+        </h1>
         {(session.round ?? 1) > 1 && <Pill tone="info">Vòng {session.round}</Pill>}
+        {!mock && (
+          <span className="ml-auto">
+            <ComboBadge combo={combo} />
+          </span>
+        )}
         {mock && session.deadline && (
           <span
             role="timer"
@@ -358,7 +384,8 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
       </div>
 
       <div className="grid gap-5 lg:grid-cols-[1fr_280px]">
-        <Card>
+        <Card className="relative">
+          {!mock && <ComboFloat combo={combo} />}
           {/* keyed per question (and round) so the next question slides in */}
           <div key={`${session.round ?? 1}:${q.id}`} className="anim-q">
             <QuestionCard question={q} number={session.index + 1} total={questions.length} selected={selected} revealed={revealed} onPick={pick} multi={multi} />

@@ -4,7 +4,7 @@ import { Card } from '../../design/components/Card'
 import { EmptyState } from '../../design/components/EmptyState'
 import { ProgressBar } from '../../design/components/ProgressBar'
 import { EXTRA_SETS } from '../../data/catalog'
-import { href } from '../../lib/router'
+import { href, vtName } from '../../lib/router'
 import { useProgress } from '../progress/store'
 import { completedParts, nextPart } from '../quiz/partProgress'
 import { PartLinks } from '../shared/PartLinks'
@@ -38,7 +38,7 @@ export function ExtraPage() {
               <li key={s.id}>
                 <Card className="hover-lift flex h-full flex-col gap-3">
                   <div>
-                    <h2 className="text-lg font-bold">{s.title}</h2>
+                    <h2 className="text-lg font-bold" style={{ viewTransitionName: vtName('extra', s.id) }}>{s.title}</h2>
                     <p className="text-xs text-ink-faint">{s.subtitle}</p>
                   </div>
                   <ProgressBar value={ok} max={s.questionIds.length} label={`${s.title}: ${ok}/${s.questionIds.length}`} tone="sign" />

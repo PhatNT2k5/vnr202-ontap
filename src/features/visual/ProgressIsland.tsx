@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import { useReducedMotion } from '../../lib/motion'
 import { progressStore, useProgress } from '../progress/store'
 import { play } from '../sound/sound'
 import { IslandFallback } from './IslandFallback'
@@ -14,18 +15,6 @@ function webglAvailable(): boolean {
   } catch {
     return false
   }
-}
-
-function usePrefersReducedMotion(): boolean {
-  const [r, setR] = useState(() => typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)
-  useEffect(() => {
-    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)')
-    if (!mq) return
-    const fn = () => setR(mq.matches)
-    mq.addEventListener?.('change', fn)
-    return () => mq.removeEventListener?.('change', fn)
-  }, [])
-  return r
 }
 
 /** Pause rendering when the tab is hidden or the island scrolls off-screen. */
@@ -49,7 +38,7 @@ function useVisible(ref: React.RefObject<HTMLElement | null>): boolean {
 
 export function ProgressIsland({ level, doneChapters }: { level: number; doneChapters: number[] }) {
   const ref = useRef<HTMLDivElement>(null)
-  const reduced = usePrefersReducedMotion()
+  const reduced = useReducedMotion()
   const visible = useVisible(ref)
   const seen = useProgress((s) => s.seenMilestones ?? NO_MILESTONES)
   const [gl] = useState(webglAvailable)

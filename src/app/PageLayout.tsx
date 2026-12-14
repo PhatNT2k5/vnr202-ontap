@@ -1,8 +1,9 @@
-import { Moon, Sun, Volume2, VolumeX } from 'lucide-react'
+import { Moon, Sparkles, Sun, Volume2, VolumeX, ZapOff } from 'lucide-react'
 import { useSyncExternalStore, type ReactNode } from 'react'
 import { cn } from '../lib/cn'
 import { setSoundEnabled, soundEnabled, subscribeSound } from '../features/sound/sound'
 import { setTheme, useTheme } from '../features/theme/theme'
+import { setMotionEnabled, useReducedMotion } from '../lib/motion'
 import { useSync } from '../features/sync/sync'
 import { Logo } from './Logo'
 import { NAV } from './nav'
@@ -28,6 +29,7 @@ function IconToggle({ label, onClick, children }: { label: string; onClick: () =
 export function PageLayout({ active, children, focus }: { active: string; children: ReactNode; focus?: boolean }) {
   const theme = useTheme()
   const sound = useSound()
+  const reduced = useReducedMotion()
   const syncStatus = useSync((s) => s.status)
 
   return (
@@ -84,6 +86,9 @@ export function PageLayout({ active, children, focus }: { active: string; childr
               <span className="text-lg font-extrabold tracking-wide text-accent-ink">VNR202</span>
             </a>
             <div className="ml-auto flex items-center gap-2">
+              <IconToggle label={reduced ? 'Bật hiệu ứng chuyển động' : 'Tắt hiệu ứng chuyển động'} onClick={() => setMotionEnabled(reduced)}>
+                {reduced ? <ZapOff size={18} /> : <Sparkles size={18} />}
+              </IconToggle>
               <IconToggle label={sound ? 'Tắt âm thanh' : 'Bật âm thanh'} onClick={() => setSoundEnabled(!sound)}>
                 {sound ? <Volume2 size={18} /> : <VolumeX size={18} />}
               </IconToggle>

@@ -1,6 +1,6 @@
 import { readJson, writeJson } from '../../lib/storage'
 
-export type Cue = 'correct' | 'wrong' | 'great' | 'ok' | 'sad' | 'unlock'
+export type Cue = 'correct' | 'wrong' | 'great' | 'ok' | 'sad' | 'unlock' | 'combo' | 'complete' | 'fanfare'
 
 interface SoundSettings {
   sfx: boolean
@@ -60,6 +60,43 @@ const PHRASES: Record<Cue, Note[]> = {
     [783.99, 0.16, 0.25, 0.2],
     [1046.5, 0.24, 0.6, 0.18],
   ],
+  // Streak milestone: a quick bright run.
+  combo: [
+    [1046.5, 0, 0.18, 0.13],
+    [1318.51, 0.06, 0.18, 0.13],
+    [1567.98, 0.12, 0.18, 0.13],
+    [2093, 0.18, 0.45, 0.11],
+  ],
+  // Finished a round or a modest result: rising arpeggio that settles on a chord.
+  complete: [
+    [392, 0, 0.3, 0.18],
+    [523.25, 0.11, 0.3, 0.18],
+    [659.25, 0.22, 0.3, 0.18],
+    [783.99, 0.34, 0.9, 0.17],
+    [523.25, 0.34, 0.9, 0.1],
+    [659.25, 0.34, 0.9, 0.1],
+  ],
+  // Strong result: arpeggio, held top note, full chord and a sparkle on top.
+  fanfare: [
+    [523.25, 0, 0.22, 0.17],
+    [659.25, 0.09, 0.22, 0.17],
+    [783.99, 0.18, 0.22, 0.17],
+    [1046.5, 0.28, 0.5, 0.17],
+    [659.25, 0.56, 1.4, 0.11],
+    [783.99, 0.56, 1.4, 0.11],
+    [1046.5, 0.56, 1.4, 0.12],
+    [1318.51, 0.56, 1.4, 0.1],
+    [1567.98, 0.66, 0.35, 0.08],
+    [2093, 0.76, 0.6, 0.07],
+  ],
+}
+
+/** Major-scale steps (semitones) used to raise a cue as a streak grows. */
+const MAJOR_STEPS = [0, 2, 4, 5, 7, 9, 11, 12]
+
+/** Semitone offset for the n-th consecutive correct answer (1-based), capped at an octave. */
+export function streakTranspose(streak: number): number {
+  return MAJOR_STEPS[Math.min(Math.max(streak, 1), MAJOR_STEPS.length) - 1]
 }
 
 const DEFAULT_GAIN = 0.2
@@ -101,7 +138,8 @@ function tone(audio: AudioContext, out: AudioNode, freq: number, start: number, 
   osc.stop(start + dur + 0.02)
 }
 
-export function play(cue: Cue): void {
+/** Plays a cue, optionally shifted by `transpose` semitones. */
+export function play(cue: Cue, transpose = 0): void {
   if (!settings.sfx || typeof window === 'undefined') return
   const AC = window.AudioContext ?? (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
   if (!AC) return
@@ -110,7 +148,9 @@ export function play(cue: Cue): void {
     if (ctx.state === 'suspended') void ctx.resume()
     const out = output(ctx)
     const t0 = ctx.currentTime + 0.02
-    for (const [freq, start, dur, gain = DEFAULT_GAIN] of PHRASES[cue]) {
+    const shift = 2 ** (transpose / 12)
+    for (const [base, start, dur, gain = DEFAULT_GAIN] of PHRASES[cue]) {
+      const freq = base * shift
       tone(ctx, out, freq, t0 + start, dur, gain)
       tone(ctx, out, freq * 2, t0 + start, dur * 0.5, gain * OVERTONE)
     }

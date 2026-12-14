@@ -225,6 +225,40 @@
   0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-to) 45%, transparent); }
   100% { box-shadow: 0 0 0 10px transparent; }
 }
+@keyframes float-up {
+  0% { opacity: 0; transform: translateY(8px) scale(0.7); }
+  15% { opacity: 1; transform: translateY(0) scale(1.15); }
+  30% { transform: translateY(-6px) scale(1); }
+  100% { opacity: 0; transform: translateY(-44px) scale(1); }
+}
+@keyframes combo-break {
+  0% { opacity: 1; transform: translateX(0); }
+  10% { transform: translateX(-6px); }
+  20% { transform: translateX(5px); }
+  30% { transform: translateX(-3px); }
+  40% { transform: translateX(0); }
+  75% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(6px); }
+}
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0); }
+  25% { transform: scale(1.08, 0.94) rotate(-4deg); }
+  50% { transform: scale(0.96, 1.08) rotate(3deg); }
+  75% { transform: scale(1.04, 0.97) rotate(-2deg); }
+}
+/* Route change through the View Transitions API: the old page fades out, the new one rises in. */
+@keyframes vt-out {
+  to { opacity: 0; transform: translateY(-6px); }
+}
+@keyframes vt-in {
+  from { opacity: 0; transform: translateY(10px); }
+}
+::view-transition-old(root) { animation: vt-out 160ms ease-in both; }
+::view-transition-new(root) { animation: vt-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) 60ms both; }
+/* Shared titles (set card -> quiz heading) morph between pages. */
+::view-transition-group(*) { animation-duration: 420ms; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
+/* The transition already animates the page, so skip the CSS entrance. */
+.has-vt .anim-page { animation: none; }
 
 @layer utilities {
   .anim-page { animation: page-in 380ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
@@ -237,6 +271,11 @@
   .anim-toast { animation: toast-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
   .anim-bar { transform-origin: left center; animation: bar-grow 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
   .anim-pulse-ring { animation: pulse-ring 1.6s ease-out infinite; }
+  .anim-float-up { animation: float-up 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .anim-combo-break { animation: combo-break 1.6s ease both; }
+  .anim-flicker { animation: flicker 1.2s ease-in-out infinite; transform-origin: 50% 90%; }
+  /* The score pops once the count-up has landed. */
+  .anim-score { animation: pop 520ms cubic-bezier(0.34, 1.56, 0.64, 1) 1.35s both; }
   .slide-children > * { animation: slide-down 280ms ease-out both; }
   .slide-children > *:nth-child(2) { animation-delay: 70ms; }
   .slide-children > *:nth-child(3) { animation-delay: 140ms; }
@@ -270,13 +309,12 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 1ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 1ms !important;
-    scroll-behavior: auto !important;
-  }
+/* Set on <html> by lib/motion: the system asks for reduced motion, or the user turned effects off. */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 1ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 1ms !important;
+  scroll-behavior: auto !important;
 }
