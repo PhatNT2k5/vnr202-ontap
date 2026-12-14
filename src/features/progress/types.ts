@@ -1,6 +1,6 @@
 import type { Letter } from '../../data/types'
 
-export type QuizMode = 'exam' | 'chapter' | 'extra' | 'random' | 'mock' | 'wrong' | 'retry' | 'timeline'
+export type QuizMode = 'exam' | 'chapter' | 'extra' | 'random' | 'mock' | 'wrong' | 'retry' | 'timeline' | 'midterm'
 
 export interface QuestionStat {
   attempts: number

@@ -22,6 +22,7 @@ const MODE_LABEL: Record<string, string> = {
   wrong: 'Câu sai',
   retry: 'Làm lại',
   timeline: 'Mốc',
+  midterm: 'Giữa kỳ',
 }
 
 export default function StatsPage() {

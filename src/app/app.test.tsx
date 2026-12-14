@@ -17,12 +17,14 @@ describe('navigation', () => {
     expect(resolvePath('/de-thi')).toEqual({ path: '/exams', redirected: true })
     expect(resolvePath('/topics')).toEqual({ path: '/chapters', redirected: true })
     expect(resolvePath('/nope')).toEqual({ path: '/', redirected: true })
+    expect(resolvePath('/giua-ky')).toEqual({ path: '/midterm', redirected: true })
   })
 
   it('highlights the origin of a quiz', () => {
     expect(activeNav('/quiz', new URLSearchParams('mode=exam&exam=x'))).toBe('/exams')
     expect(activeNav('/quiz', new URLSearchParams('mode=chapter&chapter=1'))).toBe('/chapters')
     expect(activeNav('/setup', new URLSearchParams('mode=mock'))).toBe('/')
+    expect(activeNav('/quiz', new URLSearchParams('mode=midterm&exam=pt1'))).toBe('/midterm')
     expect(activeNav('/stats', new URLSearchParams())).toBe('/stats')
   })
 })

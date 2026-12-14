@@ -27,6 +27,7 @@ npm run dev
 | `npm run data:verify` | Kiểm tra toàn vẹn dữ liệu |
 | `npm run data:audit` | Ghi `docs/data-audit.md` |
 | `npm run data:explain` | Gộp giải thích `scripts/data/explain/*.json` → `src/data/explain/*` |
+| `python scripts/build_midterm.py` | Dựng bộ đề giữa kỳ từ `scripts/data/midterm.json` |
 
 ## Pipeline dữ liệu
 
@@ -52,6 +53,17 @@ VietOCR (ocr_extract.py) ─┘                                         ↑
 4. `npm run data:migrate` ghi `src/data/bank/main.json`, `bank/extra.json`, `exams.json`, `manifest.json` (checksum từng câu và thứ tự câu từng đề).
 5. Giải thích nằm ở `scripts/data/explain/*.json`: mỗi câu có `why` (vì sao đúng), `notes` (vì sao từng phương án sai), `tip` (mẹo nhớ). Khóa là id câu, hoặc khóa `s###`/`o###` của file `skeleton_*.json` (khung đã cố định, không sinh lại); script tự khớp khóa này với id theo nội dung và đổi lại chữ cái nếu thứ tự phương án khác. `npm run data:explain` gộp lại và báo câu nào giải thích lệch với đáp án trong ngân hàng. Muốn sửa chữ một câu đã có giải thích theo khóa `o###`, dùng `python scripts/fix_text_by_key.py fixes.json`: script ghi override cho đúng id và cập nhật khung để giải thích vẫn khớp.
 6. `npm test` chạy `verify-data` trước Vitest.
+
+### Đề giữa kỳ (Progress test)
+
+Mục **Giữa kỳ** (`#/midterm`) dùng dữ liệu riêng, không đi qua OCR. Câu hỏi được chép tay từ ảnh đề vào `scripts/data/midterm.json`, đáp án đối chiếu giáo trình 2021 (ghi số trang ở `src`), kèm `why`/`notes`/`tip`. Câu không có phương án khớp hẳn giáo trình thì gắn `uncertain` và ghi lý do vào `note`.
+
+```powershell
+python scripts/build_midterm.py --images ../PT   # ghi src/data/bank/midterm.json, ảnh public/q/pt*/, docs/midterm-answers.md
+npm run data:explain                              # gộp giải thích vào app
+```
+
+Câu giữa kỳ không tính vào điểm thành thạo, nhưng câu sai vẫn vào danh sách “Ôn câu sai”.
 
 Cần venv Python có torch, easyocr (chỉ dùng phần detector), vietocr, pypdf, rapidfuzz cho bước OCR và `build_bank.py`; các script `merge_explanations.py`, `remap_overrides.py`, `fix_text_by_key.py` chỉ dùng thư viện chuẩn. Bản dùng khi làm app nằm ở `.cache/ocr-venv/` (không commit).
 

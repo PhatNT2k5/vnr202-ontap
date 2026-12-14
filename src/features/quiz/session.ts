@@ -3,6 +3,7 @@ import {
   EXAM_BY_ID,
   EXTRA_BY_ID,
   filterMain,
+  MIDTERM_BY_ID,
   QUESTION_BY_ID,
   questionsOfChapter,
   TIMELINE_QUESTIONS,
@@ -15,7 +16,7 @@ export const MOCK_DEFAULT_COUNT = 60
 export const MOCK_DEFAULT_MINUTES = 60
 export const RANDOM_COUNTS = [10, 20, 30, 50, 100] as const
 
-const MODES: QuizMode[] = ['exam', 'chapter', 'extra', 'random', 'mock', 'wrong', 'retry', 'timeline']
+const MODES: QuizMode[] = ['exam', 'chapter', 'extra', 'random', 'mock', 'wrong', 'retry', 'timeline', 'midterm']
 
 export interface QuizRequest {
   mode: QuizMode
@@ -62,6 +63,7 @@ export function sessionKey(r: QuizRequest): string {
   switch (r.mode) {
     case 'exam':
     case 'extra':
+    case 'midterm':
       return `${r.mode}:${r.exam ?? ''}:${r.part ?? 'all'}`
     case 'chapter':
       return `chapter:${r.chapter ?? ''}:${r.part ?? 'all'}`
@@ -106,16 +108,18 @@ export function buildSession(r: QuizRequest, progress: ProgressState, now = Date
       base.examId = exam.id
       break
     }
-    case 'extra': {
-      const set = r.exam ? EXTRA_BY_ID.get(r.exam) : undefined
+    case 'extra':
+    case 'midterm': {
+      const sets = r.mode === 'extra' ? EXTRA_BY_ID : MIDTERM_BY_ID
+      const set = r.exam ? sets.get(r.exam) : undefined
       if (set) {
         ids = partOf(set.questionIds, r.part)
         label = withPart(set.title, set.questionIds, r.part)
         base.examId = set.id
       } else if (r.exam === 'all') {
-        const all = [...EXTRA_BY_ID.values()].flatMap((s) => s.questionIds)
+        const all = [...sets.values()].flatMap((s) => s.questionIds)
         ids = shuffle([...new Set(all)], rng)
-        label = 'Bộ bổ sung · Trộn tất cả'
+        label = `${r.mode === 'extra' ? 'Bộ bổ sung' : 'Giữa kỳ'} · Trộn tất cả`
         base.examId = 'all'
       } else return { error: 'Không tìm thấy bộ câu này.' }
       break
@@ -167,7 +171,7 @@ export function buildSession(r: QuizRequest, progress: ProgressState, now = Date
   }
 
   if (ids.length === 0) return { error: 'Không có câu hỏi nào phù hợp.' }
-  if (r.mode === 'exam' || r.mode === 'chapter' || r.mode === 'extra') {
+  if (r.mode === 'exam' || r.mode === 'chapter' || r.mode === 'extra' || r.mode === 'midterm') {
     // Parts keep the original order; later rounds are shuffled.
   }
   return {

@@ -4,6 +4,7 @@ import { HomePage } from '../features/home/HomePage'
 import { ExamsPage } from '../features/exams/ExamsPage'
 import { ChaptersPage } from '../features/chapters/ChaptersPage'
 import { ExtraPage } from '../features/extra/ExtraPage'
+import { MidtermPage } from '../features/midterm/MidtermPage'
 import { TimelinePage } from '../features/timeline/TimelinePage'
 import { SetupPage } from '../features/setup/SetupPage'
 import { QuizPage } from '../features/quiz/QuizPage'
@@ -46,6 +47,9 @@ export function App() {
       break
     case '/extra':
       page = <ExtraPage />
+      break
+    case '/midterm':
+      page = <MidtermPage />
       break
     case '/timeline':
       page = <TimelinePage />

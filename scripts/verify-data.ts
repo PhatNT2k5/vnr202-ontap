@@ -28,12 +28,15 @@ function norm(s: string): string {
 const main = JSON.parse(read('bank/main.json')) as Question[]
 const extra = JSON.parse(read('bank/extra.json')) as { questions: Question[]; sets: ExtraSet[] }
 const exams = JSON.parse(read('exams.json')) as Exam[]
+const midterm = JSON.parse(read('bank/midterm.json')) as { questions: Question[]; sets: ExtraSet[] }
 const manifest = JSON.parse(read('manifest.json')) as Manifest
 
 const all = [...main, ...extra.questions]
+// Midterm questions get the same structural checks but live outside the manifest (built by build_midterm.py).
+const checked = [...all, ...midterm.questions]
 const ids = new Set<string>()
 const fingerprints = new Map<string, string>()
-for (const q of all) {
+for (const q of checked) {
   if (ids.has(q.id)) errors.push(`duplicate id ${q.id}`)
   ids.add(q.id)
   const letters = Object.keys(q.options)
@@ -57,6 +60,10 @@ for (const e of exams) {
   for (const id of e.questionIds) if (!mainIds.has(id)) errors.push(`exam ${e.id}: unknown question ${id}`)
 }
 for (const s of extra.sets) for (const id of s.questionIds) if (!ids.has(id)) errors.push(`extra ${s.id}: unknown question ${id}`)
+const midtermIds = new Set(midterm.questions.map((q) => q.id))
+for (const s of midterm.sets) for (const id of s.questionIds) if (!midtermIds.has(id)) errors.push(`midterm ${s.id}: unknown question ${id}`)
+const midtermUsed = new Set(midterm.sets.flatMap((s) => s.questionIds))
+for (const q of midterm.questions) if (!midtermUsed.has(q.id)) errors.push(`${q.id}: midterm question in no set`)
 const used = new Set(exams.flatMap((e) => e.questionIds))
 for (const q of main) if (!used.has(q.id)) errors.push(`${q.id}: main question in no exam`)
 
@@ -89,6 +96,7 @@ for (const name of ['why', 'option-notes', 'tips']) {
 const why = JSON.parse(read('explain/why.json')) as Record<string, unknown>
 const missingWhy = main.filter((q) => !why[q.id]).length
 if (missingWhy) warnings.push(`${missingWhy}/${main.length} main questions have no explanation yet`)
+for (const q of midterm.questions) if (!why[q.id]) errors.push(`${q.id}: midterm question without explanation — run npm run data:explain`)
 
 for (const w of warnings.slice(0, 20)) process.stdout.write(`warn: ${w}\n`)
 if (warnings.length > 20) process.stdout.write(`warn: …and ${warnings.length - 20} more\n`)
@@ -97,4 +105,4 @@ if (errors.length) {
   process.stderr.write(`verify-data: ${errors.length} error(s)\n`)
   process.exit(1)
 }
-process.stdout.write(`verify-data: ok — ${main.length} main, ${extra.questions.length} extra, ${exams.length} exams\n`)
+process.stdout.write(`verify-data: ok — ${main.length} main, ${extra.questions.length} extra, ${midterm.questions.length} midterm, ${exams.length} exams\n`)

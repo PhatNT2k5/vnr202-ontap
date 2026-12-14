@@ -1,4 +1,4 @@
-import { BarChart3, BookOpenCheck, CalendarClock, FileStack, Home, Layers, RefreshCw, type LucideIcon } from 'lucide-react'
+import { BarChart3, BookOpenCheck, CalendarClock, ClipboardCheck, FileStack, Home, Layers, RefreshCw, type LucideIcon } from 'lucide-react'
 
 export interface NavItem {
   path: string
@@ -11,6 +11,7 @@ export interface NavItem {
 export const NAV: NavItem[] = [
   { path: '/', label: 'Tổng quan', short: 'Tổng quan', icon: Home, mobile: true },
   { path: '/exams', label: 'Đề thi', short: 'Đề thi', icon: FileStack, mobile: true },
+  { path: '/midterm', label: 'Giữa kỳ', short: 'Giữa kỳ', icon: ClipboardCheck, mobile: false },
   { path: '/chapters', label: 'Chặng lịch sử', short: 'Chặng', icon: Layers, mobile: true },
   { path: '/timeline', label: 'Mốc thời gian', short: 'Mốc', icon: CalendarClock, mobile: true },
   { path: '/extra', label: 'Bộ bổ sung', short: 'Bổ sung', icon: BookOpenCheck, mobile: false },
@@ -18,12 +19,14 @@ export const NAV: NavItem[] = [
   { path: '/sync', label: 'Đồng bộ', short: 'Đồng bộ', icon: RefreshCw, mobile: false },
 ]
 
-export const KNOWN_PATHS = new Set(['/', '/exams', '/chapters', '/timeline', '/extra', '/stats', '/sync', '/setup', '/quiz'])
+export const KNOWN_PATHS = new Set(['/', '/exams', '/midterm', '/chapters', '/timeline', '/extra', '/stats', '/sync', '/setup', '/quiz'])
 
 /** Old URLs kept alive for installed apps / bookmarks. */
 const LEGACY: Record<string, string> = {
   '/home': '/',
   '/de-thi': '/exams',
+  '/giua-ky': '/midterm',
+  '/pt': '/midterm',
   '/chuong': '/chapters',
   '/topics': '/chapters',
   '/moc-thoi-gian': '/timeline',
@@ -45,6 +48,7 @@ export function activeNav(path: string, params: URLSearchParams): string {
     if (mode === 'exam' || (mode === 'mock' && params.get('exam'))) return '/exams'
     if (mode === 'chapter') return '/chapters'
     if (mode === 'extra') return '/extra'
+    if (mode === 'midterm') return '/midterm'
     if (mode === 'timeline') return '/timeline'
     return '/'
   }

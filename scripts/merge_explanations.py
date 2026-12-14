@@ -78,7 +78,9 @@ def resolve_skeletons(questions: dict[str, dict]) -> dict[str, tuple[str, dict[s
 def main() -> None:
     main_bank = json.loads((BANK / "main.json").read_text("utf-8"))
     extra_bank = json.loads((BANK / "extra.json").read_text("utf-8"))["questions"]
-    questions = {q["id"]: q for q in main_bank + extra_bank}
+    midterm_path = BANK / "midterm.json"
+    midterm_bank = json.loads(midterm_path.read_text("utf-8"))["questions"] if midterm_path.exists() else []
+    questions = {q["id"]: q for q in main_bank + extra_bank + midterm_bank}
 
     why: dict[str, str] = {}
     notes: dict[str, dict[str, str]] = {}

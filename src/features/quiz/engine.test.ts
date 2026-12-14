@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest'
+import { MIDTERM_BY_ID, MIDTERM_SETS, QUESTION_BY_ID } from '../../data/catalog'
 import type { Letter, Question } from '../../data/types'
 import { seededRng } from '../../lib/random'
+import { normalizeProgress } from '../progress/store'
 import type { SessionRecord } from '../progress/types'
 import { normalizeAutoNext, shouldAutoNext } from './autoNext'
 import { gradeAll, isCorrect, toggleLetter } from './grading'
 import { completedParts, nextPart } from './partProgress'
 import { partCount, partOf, splitParts } from './parts'
 import { nextRound, pendingIds } from './rounds'
+import { buildSession } from './session'
 import { isDanger, remainingMs } from './timer'
 
 function q(id: string, answer: Letter[]): Question {
@@ -105,5 +108,27 @@ describe('auto next', () => {
   it('falls back to defaults for bad stored values', () => {
     expect(normalizeAutoNext({ delay: 999 })).toEqual({ enabled: true, delay: 1200 })
     expect(normalizeAutoNext('junk')).toEqual({ enabled: true, delay: 1200 })
+  })
+})
+
+describe('midterm sessions', () => {
+  const empty = normalizeProgress(null)
+
+  it('builds a whole set, a part and the shuffled mix', () => {
+    const whole = buildSession({ mode: 'midterm', exam: 'pt1' }, empty, 0, seededRng(1))
+    expect(whole.session?.questionIds).toHaveLength(MIDTERM_BY_ID.get('pt1')?.questionIds.length ?? -1)
+    expect(whole.session?.key).toBe('midterm:pt1:all')
+
+    const part = buildSession({ mode: 'midterm', exam: 'pt1', part: 1 }, empty, 0, seededRng(1))
+    expect(part.session?.label).toContain('Phần 1')
+
+    const all = buildSession({ mode: 'midterm', exam: 'all' }, empty, 0, seededRng(1))
+    const total = MIDTERM_SETS.reduce((n, s) => n + s.questionIds.length, 0)
+    expect(new Set(all.session?.questionIds).size).toBe(total)
+    for (const id of all.session?.questionIds ?? []) expect(QUESTION_BY_ID.has(id)).toBe(true)
+  })
+
+  it('rejects an unknown set', () => {
+    expect(buildSession({ mode: 'midterm', exam: 'nope' }, empty).error).toBeTruthy()
   })
 })

@@ -1,10 +1,10 @@
-import { Play, Timer } from 'lucide-react'
+import { ClipboardCheck, Play, Timer } from 'lucide-react'
 import { LinkButton } from '../../design/components/Button'
 import { Card } from '../../design/components/Card'
 import { EmptyState } from '../../design/components/EmptyState'
 import { Pill } from '../../design/components/Pill'
 import { ProgressBar } from '../../design/components/ProgressBar'
-import { EXAMS } from '../../data/catalog'
+import { EXAMS, MIDTERM_SETS } from '../../data/catalog'
 import { href } from '../../lib/router'
 import { useProgress } from '../progress/store'
 import { completedParts, nextPart } from '../quiz/partProgress'
@@ -18,10 +18,17 @@ export function ExamsPage() {
 
   return (
     <div>
-      <header className="mb-5">
-        <p className="eyebrow mb-1">{EXAMS.length} đề FE</p>
-        <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Đề thi các kỳ</h1>
-        <p className="mt-1 text-sm text-ink-soft">Làm đúng thứ tự đề gốc, chia phần 20 câu, câu sai lặp lại tới khi đúng. Hoặc thi thử một đề với đồng hồ.</p>
+      <header className="mb-5 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p className="eyebrow mb-1">{EXAMS.length} đề FE</p>
+          <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Đề thi các kỳ</h1>
+          <p className="mt-1 text-sm text-ink-soft">Làm đúng thứ tự đề gốc, chia phần 20 câu, câu sai lặp lại tới khi đúng. Hoặc thi thử một đề với đồng hồ.</p>
+        </div>
+        {MIDTERM_SETS.length > 0 && (
+          <LinkButton href="#/midterm" variant="ghost" icon={<ClipboardCheck size={18} />}>
+            Đề giữa kỳ
+          </LinkButton>
+        )}
       </header>
       <ul className="grid gap-4 md:grid-cols-2">
         {EXAMS.map((e) => {

@@ -29,7 +29,7 @@ import { buildSession, parseQuizParams, resumable, sessionKey, type QuizRequest 
 import { SourceImageDialog } from './SourceImageDialog'
 import { isDanger, useCountdown } from './timer'
 
-const ROUND_MODES = new Set(['exam', 'chapter', 'extra', 'timeline'])
+const ROUND_MODES = new Set(['exam', 'chapter', 'extra', 'midterm', 'timeline'])
 
 function backHrefFor(req: QuizRequest): string {
   switch (req.mode) {
@@ -39,6 +39,8 @@ function backHrefFor(req: QuizRequest): string {
       return '#/chapters'
     case 'extra':
       return '#/extra'
+    case 'midterm':
+      return '#/midterm'
     case 'timeline':
       return '#/timeline'
     case 'mock':
@@ -49,7 +51,7 @@ function backHrefFor(req: QuizRequest): string {
 }
 
 function backLabel(req: QuizRequest): string {
-  return { exam: 'Đề thi', chapter: 'Chương', extra: 'Bộ bổ sung', timeline: 'Mốc thời gian' }[req.mode as string] ?? 'Tổng quan'
+  return { exam: 'Đề thi', chapter: 'Chương', extra: 'Bộ bổ sung', midterm: 'Giữa kỳ', timeline: 'Mốc thời gian' }[req.mode as string] ?? 'Tổng quan'
 }
 
 export function QuizPage({ params }: { params: URLSearchParams }) {

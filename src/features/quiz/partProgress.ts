@@ -1,7 +1,7 @@
 import type { SessionRecord } from '../progress/types'
 import { partCount } from './parts'
 
-type Source = { mode: 'exam' | 'chapter' | 'extra'; id: string | number }
+type Source = { mode: 'exam' | 'chapter' | 'extra' | 'midterm'; id: string | number }
 
 function matches(r: SessionRecord, src: Source): boolean {
   if (r.mode !== src.mode) return false
