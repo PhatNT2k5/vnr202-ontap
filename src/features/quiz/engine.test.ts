@@ -123,8 +123,10 @@ describe('midterm sessions', () => {
     expect(part.session?.label).toContain('Phần 1')
 
     const all = buildSession({ mode: 'midterm', exam: 'all' }, empty, 0, seededRng(1))
-    const total = MIDTERM_SETS.reduce((n, s) => n + s.questionIds.length, 0)
-    expect(new Set(all.session?.questionIds).size).toBe(total)
+    // Sets may share questions; the mix keeps each question once.
+    const unique = new Set(MIDTERM_SETS.flatMap((s) => s.questionIds))
+    expect(all.session?.questionIds).toHaveLength(unique.size)
+    expect(new Set(all.session?.questionIds).size).toBe(unique.size)
     for (const id of all.session?.questionIds ?? []) expect(QUESTION_BY_ID.has(id)).toBe(true)
   })
 

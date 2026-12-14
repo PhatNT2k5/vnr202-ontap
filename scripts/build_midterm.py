@@ -10,6 +10,11 @@ the 2021 textbook. This script writes:
   python scripts/build_midterm.py                    # data only
   python scripts/build_midterm.py --images ../PT     # also convert screenshots (needs Pillow)
 
+A set may repeat a question that an earlier set already has: write it as
+  {"n": 7, "ref": "pt1:5"}
+and the set reuses that question (same id, its answer and explanation), so the banks never
+hold two copies of one question. Sets without "dir" have no screenshots.
+
 Afterwards run `npm run data:explain` so the explanations reach the app.
 """
 
@@ -81,16 +86,35 @@ def convert_image(src: Path, dest: Path) -> None:
         img.save(dest, "WEBP", quality=72, method=6)
 
 
+def index_items(source: dict) -> dict[str, dict]:
+    """"<set>:<n>" -> source item, with refs resolved to the item they point to."""
+    raw = {f"{s['id']}:{q['n']}": q for s in source["sets"] for q in s["questions"]}
+    out: dict[str, dict] = {}
+    for key, item in raw.items():
+        seen = {key}
+        while "ref" in item:
+            target = item["ref"]
+            if target not in raw or target in seen:
+                raise SystemExit(f"{key}: bad ref {target}")
+            seen.add(target)
+            item = raw[target]
+        out[key] = item
+    return out
+
+
 def answer_key(source: dict) -> str:
+    items = index_items(source)
     lines = ["# Đáp án đề giữa kỳ (Progress test)", "", "Sinh từ `scripts/data/midterm.json` bằng `scripts/build_midterm.py`. Đừng sửa tay.", ""]
     for s in source["sets"]:
         lines += [f"## {s['title']}", "", "| Câu | Đáp án | Nội dung đáp án | Nguồn |", "|---|---|---|---|"]
-        for item in sorted(s["questions"], key=lambda q: q["n"]):
+        for raw in sorted(s["questions"], key=lambda q: q["n"]):
+            item = {**items[f"{s['id']}:{raw['n']}"], "n": raw["n"]}
             text = "; ".join(item["o"][l] for l in item["ans"]).replace("|", "/")
             flag = " ⚠️ chưa chắc" if item.get("uncertain") else ""
-            lines.append(f"| {item['n']} | **{item['ans']}**{flag} | {text} | {source_text(item['src'])} |")
+            again = f" (trùng {raw['ref'].replace(':', ' câu ')})" if "ref" in raw else ""
+            lines.append(f"| {item['n']} | **{item['ans']}**{flag} | {text} | {source_text(item['src'])}{again} |")
         lines.append("")
-    notes = [(s["title"], q) for s in source["sets"] for q in s["questions"] if q.get("uncertain")]
+    notes = [(s["title"], q) for s in source["sets"] for q in s["questions"] if "ref" not in q and q.get("uncertain")]
     if notes:
         lines += ["## Câu chưa chắc", ""]
         lines += [f"- {title} câu {q['n']}: {q['note']}" for title, q in notes]
@@ -109,11 +133,18 @@ def main() -> None:
     explain: dict[str, dict] = {}
     errors: list[str] = []
     seen: dict[str, str] = {}
+    id_of: dict[str, str] = {}  # "<set>:<n>" -> question id
+    by_id: dict[str, dict] = {}
+    refs: list[tuple[str, int, str, list[str], int]] = []
 
     for s in source["sets"]:
         set_id = s["id"]
         ids: list[str] = []
         for item in sorted(s["questions"], key=lambda q: q["n"]):
+            if "ref" in item:
+                ids.append("")  # filled once every set is built
+                refs.append((set_id, item["n"], item["ref"], ids, len(ids) - 1))
+                continue
             errors += validate(set_id, item)
             options = {l: nfc(t) for l, t in item["o"].items()}
             qid = question_id(item["q"], options)
@@ -123,14 +154,14 @@ def main() -> None:
                 continue
             seen[qid] = where
 
-            image = f"q/{set_id}/{item['n']:02d}.webp"
-            if args.images:
+            image = f"q/{set_id}/{item['n']:02d}.webp" if s.get("dir") else ""
+            if args.images and image:
                 jpg = args.images / s["dir"] / item["file"]
                 if not jpg.exists():
                     errors.append(f"{where}: missing screenshot {jpg}")
                 else:
                     convert_image(jpg, PUBLIC / image)
-            if not (PUBLIC / image).exists() and not args.images:
+            if image and not (PUBLIC / image).exists() and not args.images:
                 image = ""
 
             answer = sorted(item["ans"])
@@ -150,11 +181,23 @@ def main() -> None:
                 }
             )
             ids.append(qid)
+            id_of[f"{set_id}:{item['n']}"] = qid
+            by_id[qid] = questions[-1]
             entry = {"ans": "".join(answer), "why": item["why"], "notes": item.get("notes", {})}
             if item.get("tip"):
                 entry["tip"] = item["tip"]
             explain[qid] = entry
         sets.append({"id": set_id, "title": s["title"], "subtitle": s["subtitle"], "questionIds": ids})
+
+    for set_id, n, target, ids, slot in refs:
+        qid = id_of.get(target)
+        if not qid:
+            errors.append(f"{set_id} câu {n}: ref {target} is not a question of an earlier set")
+            continue
+        q = by_id[qid]
+        ids[slot] = qid
+        q["exams"].append(set_id)
+        q["sources"].append({"exam": set_id, "number": n, "image": "", "answer": "".join(q["answer"])})
 
     if errors:
         print("\n".join(errors), file=sys.stderr)

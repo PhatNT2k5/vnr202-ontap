@@ -115,7 +115,8 @@
   {
    "id": "ma16b8e4",
    "exams": [
-    "pt1"
+    "pt1",
+    "seb1907"
    ],
    "question": "Trong nghiên cứu Lịch sử Đảng Cộng sản Việt Nam, khi xem xét, đối chiếu các hiện tượng lịch sử trong hình thức tổng quát nhằm mục đích vạch ra bản chất, quy luật, khuynh hướng chung trong sự vận động của sự vật thì đó là cách nghiên cứu dựa trên:",
    "options": {
@@ -135,6 +136,12 @@
      "exam": "pt1",
      "number": 5,
      "image": "q/pt1/05.webp",
+     "answer": "C"
+    },
+    {
+     "exam": "seb1907",
+     "number": 7,
+     "image": "",
      "answer": "C"
     }
    ],
@@ -227,7 +234,8 @@
   {
    "id": "mb542abe",
    "exams": [
-    "pt1"
+    "pt1",
+    "seb1908"
    ],
    "question": "Ba tổ chức cộng sản tiền thân trước khi Đảng ra đời là:",
    "options": {
@@ -248,6 +256,12 @@
      "number": 9,
      "image": "q/pt1/09.webp",
      "answer": "A"
+    },
+    {
+     "exam": "seb1908",
+     "number": 24,
+     "image": "",
+     "answer": "A"
     }
    ],
    "chapter": 0
@@ -255,7 +269,8 @@
   {
    "id": "m0abdc10",
    "exams": [
-    "pt1"
+    "pt1",
+    "seb1908"
    ],
    "question": "Luận cương chính trị thể hiện ảnh hưởng của:",
    "options": {
@@ -276,6 +291,12 @@
      "number": 10,
      "image": "q/pt1/10.webp",
      "answer": "B"
+    },
+    {
+     "exam": "seb1908",
+     "number": 19,
+     "image": "",
+     "answer": "B"
     }
    ],
    "chapter": 1
@@ -283,7 +304,8 @@
   {
    "id": "m7f9a1a8",
    "exams": [
-    "pt1"
+    "pt1",
+    "seb1907"
    ],
    "question": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960 có ý nghĩa như là:",
    "options": {
@@ -303,6 +325,12 @@
      "exam": "pt1",
      "number": 11,
      "image": "q/pt1/11.webp",
+     "answer": "B"
+    },
+    {
+     "exam": "seb1907",
+     "number": 29,
+     "image": "",
      "answer": "B"
     }
    ],
@@ -619,7 +647,8 @@
   {
    "id": "m55bb8ac",
    "exams": [
-    "pt1"
+    "pt1",
+    "seb1907"
    ],
    "question": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã diễn ra ở đâu?",
    "options": {
@@ -639,6 +668,12 @@
      "exam": "pt1",
      "number": 23,
      "image": "q/pt1/23.webp",
+     "answer": "D"
+    },
+    {
+     "exam": "seb1907",
+     "number": 16,
+     "image": "",
      "answer": "D"
     }
    ],
@@ -675,7 +710,8 @@
   {
    "id": "mc43c0c2",
    "exams": [
-    "pt1"
+    "pt1",
+    "seb1908"
    ],
    "question": "Sau Cách mạng Tháng Tám, Đảng và Chính phủ lâm thời đã phát động toàn dân xây dựng nếp sống văn hóa mới nhằm:",
    "options": {
@@ -695,6 +731,12 @@
      "exam": "pt1",
      "number": 25,
      "image": "q/pt1/25.webp",
+     "answer": "A"
+    },
+    {
+     "exam": "seb1908",
+     "number": 5,
+     "image": "",
      "answer": "A"
     }
    ],
@@ -1399,6 +1441,1357 @@
     }
    ],
    "chapter": 0
+  },
+  {
+   "id": "mee99d5b",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Nội dung nào sau đây nằm trong Cương lĩnh chính trị đầu tiên của Đảng?",
+   "options": {
+    "A": "Chỉ có giải phóng giai cấp vô sản thì mới giải phóng được dân tộc",
+    "B": "Đánh đổ đế quốc Pháp và phong kiến, làm cho nước Nam hoàn toàn độc lập",
+    "C": "Giai cấp nông dân là lực lượng lãnh đạo cách mạng",
+    "D": "Tư sản dân quyền cách mạng là thời kỳ dự bị để làm xã hội cách mạng"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.28–29.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 1,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "m869a00d",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Đâu được coi là cuộc diễn tập lần thứ hai chuẩn bị cho Cách mạng Tháng Tám năm 1945 ở Việt Nam?",
+   "options": {
+    "A": "Cuộc vận động giải phóng dân tộc 1939 - 1945",
+    "B": "Cao trào kháng Nhật cứu nước",
+    "C": "Cuộc vận động dân chủ 1936 - 1939",
+    "D": "Phong trào cách mạng 1930 - 1931"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình tr.42).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 2,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "me7e9b0f",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Luận cương chính trị tháng 10/1930 do ai soạn thảo?",
+   "options": {
+    "A": "Nguyễn Ái Quốc",
+    "B": "Trần Phú",
+    "C": "Nguyễn Văn Cừ",
+    "D": "Lê Hồng Phong"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.33.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 3,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "mb326348",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Ngày 11/11/1945, Đảng chủ trương rút vào hoạt động bí mật bằng thông cáo tự giải tán, mục đích là để:",
+   "options": {
+    "A": "Giao lại quyền lãnh đạo Đảng cho thực dân Pháp",
+    "B": "Tránh mũi nhọn tấn công của Pháp và Tưởng",
+    "C": "Thừa nhận sự cai trị hợp pháp của quân đội Tưởng ở Việt Nam",
+    "D": "Đảng từ bỏ quyền lãnh đạo cách mạng Việt Nam"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.66.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 4,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m0f88298",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Một trong những kết quả miền Bắc đạt được sau 10 năm thực hiện khôi phục, cải tạo và xây dựng chế độ mới (1954 - 1964) là:",
+   "options": {
+    "A": "Trở thành hậu phương vững chắc, đủ sức cung cấp nhân lực, tài lực, vật lực cho tiền tuyến miền Nam",
+    "B": "Hoàn thành giai đoạn quá độ lên chủ nghĩa xã hội, chính thức bước vào xã hội cộng sản",
+    "C": "Xây dựng được một nền công nghiệp hiện đại với cơ cấu đa ngành",
+    "D": "Trở thành thị trường xuất khẩu lúa gạo lớn nhất ở Đông Nam Á"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.97.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 5,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 3
+  },
+  {
+   "id": "mcd11434",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Tháng 3/1938, Đảng quyết định thành lập tổ chức nào để tập hợp rộng rãi lực lượng đông đảo nhân dân chống phát-xít và tay sai phản động?",
+   "options": {
+    "A": "Mặt trận Nhân dân phản đế Đông Dương",
+    "B": "Mặt trận Dân chủ Đông Dương",
+    "C": "Mặt trận Thống nhất Dân tộc phản đế Đông Dương",
+    "D": "Mặt trận Liên Việt"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.41.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 6,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "mbecda0e",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Đâu là chính sách được Đảng và Chủ tịch Hồ Chí Minh dùng để đối phó với quân Tưởng?",
+   "options": {
+    "A": "Mời Tưởng Giới Thạch làm chủ tịch Quốc hội nước Việt Nam Dân chủ Cộng hoà",
+    "B": "Giao thiệp thân thiện, ứng xử mềm dẻo, linh hoạt với yêu sách của quân Tưởng và tay sai",
+    "C": "Giao chính phủ cho quân đội của Tưởng, Đảng rút lui vào hoạt động bí mật",
+    "D": "Liên minh với quân đội Pháp để đuổi quân Tưởng về nước"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.63.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 8,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m066efe5",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Nhiệm vụ của cách mạng Việt Nam được Đảng ta xác định trong thời kỳ 1936-1939 là:",
+   "options": {
+    "A": "Đánh đổ thực dân và tay sai",
+    "B": "Đánh đuổi quân đội Tưởng Giới Thạch và các phe phái phản động ở trong nước",
+    "C": "Tịch thu ruộng đất của địa chủ phong kiến chia cho dân cày",
+    "D": "Chống phát-xít, chống chiến tranh đế quốc, chống bọn phản động thuộc địa, đòi tự do, dân chủ, cơm áo hòa bình"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.38–39.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 9,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m2332e61",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Là một ngành của khoa học lịch sử, Lịch sử Đảng Cộng sản Việt Nam có các chức năng, nhiệm vụ của khoa học lịch sử, đồng thời còn có thêm các chức năng nổi bật khác là:",
+   "options": {
+    "A": "Chức năng tuyên truyền, phổ cập, giáo huấn và phổ quát",
+    "B": "Chức năng nhận thức, điều tiết, chọn lọc và tìm kiếm",
+    "C": "Chức năng nhận thức, giáo dục, dự báo và phê phán",
+    "D": "Chức năng giáo dục, sàng lọc, tuyên truyền và tìm kiếm"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.4–5.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 10,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "m4a0c26d",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Điền vào chỗ trống từ còn thiếu để hoàn thành câu nói sau của Chủ tịch Hồ Chí Minh: “Ngày nay chúng ta đã xây dựng nên nước Việt Nam Dân chủ Cộng hoà. Nhưng nếu nước độc lập mà dân không được hưởng ......thì độc lập cũng chẳng có ý nghĩa gì”. (Trích Thư gửi Uỷ ban nhân dân các kỳ, tỉnh, huyện và làng ngày 17/10/1945)",
+   "options": {
+    "A": "Cơm ăn, áo mặc",
+    "B": "Hạnh phúc, công bằng",
+    "C": "Ruộng đất, ấm no",
+    "D": "Hạnh phúc, tự do"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình không trích câu này).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 11,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m5d409a2",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Tính chất và nhiệm vụ của cách mạng Việt Nam được thể hiện trong tác phẩm “Đường Kách mệnh” của Nguyễn Ái Quốc là:",
+   "options": {
+    "A": "Cách mạng xã hội chủ nghĩa để đi lên xã hội cộng sản",
+    "B": "Canh tân đất nước theo xu hướng của Minh Trị duy tân ở Nhật",
+    "C": "Tư sản dân quyền và thổ địa cách mạng để đi tới xã hội cộng sản",
+    "D": "Cách mạng giải phóng dân tộc mở đường tiến lên chủ nghĩa xã hội"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.22–23.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 12,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "mcf620f4",
+   "exams": [
+    "seb1907",
+    "seb1908"
+   ],
+   "question": "Sự kiện nào được Nguyễn Ái Quốc đánh giá “giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng”?",
+   "options": {
+    "A": "Chi bộ Cộng sản đầu tiên của Việt Nam ra đời (1929)",
+    "B": "Sự ra đời của ba tổ chức Cộng sản (1929)",
+    "C": "Hội nghị Thành lập Đảng Cộng sản Việt Nam (1930)",
+    "D": "Thành lập tổ chức Công hội đỏ Bắc Kỳ (1929)"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.31.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 13,
+     "image": "",
+     "answer": "C"
+    },
+    {
+     "exam": "seb1908",
+     "number": 1,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "m4c35b45",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Đặc điểm lớn nhất của xã hội Việt Nam dưới ách thống trị của thực dân Pháp là:",
+   "options": {
+    "A": "Một xã hội tư bản chủ nghĩa phát triển",
+    "B": "Một xã hội phong kiến thuần túy",
+    "C": "Một xã hội thuộc địa nửa phong kiến",
+    "D": "Một xã hội dân chủ kiểu mới"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.17.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 14,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "m963891e",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Ý nghĩa của phong trào Vô sản hoá do Hội Việt Nam Cách mạng Thanh niên phát động vào năm 1928 là:",
+   "options": {
+    "A": "Giúp cho giai cấp nông dân nhận ra sứ mệnh lãnh đạo cách mạng của mình",
+    "B": "Truyền bá chủ nghĩa Mác - Lênin vào trong giai cấp nông dân",
+    "C": "Truyền bá tư tưởng vô sản, xây dựng, phát triển tổ chức của công nhân",
+    "D": "Khuyến khích công nhân mít-tinh, biểu tình, đập phá máy móc, nhà xưởng"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.23.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 15,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "m2cbd285",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Đối tượng nghiên cứu của khoa học Lịch sử Đảng Cộng sản Việt Nam là:",
+   "options": {
+    "A": "Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử",
+    "B": "Những mặt hạn chế trong quá trình lãnh đạo của Đảng",
+    "C": "Các cán bộ, đảng viên Đảng Cộng sản Việt Nam",
+    "D": "Các văn kiện của Đảng chuẩn bị được lưu hành"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.1–2.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 17,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "mf04eb87",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Tác phẩm nào dưới đây của Nguyễn Ái Quốc đã đề cập đến những vấn đề cơ bản của một cương lĩnh chính trị, chuẩn bị về tư tưởng, chính trị cho việc thành lập Đảng?",
+   "options": {
+    "A": "Bản án chế độ thực dân Pháp (1925)",
+    "B": "Đông Dương (1924)",
+    "C": "Nhật ký trong tù (1943)",
+    "D": "Đường Kách mệnh (1927)"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.22–23.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 18,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "mbc9eca7",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Đâu là phương châm kháng chiến được Đảng đề ra trong cuộc kháng chiến chống Pháp, giai đoạn 1945 - 1947?",
+   "options": {
+    "A": "Chiến đấu cầm chừng, tranh thủ thời gian xây dựng và phát triển kinh tế",
+    "B": "Dựa trên sức mạnh toàn dân, tiến hành kháng chiến toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính",
+    "C": "Chiến đấu cầm chừng, tiến hành kháng chiến đánh chắc, tiến chắc",
+    "D": "Dựa trên sức mạnh toàn dân, tiến hành kháng chiến đánh nhanh, thắng nhanh"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.209.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 19,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m1a62911",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Phong trào đình công, bãi công của công nhân Việt Nam trong những năm 1926 - 1929 thuộc khuynh hướng nào?",
+   "options": {
+    "A": "Khuynh hướng phong kiến",
+    "B": "Khuynh hướng dân chủ tư sản",
+    "C": "Khuynh hướng vô sản",
+    "D": "Khuynh hướng dân chủ"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình tr.23–25).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 20,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "ma4ebea7",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Tầng lớp tư sản mại bản của Việt Nam dưới thời Pháp thuộc có đặc điểm là:",
+   "options": {
+    "A": "Có sự tham gia vào đời sống chính trị, kinh tế của chính quyền thực dân Pháp",
+    "B": "Không có tư liệu sản xuất, phải bán sức lao động trong các nhà máy, xí nghiệp",
+    "C": "Có tiềm lực kinh tế mạnh, là giai cấp đông đảo nhất trong xã hội",
+    "D": "Chịu ba tầng áp bức, bóc lột: đế quốc, phong kiến và tư sản dân tộc"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.17.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 21,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "med1b6ae",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Hội đồng cố vấn Chính phủ Cách mạng lâm thời được thành lập năm 1945 do ai đứng đầu?",
+   "options": {
+    "A": "Nguyễn Hải Thần",
+    "B": "Vĩnh Thụy (Nguyễn Phúc Vĩnh Thụy)",
+    "C": "Hồ Chí Minh",
+    "D": "Phạm Văn Đồng"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình không nêu).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 22,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m179bb1d",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Sự kiện nào đánh dấu bước ngoặt trong cuộc đời hoạt động cách mạng của Nguyễn Ái Quốc - từ người yêu nước trở thành người cộng sản?",
+   "options": {
+    "A": "Gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Véc-xây",
+    "B": "Bỏ phiếu tán thành việc gia nhập Quốc tế III và tham gia thành lập Đảng Cộng sản Pháp",
+    "C": "Ra đi tìm đường cứu nước",
+    "D": "Đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của Lênin"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.21.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 23,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 0
+  },
+  {
+   "id": "me535677",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Sau phong trào 1930-1931, tổn thất lớn nhất của Đảng là gì?",
+   "options": {
+    "A": "Tài chính cạn kiệt",
+    "B": "Hệ thống tổ chức bị phá vỡ, nhiều cán bộ lãnh đạo hy sinh",
+    "C": "Mất hết cơ sở quần chúng",
+    "D": "Bị Quốc tế Cộng sản rút công nhận"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.36–37.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 24,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m83dec9a",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Một trong những ý nghĩa quan trọng của Hiệp định Giơ-ne-vơ (21/7/1954) đối với cách mạng Việt Nam là:",
+   "options": {
+    "A": "Đánh dấu mốc cuộc kháng chiến chống Pháp kết thúc thắng lợi, miền Bắc được hoàn toàn giải phóng",
+    "B": "Đánh dấu mốc cuộc kháng chiến chống Pháp bước sang một giai đoạn mới, non sông thu về một mối, cả nước bước vào thời kỳ quá độ",
+    "C": "Đánh dấu mốc cuộc kháng chiến chống Mỹ kết thúc thắng lợi, nước ta hoàn toàn được giải phóng",
+    "D": "Đánh dấu mốc cuộc kháng chiến chống Pháp kết thúc thắng lợi, miền Nam được hoàn toàn giải phóng"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.85.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 25,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "mc5108ca",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Chính phủ nước Việt Nam Dân chủ Cộng hoà làm gì để khẳng định quyền về kinh tế - tài chính?",
+   "options": {
+    "A": "Tịch thu gia sản của đế quốc, Việt gian",
+    "B": "Kêu gọi đóng góp từ quần chúng nhân dân",
+    "C": "Phát hành đồng giấy bạc Việt Nam",
+    "D": "Thu thuế nông nghiệp theo biểu thuế thời Pháp thuộc"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.64.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 26,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "me19c474",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Cuộc họp của Bộ chính trị ngày 18/3/1975 đã quyết định điều gì?",
+   "options": {
+    "A": "Đưa miền Bắc lên chủ nghĩa xã hội",
+    "B": "Giải phóng miền Nam trong năm 1975",
+    "C": "Kêu gọi Mỹ ngừng rải chất độc màu da cam xuống các cánh rừng miền Nam Việt Nam",
+    "D": "Xây dựng miền Nam Việt Nam trung tâm tài chính đất nước"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.114.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 27,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 3
+  },
+  {
+   "id": "m91dcabd",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Cách mạng Tháng Tám giành được chính quyền trên phạm vi nào?",
+   "options": {
+    "A": "Miền Bắc và một phần Trung Kỳ",
+    "B": "Chủ yếu tại các đô thị lớn",
+    "C": "Cả nước, từ thành thị đến nông thôn",
+    "D": "Một số tỉnh trung du và miền núi"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.53–55.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 28,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "me32260b",
+   "exams": [
+    "seb1907"
+   ],
+   "question": "Ở Châu Á, quân phiệt Nhật đã đầu hàng Đồng minh vô điều kiện vào năm nào?",
+   "options": {
+    "A": "1945 - 11/8/1945",
+    "B": "1940",
+    "C": "1950",
+    "D": "1942"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.52.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1907",
+     "number": 30,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m1f9e081",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Điền từ thích hợp vào chỗ trống: “Trong công tác tư tưởng, lý luận, ....... là lĩnh vực trọng yếu để xây dựng, bồi đắp nền tảng chính trị của chế độ, là tiếng nói của Đảng, Nhà nước, của các tổ chức chính trị - xã hội và là diễn đàn của nhân dân, đặt dưới sự lãnh đạo trực tiếp của Đảng, sự quản lý của Nhà nước và hoạt động trong khuôn khổ của pháp luật.”",
+   "options": {
+    "A": "Nghệ thuật",
+    "B": "Báo chí",
+    "C": "Truyền thông",
+    "D": "Văn nghệ"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (văn kiện thời kỳ đổi mới, ngoài phạm vi giữa kỳ).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 2,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "me5d7800",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Đảng đã xác định thời cơ “ngàn năm có một” của Cách mạng Tháng Tám năm 1945 tồn tại trong khoảng thời gian nào?",
+   "options": {
+    "A": "Từ sau khi Nhật đầu hàng Đồng minh đến khi quân Đồng minh vào Đông Dương",
+    "B": "Từ sau khi Nhật đầu hàng Đồng minh đến trước khi quân Đồng minh vào Đông Dương",
+    "C": "Từ trước khi Nhật đầu hàng Đồng minh đến sau khi quân Đồng minh vào Đông Dương",
+    "D": "Từ sau khi quân Đồng minh vào Đông Dương đến trước khi quân Nhật đầu hàng Đồng minh"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.52.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 3,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "mcb215ee",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Để hoàn thành chủ trương thống nhất đất nước về mặt nhà nước, cách mạng miền Nam phải:",
+   "options": {
+    "A": "Đồng thời tiến hành cải tạo xã hội chủ nghĩa và xây dựng chủ nghĩa xã hội",
+    "B": "Thiết lập các cấp chính quyền theo chế độ phong kiến",
+    "C": "Bỏ qua giai đoạn cải tạo xã hội chủ nghĩa, tiến thẳng lên quá trình xây dựng chủ nghĩa xã hội",
+    "D": "Hoàn thiện quan hệ tư bản chủ nghĩa tiến tới xây dựng chủ nghĩa cộng sản"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.118.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 4,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "m7e71958",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Trong Văn kiện “Chung quanh vấn đề chính sách mới” (10/1936), Đảng nêu quan điểm: “..... không nhất thiết phải kết hợp chặt chẽ với cách mạng điền địa”. Từ còn thiếu trong các chỗ trống trên là:",
+   "options": {
+    "A": "Cách mạng ruộng đất",
+    "B": "Cách mạng tư sản",
+    "C": "Cách mạng dân tộc dân chủ nhân dân",
+    "D": "Cách mạng giải phóng dân tộc"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.39.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 6,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m7a9a050",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức thương mại thế giới (WTO) vào năm nào?",
+   "options": {
+    "A": "2006",
+    "B": "2000",
+    "C": "2004",
+    "D": "2002"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (ngoài phạm vi giữa kỳ).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 7,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "ma0946d2",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Yếu tố cơ bản quyết định thắng lợi của Cách mạng Tháng Tám 1945 là gì?",
+   "options": {
+    "A": "Bối cảnh Nhật đầu hàng đồng minh",
+    "B": "Sự lãnh đạo đúng đắn và kịp thời của Đảng",
+    "C": "Sự hỗ trợ quốc tế",
+    "D": "Quân đội mạnh"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.56.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 8,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m190e3ce",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Khẩu hiệu cách mạng nổi bật trong phong trào 1930-1931 là:",
+   "options": {
+    "A": "Dân sinh - Dân chủ - Dân quyền",
+    "B": "Độc lập dân tộc - Chủ nghĩa xã hội",
+    "C": "Đả đảo đế quốc - Đả đảo phong kiến",
+    "D": "Tự do - Hòa bình - Hữu nghị"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình tr.32–33).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 9,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m759b5fb",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Trong năm 2012, ASEAN và Trung Quốc đã xây dựng Tuyên bố chung về điều gì?",
+   "options": {
+    "A": "Ứng xử của các bên ở biển Đông",
+    "B": "Hợp tác toàn diện về thương mại",
+    "C": "Phân định biên giới trên bộ",
+    "D": "Phân định lãnh hải"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (ngoài phạm vi giữa kỳ).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 10,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "mb896de3",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Hội nghị toàn quốc của Đảng (từ 14 đến 15/8/1945) đã xác định nguyên tắc để chỉ đạo khởi nghĩa là:",
+   "options": {
+    "A": "Riêng lẻ, từng phần",
+    "B": "Tận dụng thời cơ mỗi giai đoạn",
+    "C": "Chia từng giai đoạn nhỏ",
+    "D": "Tập trung, thống nhất và kịp thời"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.52.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 11,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m1b9c475",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Điền từ còn thiếu vào chỗ trống: “Một dân tộc dốt là một dân tộc ......Vì vậy tôi đề nghị mở một chiến dịch chống nạn mù chữ.” (Trích phát biểu của Chủ tịch Hồ Chí Minh tại buổi họp đầu tiên của Hội đồng Chính phủ ngày 3/9/1945)",
+   "options": {
+    "A": "Yếu",
+    "B": "Hèn",
+    "C": "Kém",
+    "D": "Đói"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.64.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 12,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m6a05020",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Về ý nghĩa lịch sử, Cách mạng Tháng Tám năm 1945 đã mở ra cho cách mạng Việt Nam kỷ nguyên mới, đó là:",
+   "options": {
+    "A": "Độc lập và tự do",
+    "B": "Giàu mạnh và phát triển",
+    "C": "Tiến nhanh trên con đường xã hội chủ nghĩa",
+    "D": "Công nghiệp hoá - hiện đại hoá"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.58.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 13,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "mabb2d87",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Nhiệm vụ đầu tiên và bức thiết nhất của Đảng ta ngay sau độc lập và thống nhất đất nước năm 1975 là nhiệm vụ nào?",
+   "options": {
+    "A": "Bảo vệ biên giới phía Nam",
+    "B": "Thống nhất đất nước về mặt nhà nước",
+    "C": "Bảo vệ biên giới phía Bắc",
+    "D": "Quá độ lên chủ nghĩa xã hội"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.117–118.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 14,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "m66a2205",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Đại hội nào của Đảng Cộng sản Việt Nam khẳng định: “Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động”?",
+   "options": {
+    "A": "Đại hội đại biểu toàn quốc lần thứ VIII (6/1996)",
+    "B": "Đại hội đại biểu toàn quốc lần thứ VII (6/1991)",
+    "C": "Đại hội đại biểu toàn quốc lần thứ IX (4/2001)",
+    "D": "Đại hội đại biểu toàn quốc lần thứ X (4/2006)"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình phần Đại hội VII).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 15,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "m7acec85",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Đại hội lần thứ nhất của Đảng (3/1935) diễn ra tại đâu?",
+   "options": {
+    "A": "Ma Cao",
+    "B": "Quảng Châu",
+    "C": "Ma Cao (Trung Quốc)",
+    "D": "Hồng Kông"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": true,
+   "note": "A và C cùng chỉ Ma Cao, có lẽ đề lỗi. App chấm C vì giáo trình ghi đầy đủ “Ma Cao (Trung Quốc)”; nếu đi thi gặp lại thì chọn phương án ghi đầy đủ. Nguồn: Giáo trình LSĐ CSVN tr.37.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 16,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m116464d",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Sự thành công của Cách mạng Tháng Tám chứng minh điều gì về vai trò của Đảng Cộng sản Đông Dương?",
+   "options": {
+    "A": "Đảng là lực lượng lãnh đạo đúng đắn, có bản lĩnh, sáng tạo và kịp thời",
+    "B": "Đảng có tiềm lực quân sự vượt trội",
+    "C": "Đảng có khả năng huy động tài chính lớn từ quốc tế",
+    "D": "Đảng đã thành lập được mặt trận thống nhất rộng rãi nhất trong lịch sử"
+   },
+   "answer": [
+    "A"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.56–58.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 17,
+     "image": "",
+     "answer": "A"
+    }
+   ],
+   "chapter": 1
+  },
+  {
+   "id": "m4e659e0",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Bản Hiệp định đình chỉ chiến sự ở Việt Nam (Hiệp định Giơ-ne-vơ) đã được các bên đồng ý kí kết vào thời gian nào?",
+   "options": {
+    "A": "27/7/1954",
+    "B": "21/1/1954",
+    "C": "27/1/1954",
+    "D": "21/7/1954"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.85.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 18,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m09dff81",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Một trong những thủ đoạn được chính quyền tay sai Ngô Đình Diệm sử dụng để thi hành chính sách thực dân mới của Mỹ ở miền Nam Việt Nam là:",
+   "options": {
+    "A": "Giải tán các ấp chiến lược",
+    "B": "Tăng cường thực hiện chính sách “tố cộng, diệt cộng”",
+    "C": "Lập ra chính quyền tự quản",
+    "D": "Giải tán các khu trù mật, khu dinh điền"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (giáo trình tr.91–93).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 20,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 3
+  },
+  {
+   "id": "mac68f8e",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Văn kiện nào của Đảng lần đầu tiên đưa ra quan điểm xây dựng nền văn hoá Việt Nam có đặc trưng tiên tiến đậm đà bản sắc dân tộc?",
+   "options": {
+    "A": "Nghị quyết Đại hội đại biểu Toàn quốc lần thứ X của Đảng Cộng sản Việt Nam (4/2006)",
+    "B": "Nghị quyết Đại hội đại biểu Toàn quốc lần thứ IX của Đảng Cộng sản Việt Nam (4/2001)",
+    "C": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên Chủ nghĩa xã hội (6/1991)",
+    "D": "Nghị quyết Đại hội đại biểu Toàn quốc lần thứ VI của Đảng Cộng sản Việt Nam (12/1986)"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Kiến thức lịch sử (ngoài phạm vi giữa kỳ).",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 21,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 4
+  },
+  {
+   "id": "m655473e",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Sau Cách mạng Tháng Tám năm 1945, kẻ thù nguy hiểm nhất của nước ta là:",
+   "options": {
+    "A": "Quân đội Tưởng Giới Thạch",
+    "B": "Phát-xít Nhật",
+    "C": "Thực dân Anh",
+    "D": "Thực dân Pháp"
+   },
+   "answer": [
+    "D"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.63.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 22,
+     "image": "",
+     "answer": "D"
+    }
+   ],
+   "chapter": 2
+  },
+  {
+   "id": "m63f0620",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam đã tạo ra bước ngoặt mới trong cuộc kháng chiến chống Mỹ cứu nước của dân tộc Việt Nam vì từ Hiệp định này, quân Mỹ đã phải:",
+   "options": {
+    "A": "Bồi thường chiến phí cho các Cựu chiến binh Việt Nam",
+    "B": "Rút quân khỏi Việt Nam, tạo thế xoay chuyển có lợi cho cách mạng",
+    "C": "Rút quân hoàn toàn ra khỏi miền Bắc Việt Nam",
+    "D": "Ngừng ném bom tất cả các thành phố trọng điểm ở miền Nam"
+   },
+   "answer": [
+    "B"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.112.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 23,
+     "image": "",
+     "answer": "B"
+    }
+   ],
+   "chapter": 3
+  },
+  {
+   "id": "m443931a",
+   "exams": [
+    "seb1908"
+   ],
+   "question": "Nguyễn Ái Quốc về nước trực tiếp lãnh đạo cách mạng Việt Nam vào năm nào?",
+   "options": {
+    "A": "1930",
+    "B": "1945",
+    "C": "1941",
+    "D": "1935"
+   },
+   "answer": [
+    "C"
+   ],
+   "uncertain": false,
+   "note": "Nguồn: Giáo trình LSĐ CSVN tr.43.",
+   "image": "",
+   "sources": [
+    {
+     "exam": "seb1908",
+     "number": 25,
+     "image": "",
+     "answer": "C"
+    }
+   ],
+   "chapter": 1
   }
  ],
  "sets": [
@@ -1464,6 +2857,75 @@
     "m1723fea",
     "m6b21b15",
     "m49b4bde"
+   ]
+  },
+  {
+   "id": "seb1907",
+   "title": "SEB · MKT1907",
+   "subtitle": "Đề giữa kỳ SEB FA26, lớp MKT1907 (04/11/2026) · 30 câu",
+   "questionIds": [
+    "mee99d5b",
+    "m869a00d",
+    "me7e9b0f",
+    "mb326348",
+    "m0f88298",
+    "mcd11434",
+    "ma16b8e4",
+    "mbecda0e",
+    "m066efe5",
+    "m2332e61",
+    "m4a0c26d",
+    "m5d409a2",
+    "mcf620f4",
+    "m4c35b45",
+    "m963891e",
+    "m55bb8ac",
+    "m2cbd285",
+    "mf04eb87",
+    "mbc9eca7",
+    "m1a62911",
+    "ma4ebea7",
+    "med1b6ae",
+    "m179bb1d",
+    "me535677",
+    "m83dec9a",
+    "mc5108ca",
+    "me19c474",
+    "m91dcabd",
+    "m7f9a1a8",
+    "me32260b"
+   ]
+  },
+  {
+   "id": "seb1908",
+   "title": "SEB · MKT1908",
+   "subtitle": "Đề giữa kỳ SEB FA26, lớp MKT1908 (09/11/2026) · 25 câu",
+   "questionIds": [
+    "mcf620f4",
+    "m1f9e081",
+    "me5d7800",
+    "mcb215ee",
+    "mc43c0c2",
+    "m7e71958",
+    "m7a9a050",
+    "ma0946d2",
+    "m190e3ce",
+    "m759b5fb",
+    "mb896de3",
+    "m1b9c475",
+    "m6a05020",
+    "mabb2d87",
+    "m66a2205",
+    "m7acec85",
+    "m116464d",
+    "m4e659e0",
+    "m0abdc10",
+    "m09dff81",
+    "mac68f8e",
+    "m655473e",
+    "m63f0620",
+    "mb542abe",
+    "m443931a"
    ]
   }
  ]
