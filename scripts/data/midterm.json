@@ -1,5 +1,5 @@
 {
- "_doc": "Đề giữa kỳ: Progress test (ảnh trong ../PT) và đề SEB FA26 chép từ bài đăng Facebook. Đáp án đối chiếu giáo trình LSĐ CSVN 2021 (số trang in). {\"n\", \"ref\": \"<set>:<n>\"} dùng lại câu đã có. Build: python scripts/build_midterm.py --images ../PT",
+ "_doc": "Đề giữa kỳ: Progress test (ảnh trong ../PT) và đề SEB FA26 chép từ bài đăng Facebook, cùng các quiz Coursera VNR202 (lấy từ trang feedback). Đáp án đối chiếu giáo trình LSĐ CSVN 2021 (số trang in). {\"n\", \"ref\": \"<set>:<n>\"} dùng lại câu đã có. Build: python scripts/build_midterm.py --images ../PT",
  "sets": [
   {
    "id": "pt1",
@@ -4504,6 +4504,799 @@
       "C": "Là điều kiện khách quan.",
       "D": "Việt Minh là công cụ tập hợp lực lượng do Đảng lãnh đạo."
      }
+    }
+   ]
+  },
+  {
+   "id": "cmq1",
+   "title": "Coursera · Mini quiz 1",
+   "subtitle": "Mini quiz Chương 1 (1930 – 1945) trên Coursera VNR202 · 10 câu",
+   "questions": [
+    {
+     "n": 1,
+     "ch": 0,
+     "q": "Nguyên nhân cốt lõi khiến các phong trào yêu nước cũ thất bại là gì?",
+     "o": {
+      "A": "Chưa được sự đồng tình ủng hộ rộng rãi của quần chúng nhân dân toàn quốc",
+      "B": "Thiếu sự liên kết chặt chẽ giữa các địa bàn để tạo thành thế trận thống nhất",
+      "C": "Thiếu đường lối chính trị đúng đắn và tổ chức cách mạng tiên phong",
+      "D": "Chưa huy động được nguồn lực kinh tế đủ mạnh để duy trì lực lượng lâu dài"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Mini quiz Chương 1",
+     "why": "Nguyên nhân bao trùm, quyết định sự thất bại của các phong trào yêu nước cuối thế kỷ XIX đầu thế kỷ XX là chưa có đường lối chính trị khoa học, đúng đắn để giải quyết hai mâu thuẫn cơ bản của xã hội, và thiếu một tổ chức tiên phong đủ mạnh để tập hợp, lãnh đạo toàn dân tộc.",
+     "notes": {
+      "A": "Các phong trào vẫn được nhân dân ủng hộ; đây không phải nguyên nhân cốt lõi.",
+      "B": "Thiếu liên kết chỉ là biểu hiện, gốc là thiếu đường lối và tổ chức.",
+      "D": "Không phải nguyên nhân được giáo trình đúc kết."
+     }
+    },
+    {
+     "n": 2,
+     "ch": 0,
+     "q": "Mục đích chủ yếu của phong trào vô sản hóa năm 1928 là gì?",
+     "o": {
+      "A": "Xây dựng lực lượng dân quân tự vệ rộng khắp ở nông thôn để chuẩn bị khởi nghĩa vũ trang",
+      "B": "Vận động nông dân tự nguyện đưa ruộng đất vào sản xuất tập thể trong các hợp tác xã nông nghiệp",
+      "C": "Đưa cán bộ vào nhà máy, hầm mỏ để rèn luyện lập trường giai cấp và truyền bá chủ nghĩa Mác - Lênin vào phong trào công nhân",
+      "D": "Đưa trí thức yêu nước ra nước ngoài học tập lý luận cách mạng để chuẩn bị lực lượng cán bộ cốt cán"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Mini quiz Chương 1",
+     "why": "Phong trào vô sản hóa do Kỳ bộ Bắc Kỳ Hội Việt Nam Cách mạng Thanh niên phát động: hội viên vào nhà máy, hầm mỏ cùng lao động với công nhân để tự rèn luyện lập trường giai cấp công nhân và truyền bá chủ nghĩa Mác - Lênin, đưa phong trào công nhân từ tự phát lên tự giác.",
+     "notes": {
+      "A": "Xây dựng tự vệ là việc của giai đoạn chuẩn bị khởi nghĩa sau này.",
+      "B": "Hợp tác hóa nông nghiệp là việc ở miền Bắc sau 1954.",
+      "D": "Đưa người đi học ở nước ngoài (Quảng Châu, Liên Xô) là việc khác, không phải vô sản hóa."
+     }
+    },
+    {
+     "n": 3,
+     "ch": 0,
+     "q": "Cương lĩnh chính trị đầu tiên xác định lực lượng cơ bản của cách mạng là ai?",
+     "o": {
+      "A": "Giai cấp công nhân và giai cấp tư sản dân tộc",
+      "B": "Giai cấp công nhân và giai cấp tiểu tư sản",
+      "C": "Giai cấp công nhân và giai cấp nông dân",
+      "D": "Giai cấp công nhân và tầng lớp trí thức xã hội chủ nghĩa"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Mini quiz Chương 1",
+     "why": "Cương lĩnh chính trị đầu tiên coi công nông là gốc của cách mạng: hai giai cấp đông đảo nhất, bị áp bức nặng nhất, tinh thần đấu tranh triệt để nhất, trong đó giai cấp công nhân lãnh đạo.",
+     "notes": {
+      "A": "Tư sản dân tộc chỉ là lực lượng cần lợi dụng hoặc trung lập.",
+      "B": "Tiểu tư sản là lực lượng cần lôi kéo, không phải lực lượng cơ bản.",
+      "D": "Năm 1930 chưa có khái niệm trí thức xã hội chủ nghĩa."
+     },
+     "tip": "Công nông là gốc của cách mạng."
+    },
+    {
+     "n": 4,
+     "ch": 0,
+     "q": "Cương lĩnh chính trị đầu tiên (tháng 2 năm 1930) xác định phương hướng chiến lược là gì?",
+     "o": {
+      "A": "Phát triển kinh tế hàng hóa nhiều thành phần vận hành theo cơ chế thị trường",
+      "B": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
+      "C": "Làm cách mạng dân tộc dân chủ nhân dân tiến lên chủ nghĩa xã hội",
+      "D": "Thực hiện đồng thời cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ ở miền Nam"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Mini quiz Chương 1 (bài làm chọn D, bị chấm sai)",
+     "why": "Chánh cương vắn tắt xác định phương hướng chiến lược: làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản.",
+     "notes": {
+      "A": "Kinh tế hàng hóa nhiều thành phần là đường lối Đổi mới từ Đại hội VI (1986).",
+      "C": "Cách diễn đạt “cách mạng dân tộc dân chủ nhân dân” dùng từ Đại hội II (1951).",
+      "D": "Chiến lược hai miền là của Đại hội III (1960)."
+     }
+    },
+    {
+     "n": 5,
+     "ch": 1,
+     "q": "Hội nghị Trung ương tháng 11 năm 1939 quyết định chuyển hướng chiến lược cách mạng thế nào?",
+     "o": {
+      "A": "Duy trì và mở rộng hình thức đấu tranh công khai, hợp pháp trên mặt trận báo chí",
+      "B": "Kêu gọi quân đội Đồng minh vào Việt Nam để trực tiếp can thiệp quân sự",
+      "C": "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, quyền lợi giai cấp phải phục tùng lợi ích quốc gia",
+      "D": "Chuyển từ kinh tế kế hoạch hóa sang nền kinh tế hàng hóa nhiều thành phần"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Mini quiz Chương 1",
+     "why": "Chiến tranh thế giới thứ hai bùng nổ, Pháp phát xít hóa bộ máy cai trị. Hội nghị Trung ương 11/1939 chuyển hướng chiến lược: tạm gác khẩu hiệu cách mạng ruộng đất, đưa nhiệm vụ giải phóng dân tộc lên hàng đầu, quyền lợi giai cấp phục tùng sự sinh tử của quốc gia.",
+     "notes": {
+      "A": "Đấu tranh công khai, hợp pháp là của thời kỳ 1936 – 1939; từ 1939 Đảng rút vào bí mật.",
+      "B": "Đảng không chủ trương dựa vào quân Đồng minh.",
+      "D": "Là nội dung Đổi mới năm 1986."
+     }
+    },
+    {
+     "n": 6,
+     "ch": 1,
+     "q": "Nhiệm vụ trung tâm của cả Đảng và nhân dân ta được Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (tháng 5 năm 1941) xác định là gì?",
+     "o": {
+      "A": "Thực hiện cách mạng tư sản dân quyền, giải quyết vấn đề ruộng đất cho nông dân",
+      "B": "Chuẩn bị khởi nghĩa vũ trang",
+      "C": "Đấu tranh đòi đối phương phải thi hành nghiêm chỉnh Hiệp định Giơnevơ",
+      "D": "Đấu tranh đòi các quyền tự do, dân sinh, dân chủ, cơm áo và hòa bình"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Mini quiz Chương 1 (bài làm chọn A, bị chấm sai)",
+     "why": "Hội nghị Trung ương 8 (5/1941) xác định chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm của Đảng và nhân dân ta trong giai đoạn hiện tại.",
+     "notes": {
+      "A": "Là nhiệm vụ trong Luận cương tháng 10/1930; Hội nghị 8 tạm gác khẩu hiệu ruộng đất.",
+      "C": "Đòi thi hành Hiệp định Giơnevơ là nhiệm vụ ở miền Nam sau 1954.",
+      "D": "Là mục tiêu của phong trào dân chủ 1936 – 1939."
+     }
+    },
+    {
+     "n": 7,
+     "ch": 1,
+     "q": "Hội nghị Trung ương Đảng (29 - 30/3/1938) đã quyết định những vấn đề gì?",
+     "o": {
+      "A": "Lập Hội Phản đế đồng minh, bầu Lê Hồng Phong làm Tổng Bí thư",
+      "B": "Lập Mặt trận Dân chủ Đông Dương, bầu Nguyễn Văn Cừ làm Tổng Bí thư",
+      "C": "Lập Mặt trận Việt Minh, bầu Trường Chinh làm Tổng Bí thư",
+      "D": "Lập Mặt trận nhân dân phản đế, bầu Hà Huy Tập làm Tổng Bí thư"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.89)",
+     "why": "Hội nghị Trung ương Đảng (29 - 30/3/1938) quyết định lập Mặt trận Dân chủ Đông Dương và bầu đồng chí Nguyễn Văn Cừ làm Tổng Bí thư.",
+     "notes": {
+      "A": "Hội Phản đế đồng minh lập năm 1930.",
+      "C": "Mặt trận Việt Minh lập năm 1941; Trường Chinh làm Tổng Bí thư từ Hội nghị 8 (1941).",
+      "D": "Mặt trận nhân dân phản đế lập theo Hội nghị 7/1936; Hà Huy Tập làm Tổng Bí thư 1936 – 1938."
+     }
+    },
+    {
+     "n": 8,
+     "ch": 1,
+     "q": "Trong Cách mạng Tháng Tám năm 1945, thứ tự thời gian giành chính quyền ở ba địa phương sau đây là gì?",
+     "o": {
+      "A": "Sài Gòn (19/8), Huế (23/8), Hà Nội (25/8)",
+      "B": "Hà Nội (19/8), Sài Gòn (23/8), Huế (25/8)",
+      "C": "Huế (19/8), Hà Nội (23/8), Sài Gòn (25/8)",
+      "D": "Hà Nội (19/8), Huế (23/8), Sài Gòn (25/8)"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.114 – 115)",
+     "why": "Sáng 19/8 Hà Nội giành chính quyền; ngày 23/8 Huế; sáng 25/8 hơn 1 triệu người ở Sài Gòn biểu tình, khởi nghĩa thắng lợi.",
+     "notes": {
+      "A": "Đảo ngược Hà Nội và Sài Gòn.",
+      "B": "Đảo ngược Huế và Sài Gòn.",
+      "C": "Đảo ngược Hà Nội và Huế."
+     },
+     "tip": "Hà Nội 19/8 – Huế 23/8 – Sài Gòn 25/8."
+    },
+    {
+     "n": 9,
+     "ch": 1,
+     "q": "Hội nghị Ban Chấp hành Trung ương Đảng họp tại Thượng Hải ngày 26/7/1936 do đồng chí nào chủ trì?",
+     "o": {
+      "A": "Đồng chí Lê Hồng Phong",
+      "B": "Đồng chí Hà Huy Tập",
+      "C": "Đồng chí Nguyễn Văn Cừ",
+      "D": "Đồng chí Trần Phú"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.85)",
+     "why": "Ngày 26/7/1936, Ban Chấp hành Trung ương Đảng họp tại Thượng Hải (Trung Quốc) do đồng chí Lê Hồng Phong chủ trì, có các đồng chí Hà Huy Tập, Phùng Chí Kiên dự.",
+     "notes": {
+      "B": "Hà Huy Tập dự Hội nghị, không chủ trì.",
+      "C": "Nguyễn Văn Cừ làm Tổng Bí thư từ 1938.",
+      "D": "Trần Phú mất năm 1931."
+     }
+    },
+    {
+     "n": 10,
+     "ch": 1,
+     "q": "Theo giáo trình, tổ chức nào là tổ chức mặt trận đầu tiên để tập hợp, đoàn kết các giai cấp, tầng lớp dân tộc?",
+     "o": {
+      "A": "Mặt trận Việt Nam Độc lập Đồng minh",
+      "B": "Hội Phản đế đồng minh",
+      "C": "Mặt trận Dân chủ Đông Dương",
+      "D": "Mặt trận nhân dân phản đế"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.78)",
+     "why": "Ngày 18/11/1930, Thường vụ Trung ương Đảng ra Chỉ thị thành lập Hội Phản đế đồng minh, tổ chức mặt trận đầu tiên để tập hợp, đoàn kết các giai cấp, tầng lớp dân tộc.",
+     "notes": {
+      "A": "Việt Minh lập năm 1941.",
+      "C": "Mặt trận Dân chủ Đông Dương lập năm 1938.",
+      "D": "Mặt trận nhân dân phản đế lập năm 1936."
+     },
+     "tip": "Mặt trận: Phản đế đồng minh 1930 → Nhân dân phản đế 1936 → Dân chủ Đông Dương 1938 → Việt Minh 1941."
+    }
+   ]
+  },
+  {
+   "id": "cmq2",
+   "title": "Coursera · Mini quiz 2",
+   "subtitle": "Mini quiz Chương 2 (1945 – 1975) trên Coursera VNR202 · 10 câu",
+   "questions": [
+    {
+     "n": 1,
+     "ch": 2,
+     "q": "Hội Liên hiệp quốc dân Việt Nam (Liên Việt) được thành lập trong năm 1946 do ai làm Hội trưởng?",
+     "o": {
+      "A": "Luật sư Nguyễn Hữu Thọ",
+      "B": "Đồng chí Tôn Đức Thắng",
+      "C": "Ông Vĩnh Thụy (cựu hoàng Bảo Đại)",
+      "D": "Cụ Huỳnh Thúc Kháng"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.135)",
+     "why": "Hội Liên hiệp quốc dân Việt Nam (Liên Việt) được thành lập năm 1946 do cụ Huỳnh Thúc Kháng làm Hội trưởng, đồng chí Tôn Đức Thắng làm Hội phó.",
+     "notes": {
+      "A": "Nguyễn Hữu Thọ là Chủ tịch Mặt trận Dân tộc giải phóng miền Nam (1960).",
+      "B": "Tôn Đức Thắng làm Hội phó.",
+      "C": "Vĩnh Thụy là Cố vấn tối cao của Chính phủ."
+     }
+    },
+    {
+     "n": 2,
+     "ch": 2,
+     "q": "Phiên họp đầu tiên của Chính phủ lâm thời (ngày 3/9/1945) do Chủ tịch Hồ Chí Minh chủ trì đã xác định nhiệm vụ lớn trước mắt là gì?",
+     "o": {
+      "A": "Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm",
+      "B": "Hòa hoãn với quân Tưởng, nhân nhượng với Pháp và rút vào bí mật",
+      "C": "Tổng tuyển cử, ban hành Hiến pháp và lập Chính phủ liên hiệp",
+      "D": "Cải cách ruộng đất, cải tạo công thương nghiệp và hợp tác hóa"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.131)",
+     "why": "Ngày 3/9/1945, phiên họp đầu tiên của Chính phủ lâm thời do Chủ tịch Hồ Chí Minh chủ trì xác định nhiệm vụ lớn trước mắt: diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm.",
+     "notes": {
+      "B": "Sách lược với Tưởng và Pháp là chủ trương sau đó, không phải nội dung phiên họp này.",
+      "C": "Tổng tuyển cử, Hiến pháp là những việc làm để thực hiện nhiệm vụ, không phải ba nhiệm vụ lớn.",
+      "D": "Là nhiệm vụ ở miền Bắc sau 1954."
+     },
+     "tip": "Ba thứ giặc: đói, dốt, ngoại xâm."
+    },
+    {
+     "n": 3,
+     "ch": 2,
+     "q": "Giáo trình đánh giá Chiến dịch Biên giới thu đông 1950 có điểm nổi bật nào?",
+     "o": {
+      "A": "Là chiến dịch kết thúc cuộc kháng chiến chống thực dân Pháp",
+      "B": "Là chiến dịch đập tan âm mưu đánh nhanh thắng nhanh của thực dân Pháp",
+      "C": "Là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công",
+      "D": "Là chiến dịch đầu tiên do quân và dân Nam Bộ chủ động mở"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.160)",
+     "why": "Chiến dịch Biên giới thu đông 1950 là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công; Chủ tịch Hồ Chí Minh đi thị sát và trực tiếp chỉ đạo.",
+     "notes": {
+      "A": "Chiến dịch kết thúc kháng chiến là Điện Biên Phủ (1954).",
+      "B": "Đánh bại “đánh nhanh thắng nhanh” là Chiến dịch Việt Bắc thu đông 1947.",
+      "D": "Chiến dịch diễn ra ở biên giới Việt – Trung, không phải Nam Bộ."
+     }
+    },
+    {
+     "n": 4,
+     "ch": 2,
+     "q": "Chiến dịch quân sự nào của quân và dân ta đã đập tan cố gắng chiến tranh cao nhất của thực dân Pháp và can thiệp Mỹ, làm phá sản hoàn toàn kế hoạch Nava?",
+     "o": {
+      "A": "Chiến dịch Điện Biên Phủ năm 1954",
+      "B": "Chiến dịch Thượng Lào năm 1953",
+      "C": "Chiến dịch Việt Bắc Thu đông năm 1947",
+      "D": "Chiến dịch Biên giới Thu đông năm 1950"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Mini quiz Chương 2",
+     "why": "Điện Biên Phủ là trận quyết chiến chiến lược, đập tan tập đoàn cứ điểm mạnh nhất Đông Dương, làm phá sản hoàn toàn Kế hoạch Nava và xoay chuyển cục diện chiến tranh.",
+     "notes": {
+      "B": "Thượng Lào nằm trong Đông Xuân 1953 – 1954, chỉ làm phân tán lực lượng địch.",
+      "C": "Việt Bắc 1947 đánh bại “đánh nhanh thắng nhanh”, chưa có Kế hoạch Nava.",
+      "D": "Kế hoạch Nava ra đời năm 1953, sau Chiến dịch Biên giới."
+     }
+    },
+    {
+     "n": 5,
+     "ch": 2,
+     "q": "Trong Cương lĩnh ruộng đất được thông qua tại Hội nghị toàn quốc lần thứ nhất của Đảng (tháng 11 năm 1953), chủ trương cụ thể nào đã được xác định để thực hiện mục tiêu người cày có ruộng?",
+     "o": {
+      "A": "Tịch thu toàn bộ ruộng đất của giai cấp địa chủ để chia đều mà không phân biệt thái độ chính trị",
+      "B": "Tạm hoãn việc cải cách ruộng đất để tập trung toàn lực cho nhiệm vụ giảm tô, giảm tức",
+      "C": "Vận động nông dân tự nguyện đưa ruộng đất vào sản xuất tập thể trong các hợp tác xã",
+      "D": "Phát động quần chúng triệt để giảm tô, thực hiện giảm tức và tiến hành cải cách ruộng đất"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Mini quiz Chương 2",
+     "why": "Hội nghị Trung ương 5 và Hội nghị toàn quốc lần thứ nhất (11/1953) thông qua Cương lĩnh ruộng đất: phát động quần chúng triệt để giảm tô, thực hiện giảm tức và tiến hành cải cách ruộng đất, thực hiện người cày có ruộng.",
+     "notes": {
+      "A": "Chính sách có phân biệt đối xử theo thái độ chính trị của địa chủ.",
+      "B": "Cương lĩnh chủ trương tiến hành cải cách ruộng đất, không tạm hoãn.",
+      "C": "Hợp tác hóa là việc sau 1958."
+     }
+    },
+    {
+     "n": 6,
+     "ch": 3,
+     "q": "Theo đường lối của Đại hội III (năm 1960), cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò như thế nào đối với sự nghiệp giải phóng miền Nam?",
+     "o": {
+      "A": "Giữ vai trò là căn cứ địa cách mạng và hậu phương lớn cung cấp sức người, sức của",
+      "B": "Giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam khỏi ách thống trị của đế quốc Mỹ và tay sai",
+      "C": "Là lực lượng hỗ trợ cho cuộc đấu tranh ngoại giao của Chính phủ trên bàn đàm phán",
+      "D": "Giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Mini quiz Chương 2",
+     "why": "Đại hội III: cách mạng dân tộc dân chủ nhân dân ở miền Nam có vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam khỏi ách thống trị của đế quốc Mỹ và tay sai.",
+     "notes": {
+      "A": "Căn cứ địa, hậu phương lớn là vai trò của miền Bắc.",
+      "C": "Không phải cách diễn đạt của Đại hội III.",
+      "D": "“Quyết định nhất” là vai trò của cách mạng miền Bắc."
+     },
+     "tip": "Miền Bắc quyết định nhất, miền Nam quyết định trực tiếp."
+    },
+    {
+     "n": 7,
+     "ch": 3,
+     "q": "Trên cơ sở miền Bắc đã hoàn thành kế hoạch ba năm cải tạo xã hội chủ nghĩa (1958 - 1960), Đại hội lần thứ III của Đảng đã đề ra kế hoạch nào?",
+     "o": {
+      "A": "Kế hoạch nhà nước 5 năm lần thứ hai (1976 - 1980)",
+      "B": "Kế hoạch ba năm cải tạo xã hội chủ nghĩa (1958 - 1960)",
+      "C": "Kế hoạch nhà nước 5 năm lần thứ nhất (1961 - 1965)",
+      "D": "Kế hoạch ba năm khôi phục kinh tế (1955 - 1957)"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.198)",
+     "why": "Đại hội III đề ra và chỉ đạo thực hiện Kế hoạch nhà nước 5 năm lần thứ nhất (1961 - 1965) nhằm xây dựng bước đầu cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội.",
+     "notes": {
+      "A": "Kế hoạch 1976 – 1980 do Đại hội IV đề ra.",
+      "B": "Kế hoạch này đã hoàn thành trước Đại hội III.",
+      "D": "Kế hoạch khôi phục kinh tế diễn ra trước đó."
+     }
+    },
+    {
+     "n": 8,
+     "ch": 3,
+     "q": "Thắng lợi lịch sử của việc ký kết Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam (ngày 27 tháng 1 năm 1973) đã đem lại bước ngoặt chiến lược quyết định nào cho cuộc kháng chiến chống Mỹ, cứu nước?",
+     "o": {
+      "A": "Chấm dứt hoàn toàn mọi sự can thiệp quân sự và viện trợ kinh tế của đế quốc Mỹ đối với chính quyền Nguyễn Văn Thiệu",
+      "B": "Buộc chính quyền Sài Gòn chấp nhận đầu hàng vô điều kiện và xóa bỏ hoàn toàn bộ máy kìm kẹp ở miền Nam",
+      "C": "Giải phóng hoàn toàn các đô thị lớn ở miền Nam và thành lập chính quyền liên hợp ba thành phần ở Trung ương",
+      "D": "Buộc đế quốc Mỹ phải chấm dứt chiến tranh, rút hết quân viễn chinh và quân đồng minh ra khỏi miền Nam, làm thay đổi tương quan lực lượng có lợi cho cách mạng"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Mini quiz Chương 2",
+     "why": "Hiệp định Paris hoàn thành mục tiêu “đánh cho Mỹ cút”: quân Mỹ và chư hầu phải rút hết khỏi miền Nam, chính quyền Sài Gòn mất chỗ dựa quân sự trực tiếp, tạo thời cơ để tiến lên “đánh cho ngụy nhào”.",
+     "notes": {
+      "A": "Mỹ vẫn tiếp tục viện trợ cho chính quyền Thiệu sau 1973.",
+      "B": "Chính quyền Sài Gòn chỉ sụp đổ ngày 30/4/1975.",
+      "C": "Các đô thị chỉ được giải phóng năm 1975."
+     },
+     "tip": "Paris 1973: “đánh cho Mỹ cút”; 1975: “đánh cho ngụy nhào”."
+    },
+    {
+     "n": 9,
+     "ch": 3,
+     "q": "Ngày 15/2/1961, các lực lượng vũ trang ở miền Nam được thống nhất với tên gọi nào?",
+     "o": {
+      "A": "Đội Việt Nam tuyên truyền giải phóng quân",
+      "B": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam",
+      "C": "Cứu quốc quân miền Nam Việt Nam",
+      "D": "Quân giải phóng miền Nam Việt Nam"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.202)",
+     "why": "Ngày 15/2/1961, các lực lượng vũ trang ở miền Nam được thống nhất với tên gọi Quân giải phóng miền Nam Việt Nam.",
+     "notes": {
+      "A": "Đội Việt Nam tuyên truyền giải phóng quân thành lập ngày 22/12/1944.",
+      "B": "Mặt trận Dân tộc giải phóng là tổ chức chính trị, ra đời 20/12/1960.",
+      "C": "Cứu quốc quân là lực lượng ở Việt Bắc thời kỳ 1941 – 1945."
+     }
+    },
+    {
+     "n": 10,
+     "ch": 3,
+     "q": "Ý nghĩa lịch sử quan trọng nhất của cuộc Tổng tiến công và nổi dậy Tết Mậu Thân năm 1968 là gì?",
+     "o": {
+      "A": "Đánh bại hoàn toàn chiến lược Việt Nam hóa chiến tranh của Tổng thống Nixon",
+      "B": "Làm lung lay ý chí xâm lược của đế quốc Mỹ, buộc chúng phải tuyên bố xuống thang chiến tranh và ngồi vào bàn đàm phán Paris",
+      "C": "Giải phóng hoàn toàn các thành phố và thị xã trên toàn miền Nam",
+      "D": "Buộc quân đội Sài Gòn và chính quyền Nguyễn Văn Thiệu đầu hàng vô điều kiện"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Mini quiz Chương 2",
+     "why": "Tổng tiến công và nổi dậy Tết Mậu Thân 1968 làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ tuyên bố “phi Mỹ hóa” chiến tranh, ngừng ném bom miền Bắc và ngồi vào bàn đàm phán ở Paris.",
+     "notes": {
+      "A": "“Việt Nam hóa chiến tranh” ra đời từ 1969, sau Mậu Thân.",
+      "C": "Ta không giữ được các đô thị sau Mậu Thân.",
+      "D": "Chính quyền Thiệu đầu hàng ngày 30/4/1975."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cfq",
+   "title": "Coursera · Final quiz",
+   "subtitle": "Final quiz cả 3 chương trên Coursera VNR202 · 20 câu",
+   "questions": [
+    {
+     "n": 1,
+     "ch": 0,
+     "q": "Cuộc khai thác thuộc địa lần thứ hai của thực dân Pháp ở Việt Nam diễn ra trong khoảng thời gian nào?",
+     "o": {
+      "A": "Từ năm 1930 đến năm 1945",
+      "B": "Từ năm 1858 đến năm 1884",
+      "C": "Từ năm 1897 đến năm 1914",
+      "D": "Từ năm 1919 đến năm 1929"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.39)",
+     "why": "Thực dân Pháp tiến hành khai thác thuộc địa lần thứ nhất (1897 - 1914) và lần thứ hai (1919 - 1929).",
+     "notes": {
+      "A": "Là thời kỳ Đảng lãnh đạo đấu tranh giành chính quyền.",
+      "B": "Là thời kỳ Pháp xâm lược Việt Nam.",
+      "C": "Là cuộc khai thác thuộc địa lần thứ nhất."
+     },
+     "tip": "Khai thác lần 1: 1897 – 1914; lần 2: 1919 – 1929."
+    },
+    {
+     "n": 2,
+     "ch": 0,
+     "q": "Giáo trình đánh giá như thế nào về Hội Việt Nam Cách mạng Thanh niên?",
+     "o": {
+      "A": "Đã là chính đảng cộng sản đầu tiên của giai cấp công nhân Việt Nam",
+      "B": "Là tổ chức theo khuynh hướng dân chủ tư sản, đối lập với chủ nghĩa Mác",
+      "C": "Là tổ chức mặt trận dân tộc thống nhất đầu tiên do Đảng lập ra",
+      "D": "Chưa phải là chính đảng cộng sản, nhưng là tổ chức tiền thân của các tổ chức cộng sản"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.58)",
+     "why": "Hội Việt Nam Cách mạng Thanh niên chưa phải là chính đảng cộng sản, nhưng chương trình hành động đã thể hiện lập trường của giai cấp công nhân, là tổ chức tiền thân dẫn tới sự ra đời của các tổ chức cộng sản ở Việt Nam.",
+     "notes": {
+      "A": "Hội chưa phải là chính đảng cộng sản.",
+      "B": "Hội truyền bá chủ nghĩa Mác - Lênin, không theo khuynh hướng dân chủ tư sản.",
+      "C": "Hội ra đời năm 1925, trước khi có Đảng."
+     }
+    },
+    {
+     "n": 3,
+     "ch": 0,
+     "q": "Ngày 17/6/1929, đại biểu các tổ chức cộng sản ở Bắc Kỳ họp tại số nhà 312, phố Khâm Thiên (Hà Nội) đã thành lập tổ chức nào?",
+     "o": {
+      "A": "An Nam Cộng sản Đảng",
+      "B": "Đông Dương Cộng sản Liên đoàn",
+      "C": "Đông Dương Cộng sản Đảng",
+      "D": "Đảng Cộng sản Việt Nam"
+     },
+     "ans": "C",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.59)",
+     "why": "Ngày 17/6/1929, đại biểu các tổ chức cộng sản ở Bắc Kỳ họp tại số nhà 312 Khâm Thiên (Hà Nội), quyết định thành lập Đông Dương Cộng sản Đảng.",
+     "notes": {
+      "A": "An Nam Cộng sản Đảng do Hội Thanh niên ở Nam Kỳ lập (8/1929).",
+      "B": "Đông Dương Cộng sản Liên đoàn do Tân Việt chuyển thành (9/1929).",
+      "D": "Đảng Cộng sản Việt Nam thành lập ngày 3/2/1930."
+     },
+     "tip": "312 Khâm Thiên → Đông Dương Cộng sản Đảng."
+    },
+    {
+     "n": 4,
+     "ch": 1,
+     "q": "Hội nghị toàn quốc của Đảng họp ở Tân Trào (14 và 15/8/1945) đã quyết định vấn đề gì?",
+     "o": {
+      "A": "Phát động tổng khởi nghĩa giành chính quyền trước khi quân Đồng minh vào",
+      "B": "Lập Đội Việt Nam tuyên truyền giải phóng quân để chuẩn bị lực lượng",
+      "C": "Chờ quân Đồng minh vào giải giáp quân Nhật rồi mới khởi nghĩa",
+      "D": "Thương lượng với Nhật để Nhật trao trả độc lập một cách hòa bình"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.111)",
+     "why": "Hội nghị toàn quốc do Hồ Chí Minh và Tổng Bí thư Trường Chinh chủ trì quyết định phát động toàn dân tổng khởi nghĩa giành chính quyền từ tay phát xít Nhật trước khi quân Đồng minh vào Đông Dương.",
+     "notes": {
+      "B": "Đội Việt Nam tuyên truyền giải phóng quân lập ngày 22/12/1944.",
+      "C": "Đảng chủ trương giành chính quyền trước khi Đồng minh vào.",
+      "D": "Đảng không chủ trương thương lượng với Nhật."
+     }
+    },
+    {
+     "n": 5,
+     "ch": 1,
+     "q": "Đại hội quốc dân họp tại Tân Trào (8/1945) đã quyết định những vấn đề gì?",
+     "o": {
+      "A": "Thành lập Đảng Cộng sản Việt Nam, thông qua Chánh cương vắn tắt",
+      "B": "Tán thành tổng khởi nghĩa, thông qua 10 chính sách lớn của Việt Minh",
+      "C": "Ký Hiệp định Sơ bộ với Pháp để đẩy quân Tưởng về nước",
+      "D": "Bầu Quốc hội khóa I và thông qua Hiến pháp năm 1946"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.112)",
+     "why": "Đại hội quốc dân (khoảng 60 đại biểu) tán thành quyết định tổng khởi nghĩa của Đảng, thông qua 10 chính sách lớn của Việt Minh, lập Ủy ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch.",
+     "notes": {
+      "A": "Đảng thành lập ngày 3/2/1930 tại Hương Cảng.",
+      "C": "Hiệp định Sơ bộ ký ngày 6/3/1946.",
+      "D": "Tổng tuyển cử bầu Quốc hội ngày 6/1/1946; Hiến pháp thông qua 11/1946."
+     }
+    },
+    {
+     "n": 6,
+     "ch": 1,
+     "q": "Theo giáo trình, nước Việt Nam Dân chủ Cộng hòa ra đời từ Cách mạng Tháng Tám năm 1945 có vị trí như thế nào?",
+     "o": {
+      "A": "Là nhà nước xã hội chủ nghĩa đầu tiên trên thế giới",
+      "B": "Là nhà nước quân chủ lập hiến đầu tiên ở Đông Dương",
+      "C": "Là nhà nước dân chủ tư sản đầu tiên ở châu Á",
+      "D": "Là nhà nước của nhân dân đầu tiên ở Đông Nam Á"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.122)",
+     "why": "Cách mạng Tháng Tám lập nên nước Việt Nam Dân chủ Cộng hòa, nhà nước của nhân dân đầu tiên ở Đông Nam Á, giải quyết thành công vấn đề chính quyền.",
+     "notes": {
+      "A": "Nhà nước xã hội chủ nghĩa đầu tiên là nước Nga Xô viết (1917).",
+      "B": "Cách mạng Tháng Tám lật đổ chế độ quân chủ.",
+      "C": "Không phải nhà nước dân chủ tư sản."
+     }
+    },
+    {
+     "n": 7,
+     "ch": 1,
+     "q": "Cuộc biểu tình của nông dân Hưng Nguyên (Nghệ An) bị thực dân Pháp đàn áp dữ dội diễn ra vào ngày nào?",
+     "o": {
+      "A": "Ngày 12/9/1930",
+      "B": "Ngày 3/2/1930",
+      "C": "Ngày 18/11/1930",
+      "D": "Ngày 1/5/1930"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.73)",
+     "why": "Cuộc biểu tình của nông dân Hưng Nguyên ngày 12/9/1930 bị đàn áp dữ dội, máy bay Pháp ném bom giết chết 171 người.",
+     "notes": {
+      "B": "3/2/1930 là ngày thành lập Đảng.",
+      "C": "18/11/1930 là ngày ra Chỉ thị lập Hội Phản đế đồng minh.",
+      "D": "1/5/1930 là đợt đấu tranh nhân ngày Quốc tế lao động."
+     }
+    },
+    {
+     "n": 8,
+     "ch": 2,
+     "q": "Hiệp ước Trùng Khánh (Hiệp ước Hoa - Pháp, ngày 28/2/1946) có nội dung thỏa thuận chủ yếu nào liên quan đến Việt Nam?",
+     "o": {
+      "A": "Pháp rút toàn bộ quân đội khỏi Đông Dương trong 5 năm",
+      "B": "Để Pháp đưa quân ra Bắc vĩ tuyến 16 giải giáp quân đội Nhật",
+      "C": "Chia cắt Việt Nam tạm thời tại vĩ tuyến 17",
+      "D": "Công nhận Việt Nam là một quốc gia tự do trong Liên hiệp Pháp"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.139)",
+     "why": "Hiệp ước Trùng Khánh (28/2/1946) giữa Pháp và Trung Hoa dân quốc thỏa thuận để Pháp đưa quân ra Bắc vĩ tuyến 16 thay quân Tưởng giải giáp quân Nhật.",
+     "notes": {
+      "A": "Hiệp định Sơ bộ quy định quân Pháp rút dần trong 5 năm, không phải Hiệp ước Trùng Khánh.",
+      "C": "Vĩ tuyến 17 là của Hiệp định Giơnevơ (1954).",
+      "D": "Là nội dung Hiệp định Sơ bộ 6/3/1946."
+     }
+    },
+    {
+     "n": 9,
+     "ch": 2,
+     "q": "Theo đường lối kháng chiến của Đảng, mục tiêu của cuộc kháng chiến chống thực dân Pháp là gì?",
+     "o": {
+      "A": "Đánh đổ thực dân Pháp, giành độc lập, tự do, thống nhất hoàn toàn",
+      "B": "Buộc Pháp công nhận Việt Nam là quốc gia tự do trong Liên hiệp Pháp",
+      "C": "Đánh đổ phong kiến, tiến hành cải cách ruộng đất trong cả nước",
+      "D": "Giữ vững chính quyền ở miền Bắc, chia sẻ quyền lợi ở miền Nam"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.150)",
+     "why": "Mục tiêu của cuộc kháng chiến là đánh đổ thực dân Pháp xâm lược, giành độc lập, tự do, thống nhất hoàn toàn; vì nền tự do dân chủ và góp phần bảo vệ hòa bình thế giới.",
+     "notes": {
+      "B": "Là nhượng bộ tạm thời trong Hiệp định Sơ bộ, không phải mục tiêu kháng chiến.",
+      "C": "Cải cách ruộng đất không phải mục tiêu chính của kháng chiến.",
+      "D": "Đảng chủ trương thống nhất hoàn toàn, không chia sẻ quyền lợi."
+     }
+    },
+    {
+     "n": 10,
+     "ch": 2,
+     "q": "Hội nghị Giơnevơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương khai mạc ngày nào và đàm phán trong bao lâu?",
+     "o": {
+      "A": "Khai mạc ngày 8/5/1954, đàm phán trong 4 năm 8 tháng",
+      "B": "Khai mạc ngày 8/5/1954, đàm phán trong 75 ngày",
+      "C": "Khai mạc ngày 7/5/1954, đàm phán trong 56 ngày",
+      "D": "Khai mạc ngày 13/5/1954, đàm phán trong 75 ngày"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.173)",
+     "why": "Hội nghị Giơnevơ khai mạc ngày 8/5/1954; trải qua 75 ngày đàm phán với 8 phiên họp toàn thể và 23 phiên họp cấp trưởng đoàn.",
+     "notes": {
+      "A": "4 năm 8 tháng là thời gian đàm phán Hiệp định Paris (1968 – 1973).",
+      "C": "7/5/1954 là ngày kết thúc Chiến dịch Điện Biên Phủ; 56 ngày đêm là độ dài chiến dịch.",
+      "D": "13/3/1954 là ngày mở màn Chiến dịch Điện Biên Phủ."
+     },
+     "tip": "Điện Biên Phủ 56 ngày đêm, kết thúc 7/5; Giơnevơ khai mạc 8/5, đàm phán 75 ngày."
+    },
+    {
+     "n": 11,
+     "ch": 3,
+     "q": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) đã bầu ai làm Bí thư thứ nhất Ban Chấp hành Trung ương?",
+     "o": {
+      "A": "Đồng chí Lê Đức Thọ",
+      "B": "Đồng chí Lê Duẩn",
+      "C": "Đồng chí Hồ Chí Minh",
+      "D": "Đồng chí Trường Chinh"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.193)",
+     "why": "Đại hội III bầu lại Hồ Chí Minh làm Chủ tịch Đảng, đồng chí Lê Duẩn được bầu làm Bí thư thứ nhất Ban Chấp hành Trung ương.",
+     "notes": {
+      "A": "Lê Đức Thọ là cố vấn đặc biệt tại Hội nghị Paris.",
+      "C": "Hồ Chí Minh được bầu làm Chủ tịch Đảng.",
+      "D": "Trường Chinh làm Tổng Bí thư 1941 – 1956 và từ 7/1986."
+     }
+    },
+    {
+     "n": 12,
+     "ch": 3,
+     "q": "Trong cuộc kháng chiến chống Mỹ, khẩu hiệu chung của nhân dân cả nước theo tinh thần Nghị quyết Trung ương lần thứ 11 và 12 (1965) là gì?",
+     "o": {
+      "A": "\"Tất cả để đánh thắng giặc Mỹ xâm lược\"",
+      "B": "\"Dân tộc trên hết, Tổ quốc trên hết\"",
+      "C": "\"Phá kho thóc, giải quyết nạn đói\"",
+      "D": "\"Tăng gia sản xuất ngay, tăng gia sản xuất nữa\""
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.209)",
+     "why": "Hội nghị Trung ương 11 và 12 (1965) xác định: Mỹ đặt chân ở đâu, mọi người Việt Nam đều có nghĩa vụ tiêu diệt chúng; khẩu hiệu chung của nhân dân cả nước là “Tất cả để đánh thắng giặc Mỹ xâm lược”.",
+     "notes": {
+      "B": "Là tinh thần chuyển hướng chiến lược 1939 – 1941.",
+      "C": "Là khẩu hiệu năm 1945 trong cao trào kháng Nhật.",
+      "D": "Là lời kêu gọi chống giặc đói sau Cách mạng Tháng Tám."
+     }
+    },
+    {
+     "n": 13,
+     "ch": 4,
+     "q": "Đại hội lần thứ IV của Đảng (12/1976) khẳng định thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước được ghi vào lịch sử dân tộc như thế nào?",
+     "o": {
+      "A": "Như một thắng lợi có ý nghĩa khu vực",
+      "B": "Như một bước ngoặt vĩ đại đầu tiên",
+      "C": "Như cuộc tổng diễn tập cho cách mạng",
+      "D": "Như một trong những trang chói lọi nhất"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.234)",
+     "why": "Đại hội IV khẳng định thắng lợi của sự nghiệp kháng chiến chống Mỹ, cứu nước mãi mãi được ghi vào lịch sử dân tộc như một trong những trang chói lọi nhất.",
+     "notes": {
+      "A": "Thắng lợi có tầm vóc quốc tế và tính thời đại sâu sắc.",
+      "B": "“Bước ngoặt vĩ đại” thường dùng cho việc thành lập Đảng.",
+      "C": "“Tổng diễn tập” là phong trào 1930 – 1931 và 1936 – 1939."
+     }
+    },
+    {
+     "n": 14,
+     "ch": 3,
+     "q": "Bộ Tư lệnh Chiến dịch Hồ Chí Minh (4/1975) do ai làm Tư lệnh?",
+     "o": {
+      "A": "Đại tướng Võ Nguyên Giáp",
+      "B": "Đồng chí Phạm Hùng",
+      "C": "Đồng chí Trần Văn Trà",
+      "D": "Đại tướng Văn Tiến Dũng"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz (giáo trình tr.232)",
+     "why": "Bộ Tư lệnh Chiến dịch Hồ Chí Minh do Đại tướng Văn Tiến Dũng làm Tư lệnh, đồng chí Phạm Hùng làm Chính ủy, đồng chí Trần Văn Trà làm Phó Tư lệnh.",
+     "notes": {
+      "A": "Võ Nguyên Giáp chỉ đạo chung từ Bộ Chính trị, Quân ủy Trung ương.",
+      "B": "Phạm Hùng làm Chính ủy.",
+      "C": "Trần Văn Trà làm Phó Tư lệnh."
+     }
+    },
+    {
+     "n": 15,
+     "ch": 4,
+     "q": "Hội nghị Trung ương 8 khóa V (tháng 6 năm 1985) chủ trương xóa bỏ cơ chế tập trung quan liêu bao cấp thông qua khâu đột phá nào?",
+     "o": {
+      "A": "Lấy việc mở rộng quan hệ ngoại giao đa phương làm khâu đột phá",
+      "B": "Lấy việc phát triển kinh tế tư nhân làm khâu đột phá",
+      "C": "Lấy việc khoán sản phẩm trong nông nghiệp làm khâu đột phá",
+      "D": "Lấy cải cách giá, lương, tiền làm khâu đột phá để chuyển sang cơ chế hạch toán kinh doanh"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz",
+     "why": "Hội nghị Trung ương 8 khóa V (6/1985), bước đột phá thứ hai, quyết định dứt khoát xóa bỏ cơ chế bao cấp, thực hiện cơ chế một giá, lấy giá - lương - tiền làm khâu đột phá để chuyển sang hạch toán kinh doanh.",
+     "notes": {
+      "A": "Đa phương hóa quan hệ đối ngoại là chủ trương từ Đại hội VII.",
+      "B": "Kinh tế tư nhân chưa phải khâu đột phá năm 1985.",
+      "C": "Khoán sản phẩm là Chỉ thị 100 (1981), bước đột phá đầu tiên."
+     },
+     "tip": "Đột phá 1: Chỉ thị 100 (1981); đột phá 2: TW 8 khóa V (1985) giá – lương – tiền; đột phá 3: Bộ Chính trị 8/1986."
+    },
+    {
+     "n": 16,
+     "ch": 4,
+     "q": "Chỉ thị 100-CT/TW (tháng 1 năm 1981) của Ban Bí thư được xem là bước đột phá đầu tiên về đổi mới kinh tế vì chủ trương việc gì?",
+     "o": {
+      "A": "Khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp",
+      "B": "Dứt khoát xóa bỏ cơ chế tập trung quan liêu, hành chính, bao cấp",
+      "C": "Cho phép đảng viên làm kinh tế tư nhân, kể cả kinh tế tư bản tư nhân",
+      "D": "Đảm bảo nông dân có thu nhập từ 40 phần trăm sản lượng khoán trở lên"
+     },
+     "ans": "A",
+     "src": "Coursera VNR202, Final quiz",
+     "why": "Chỉ thị 100-CT/TW (Khoán 100) chủ trương khoán sản phẩm đến nhóm và người lao động trong hợp tác xã nông nghiệp, gắn lợi ích người nông dân với sản phẩm cuối cùng; là bước đột phá đầu tiên.",
+     "notes": {
+      "B": "Là nội dung Hội nghị Trung ương 8 khóa V (1985).",
+      "C": "Cho đảng viên làm kinh tế tư nhân là chủ trương của Đại hội X (2006).",
+      "D": "Bảo đảm thu nhập 40% sản lượng khoán là của Nghị quyết 10 (Khoán 10, năm 1988)."
+     }
+    },
+    {
+     "n": 17,
+     "ch": 4,
+     "q": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (năm 1996) đưa ra nhận định quan trọng nào về tình hình đất nước sau 10 năm tiến hành công cuộc đổi mới?",
+     "o": {
+      "A": "Nước ta đã ra khỏi tình trạng nước nghèo, kém phát triển và đạt mức thu nhập trung bình",
+      "B": "Nước ta đã ra khỏi khủng hoảng kinh tế xã hội, cho phép chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa",
+      "C": "Nước ta đã thoát khỏi sự bao vây, cấm vận hoàn toàn của các nước đế quốc",
+      "D": "Nước ta cơ bản trở thành một nước công nghiệp theo hướng hiện đại"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Final quiz",
+     "why": "Đại hội VIII (1996) đánh giá sau 10 năm Đổi mới, nước ta đã ra khỏi khủng hoảng kinh tế - xã hội, hoàn thành nhiệm vụ chặng đường đầu, cho phép chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.",
+     "notes": {
+      "A": "Ra khỏi tình trạng kém phát triển là nhận định của Đại hội XI (2011) về năm 2008.",
+      "C": "Không phải nhận định trọng tâm của Đại hội VIII.",
+      "D": "Mục tiêu trở thành nước công nghiệp đặt cho năm 2020, chưa đạt."
+     }
+    },
+    {
+     "n": 18,
+     "ch": 4,
+     "q": "Tại Đại hội đại biểu toàn quốc lần thứ VI (năm 1986), Đảng xác định đặc biệt chú trọng ba chương trình kinh tế lớn tập trung vào lĩnh vực nào?",
+     "o": {
+      "A": "Phát triển nguồn nhân lực, kết cấu hạ tầng và hoàn thiện thể chế",
+      "B": "Công nghiệp nặng, công nghiệp nhẹ và nông nghiệp",
+      "C": "Giáo dục đào tạo, khoa học công nghệ và phát triển văn hóa",
+      "D": "Lương thực thực phẩm, hàng tiêu dùng và hàng xuất khẩu"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz",
+     "why": "Đại hội VI điều chỉnh cơ cấu đầu tư, tập trung thực hiện ba chương trình kinh tế lớn: lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu.",
+     "notes": {
+      "A": "Ba đột phá chiến lược (thể chế, nhân lực, hạ tầng) là của Đại hội XI (2011).",
+      "B": "Không phải ba chương trình của Đại hội VI.",
+      "C": "Không phải ba chương trình kinh tế."
+     },
+     "tip": "Ba chương trình kinh tế: lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu."
+    },
+    {
+     "n": 19,
+     "ch": 4,
+     "q": "Tại Đại hội đại biểu toàn quốc lần thứ XII (năm 2016), trước diễn biến phức tạp ở khu vực và quốc tế, một trong những nhiệm vụ trọng tâm được Đảng đề ra về quốc phòng, an ninh là kiên quyết, kiên trì đấu tranh bảo vệ vững chắc điều gì?",
+     "o": {
+      "A": "Thành quả phát triển kinh tế và nâng cao đời sống nhân dân",
+      "B": "An ninh chính trị, trật tự an toàn xã hội",
+      "C": "Sự lãnh đạo tuyệt đối của Đảng đối với lực lượng vũ trang nhân dân",
+      "D": "Độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc"
+     },
+     "ans": "D",
+     "src": "Coursera VNR202, Final quiz",
+     "why": "Đại hội XII xác định một trong những nhiệm vụ trọng tâm là kiên quyết, kiên trì đấu tranh bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc, giữ vững môi trường hòa bình để phát triển.",
+     "notes": {
+      "A": "Không phải đối tượng của nhiệm vụ quốc phòng được nêu.",
+      "B": "Là một phần nhiệm vụ an ninh nhưng không phải cụm từ được hỏi.",
+      "C": "Là nguyên tắc xây dựng lực lượng vũ trang, không phải đối tượng cần bảo vệ."
+     }
+    },
+    {
+     "n": 20,
+     "ch": 4,
+     "q": "Hội nghị lần thứ năm Ban Chấp hành Trung ương Đảng khóa XII (tháng 5 năm 2017) đã ban hành Nghị quyết khẳng định vai trò của khu vực kinh tế nào là một động lực quan trọng của nền kinh tế?",
+     "o": {
+      "A": "Kinh tế nhà nước",
+      "B": "Kinh tế tư nhân",
+      "C": "Kinh tế có vốn đầu tư nước ngoài",
+      "D": "Kinh tế tập thể"
+     },
+     "ans": "B",
+     "src": "Coursera VNR202, Final quiz",
+     "why": "Nghị quyết 10-NQ/TW của Hội nghị Trung ương 5 khóa XII khẳng định phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+     "notes": {
+      "A": "Kinh tế nhà nước giữ vai trò chủ đạo.",
+      "C": "Không phải nội dung Nghị quyết 10-NQ/TW.",
+      "D": "Kinh tế tập thể cùng kinh tế nhà nước là nền tảng, không phải nội dung Nghị quyết này."
+     },
+     "tip": "Kinh tế nhà nước chủ đạo, kinh tế tư nhân là động lực quan trọng."
     }
    ]
   }

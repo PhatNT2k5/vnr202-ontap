@@ -347,6 +347,61 @@ Sinh từ `scripts/data/midterm.json` bằng `scripts/build_midterm.py`. Đừng
 | 29 | **A** | Thà chết tự do còn hơn sống nô lệ | Kiến thức lịch sử (giáo trình tr.65) (trùng seb199 câu 19) |
 | 30 | **B** | Sự lãnh đạo của Đảng | Giáo trình LSĐ CSVN tr.56 |
 
+## Coursera · Mini quiz 1
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **C** | Thiếu đường lối chính trị đúng đắn và tổ chức cách mạng tiên phong | Coursera VNR202, Mini quiz Chương 1 |
+| 2 | **C** | Đưa cán bộ vào nhà máy, hầm mỏ để rèn luyện lập trường giai cấp và truyền bá chủ nghĩa Mác - Lênin vào phong trào công nhân | Coursera VNR202, Mini quiz Chương 1 |
+| 3 | **C** | Giai cấp công nhân và giai cấp nông dân | Coursera VNR202, Mini quiz Chương 1 |
+| 4 | **B** | Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản | Coursera VNR202, Mini quiz Chương 1 (bài làm chọn D, bị chấm sai) |
+| 5 | **C** | Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, quyền lợi giai cấp phải phục tùng lợi ích quốc gia | Coursera VNR202, Mini quiz Chương 1 |
+| 6 | **B** | Chuẩn bị khởi nghĩa vũ trang | Coursera VNR202, Mini quiz Chương 1 (bài làm chọn A, bị chấm sai) |
+| 7 | **B** | Lập Mặt trận Dân chủ Đông Dương, bầu Nguyễn Văn Cừ làm Tổng Bí thư | Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.89) |
+| 8 | **D** | Hà Nội (19/8), Huế (23/8), Sài Gòn (25/8) | Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.114 – 115) |
+| 9 | **A** | Đồng chí Lê Hồng Phong | Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.85) |
+| 10 | **B** | Hội Phản đế đồng minh | Coursera VNR202, Mini quiz Chương 1 (giáo trình tr.78) |
+
+## Coursera · Mini quiz 2
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **D** | Cụ Huỳnh Thúc Kháng | Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.135) |
+| 2 | **A** | Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm | Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.131) |
+| 3 | **C** | Là chiến dịch quân sự lớn, quan trọng đầu tiên do quân ta chủ động tấn công | Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.160) |
+| 4 | **A** | Chiến dịch Điện Biên Phủ năm 1954 | Coursera VNR202, Mini quiz Chương 2 |
+| 5 | **D** | Phát động quần chúng triệt để giảm tô, thực hiện giảm tức và tiến hành cải cách ruộng đất | Coursera VNR202, Mini quiz Chương 2 |
+| 6 | **B** | Giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam khỏi ách thống trị của đế quốc Mỹ và tay sai | Coursera VNR202, Mini quiz Chương 2 |
+| 7 | **C** | Kế hoạch nhà nước 5 năm lần thứ nhất (1961 - 1965) | Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.198) |
+| 8 | **D** | Buộc đế quốc Mỹ phải chấm dứt chiến tranh, rút hết quân viễn chinh và quân đồng minh ra khỏi miền Nam, làm thay đổi tương quan lực lượng có lợi cho cách mạng | Coursera VNR202, Mini quiz Chương 2 |
+| 9 | **D** | Quân giải phóng miền Nam Việt Nam | Coursera VNR202, Mini quiz Chương 2 (giáo trình tr.202) |
+| 10 | **B** | Làm lung lay ý chí xâm lược của đế quốc Mỹ, buộc chúng phải tuyên bố xuống thang chiến tranh và ngồi vào bàn đàm phán Paris | Coursera VNR202, Mini quiz Chương 2 |
+
+## Coursera · Final quiz
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **D** | Từ năm 1919 đến năm 1929 | Coursera VNR202, Final quiz (giáo trình tr.39) |
+| 2 | **D** | Chưa phải là chính đảng cộng sản, nhưng là tổ chức tiền thân của các tổ chức cộng sản | Coursera VNR202, Final quiz (giáo trình tr.58) |
+| 3 | **C** | Đông Dương Cộng sản Đảng | Coursera VNR202, Final quiz (giáo trình tr.59) |
+| 4 | **A** | Phát động tổng khởi nghĩa giành chính quyền trước khi quân Đồng minh vào | Coursera VNR202, Final quiz (giáo trình tr.111) |
+| 5 | **B** | Tán thành tổng khởi nghĩa, thông qua 10 chính sách lớn của Việt Minh | Coursera VNR202, Final quiz (giáo trình tr.112) |
+| 6 | **D** | Là nhà nước của nhân dân đầu tiên ở Đông Nam Á | Coursera VNR202, Final quiz (giáo trình tr.122) |
+| 7 | **A** | Ngày 12/9/1930 | Coursera VNR202, Final quiz (giáo trình tr.73) |
+| 8 | **B** | Để Pháp đưa quân ra Bắc vĩ tuyến 16 giải giáp quân đội Nhật | Coursera VNR202, Final quiz (giáo trình tr.139) |
+| 9 | **A** | Đánh đổ thực dân Pháp, giành độc lập, tự do, thống nhất hoàn toàn | Coursera VNR202, Final quiz (giáo trình tr.150) |
+| 10 | **B** | Khai mạc ngày 8/5/1954, đàm phán trong 75 ngày | Coursera VNR202, Final quiz (giáo trình tr.173) |
+| 11 | **B** | Đồng chí Lê Duẩn | Coursera VNR202, Final quiz (giáo trình tr.193) |
+| 12 | **A** | "Tất cả để đánh thắng giặc Mỹ xâm lược" | Coursera VNR202, Final quiz (giáo trình tr.209) |
+| 13 | **D** | Như một trong những trang chói lọi nhất | Coursera VNR202, Final quiz (giáo trình tr.234) |
+| 14 | **D** | Đại tướng Văn Tiến Dũng | Coursera VNR202, Final quiz (giáo trình tr.232) |
+| 15 | **D** | Lấy cải cách giá, lương, tiền làm khâu đột phá để chuyển sang cơ chế hạch toán kinh doanh | Coursera VNR202, Final quiz |
+| 16 | **A** | Khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp | Coursera VNR202, Final quiz |
+| 17 | **B** | Nước ta đã ra khỏi khủng hoảng kinh tế xã hội, cho phép chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa | Coursera VNR202, Final quiz |
+| 18 | **D** | Lương thực thực phẩm, hàng tiêu dùng và hàng xuất khẩu | Coursera VNR202, Final quiz |
+| 19 | **D** | Độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc | Coursera VNR202, Final quiz |
+| 20 | **B** | Kinh tế tư nhân | Coursera VNR202, Final quiz |
+
 ## Câu chưa chắc
 
 - Progress Test 1 câu 12: Giáo trình ghi nhiệm vụ là đánh đổ đế quốc Pháp và tay sai, giành độc lập hoàn toàn. Không phương án nào chép đúng câu này; B gần nhất vì có vế chống phát xít, đế quốc và tay sai. A, C, D chắc chắn sai.
