@@ -32,7 +32,7 @@ export function QuestionCard({ question, number, total, selected, revealed, onPi
       <h2 className="mb-5 text-lg font-semibold leading-relaxed text-ink sm:text-xl" id="question-text">
         {question.question}
       </h2>
-      <div role={multi ? 'group' : 'radiogroup'} aria-labelledby="question-text" className="flex flex-col gap-3">
+      <div role={multi ? 'group' : 'radiogroup'} aria-labelledby="question-text" className="stagger flex flex-col gap-3">
         {letters.map((l, i) => {
           const picked = selected.includes(l)
           const isAnswer = question.answer.includes(l)
@@ -48,10 +48,10 @@ export function QuestionCard({ question, number, total, selected, revealed, onPi
               onClick={() => onPick(l)}
               className={cn(
                 'group flex w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left text-[0.98rem] leading-relaxed transition',
-                state === 'idle' && 'border-line bg-surface hover:border-grass hover:bg-surface-2',
+                state === 'idle' && 'border-line bg-surface hover:-translate-y-0.5 hover:border-grass hover:bg-surface-2 hover:shadow-[0_6px_14px_-10px_rgba(30,60,20,0.45)]',
                 state === 'picked' && 'border-accent bg-good-bg',
-                state === 'correct' && 'border-good-line bg-good-bg',
-                state === 'wrong' && 'border-bad-line bg-bad-bg',
+                state === 'correct' && 'anim-pop border-good-line bg-good-bg',
+                state === 'wrong' && 'anim-shake border-bad-line bg-bad-bg',
                 revealed && 'cursor-default',
               )}
             >
@@ -61,7 +61,7 @@ export function QuestionCard({ question, number, total, selected, revealed, onPi
                   state === 'correct' ? 'bg-good text-surface' : state === 'wrong' ? 'bg-bad text-surface' : state === 'picked' ? 'bg-accent text-on-accent' : 'bg-surface-3 text-ink-soft',
                 )}
               >
-                {state === 'correct' ? <Check size={16} aria-hidden /> : state === 'wrong' ? <X size={16} aria-hidden /> : l}
+                {state === 'correct' ? <Check size={16} aria-hidden className="anim-badge" /> : state === 'wrong' ? <X size={16} aria-hidden className="anim-badge" /> : l}
               </span>
               <span className="pt-0.5 text-ink">
                 <span className="sr-only">{l}. </span>

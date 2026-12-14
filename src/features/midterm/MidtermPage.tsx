@@ -36,7 +36,7 @@ export function MidtermPage() {
       {MIDTERM_SETS.length === 0 ? (
         <EmptyState title="Chưa có đề giữa kỳ" />
       ) : (
-        <ul className="grid gap-4 md:grid-cols-2">
+        <ul className="stagger grid gap-4 md:grid-cols-2">
           {MIDTERM_SETS.map((s) => {
             let ok = 0
             let bad = 0
@@ -51,7 +51,7 @@ export function MidtermPage() {
             const np = nextPart(sessions, src, total)
             return (
               <li key={s.id}>
-                <Card className="flex h-full flex-col gap-3">
+                <Card className="hover-lift flex h-full flex-col gap-3">
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <h2 className="text-lg font-bold">{s.title}</h2>

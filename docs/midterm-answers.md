@@ -347,40 +347,9 @@ Sinh từ `scripts/data/midterm.json` bằng `scripts/build_midterm.py`. Đừng
 | 29 | **A** | Thà chết tự do còn hơn sống nô lệ | Kiến thức lịch sử (giáo trình tr.65) (trùng seb199 câu 19) |
 | 30 | **B** | Sự lãnh đạo của Đảng | Giáo trình LSĐ CSVN tr.56 |
 
-## SEB · BA1807
-
-| Câu | Đáp án | Nội dung đáp án | Nguồn |
-|---|---|---|---|
-| 1 | **C** | Vấn đề Đảng Cộng sản | Giáo trình LSĐ CSVN tr.23 |
-| 2 | **A** | Lý Tự Trọng | Kiến thức lịch sử (giáo trình không nêu) |
-| 3 | **A** | Tự do cạnh tranh sang giai đoạn độc quyền | Giáo trình LSĐ CSVN tr.14 |
-| 4 | **A** | Trịnh Đình Cửu | Kiến thức lịch sử (giáo trình tr.28 không nêu tên) |
-| 5 | **C** | Đường cách mệnh | Giáo trình LSĐ CSVN tr.22–23 |
-| 6 | **B** | Cải cách | Giáo trình LSĐ CSVN tr.19 |
-| 7 | **C** | 4 văn kiện | Giáo trình LSĐ CSVN tr.27 |
-| 8 | **A** | Có 4 đại biểu | Giáo trình LSĐ CSVN tr.27 |
-| 9 | **D** | Dân tộc/thuộc địa | Giáo trình LSĐ CSVN tr.15 |
-| 10 | **A** | Nguyễn Văn Cừ | Kiến thức lịch sử (giáo trình tr.41) |
-| 11 | **D** | Đảng Cộng sản Việt Nam | Giáo trình LSĐ CSVN tr.27 |
-| 12 | **A** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.16 |
-| 13 | **B** | 5 giai cấp | Giáo trình LSĐ CSVN tr.17 |
-| 14 | **D** | Quốc tế Cộng sản | Giáo trình LSĐ CSVN tr.15 |
-| 15 | **B** | Tôn Thất Thuyết và vua Hàm Nghi | Giáo trình LSĐ CSVN tr.18 |
-| 16 | **B** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.26 |
-| 17 | **D** | Nguyễn Văn Cừ | Giáo trình LSĐ CSVN tr.41 |
-| 18 | **B** | Ngày 24/2/1930 | Giáo trình LSĐ CSVN tr.28 |
-| 19 | **B** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.1–2 |
-| 20 | **B** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.31 |
-| 21 | **A** ⚠️ chưa chắc | Quyền lực thuộc về tay Toàn quyền Đông Dương | Giáo trình LSĐ CSVN tr.16 |
-| 22 | **A** | Khuynh hướng phong kiến | Giáo trình LSĐ CSVN tr.18 |
-| 23 | **D** | Nguyễn Ái Quốc | Kiến thức lịch sử (Đường Kách mệnh, 1927) |
-| 24 | **A** | Năm 1927 | Giáo trình LSĐ CSVN tr.22–23 |
-| 25 | **B** | Cách mạng Tháng 10 Nga năm 1917 | Giáo trình LSĐ CSVN tr.15 |
-
 ## Câu chưa chắc
 
 - Progress Test 1 câu 12: Giáo trình ghi nhiệm vụ là đánh đổ đế quốc Pháp và tay sai, giành độc lập hoàn toàn. Không phương án nào chép đúng câu này; B gần nhất vì có vế chống phát xít, đế quốc và tay sai. A, C, D chắc chắn sai.
 - Progress Test 1 câu 28: Bài học thứ nhất trong giáo trình (giương cao ngọn cờ giải phóng dân tộc) không có trong các phương án. D ứng với bài học “xây dựng lực lượng trên cơ sở liên minh công nông” xếp ngay sau đó, nên là phương án gần nhất.
 - SEB · MKT1908 câu 16: A và C cùng chỉ Ma Cao, có lẽ đề lỗi. App chấm C vì giáo trình ghi đầy đủ “Ma Cao (Trung Quốc)”; nếu đi thi gặp lại thì chọn phương án ghi đầy đủ.
 - SEB · GD1904 câu 28: Nghị quyết nêu “tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập”, không có vế “lật đổ chính quyền”. D gần nhất với nhiệm vụ này; A chỉ ứng với vế “đòi thi hành Hiệp định”.
-- SEB · BA1807 câu 21: Nhiều đề dùng phương án “Ba nhận định trên đúng” làm đáp án, nhưng ở đây vế B (chính sách chia để trị) không trả lời được câu hỏi “thâu tóm bởi ai”. App chấm A (Toàn quyền Đông Dương); nếu đi thi gặp lại thì cân nhắc C.

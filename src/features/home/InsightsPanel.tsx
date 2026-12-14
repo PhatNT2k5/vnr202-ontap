@@ -13,7 +13,7 @@ export function Achievements({ items }: { items: Overview['achievements'] }) {
   return (
     <Card>
       <SectionTitle eyebrow="Huy hiệu" title="Thành tích" />
-      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <ul className="stagger grid grid-cols-2 gap-3 sm:grid-cols-3">
         {items.map((a) => (
           <li
             key={a.id}

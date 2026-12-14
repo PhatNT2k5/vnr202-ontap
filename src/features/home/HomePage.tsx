@@ -116,7 +116,7 @@ export function HomePage() {
         </Card>
       )}
 
-      <section className="grid gap-4 sm:grid-cols-3">
+      <section className="stagger grid gap-4 sm:grid-cols-3">
         <QuickAction href={href('/setup', { mode: 'random' })} icon={<Shuffle size={20} />} title="Trộn ngẫu nhiên" text="Chọn số câu, lọc theo chặng" />
         <QuickAction href={href('/quiz', { mode: 'wrong' })} icon={<ListRestart size={20} />} title={`Ôn câu sai (${o.progress.wrong.length})`} text="Câu sai cho tới khi làm đúng" />
         <QuickAction href="#/timeline" icon={<Timer size={20} />} title="Mốc thời gian" text="Dòng sự kiện 1911 – nay" />
@@ -124,7 +124,7 @@ export function HomePage() {
 
       <Card>
         <SectionTitle eyebrow="Tiến độ theo chặng" title="Các công trình trên đảo" action={<a href="#/chapters" className="text-sm font-semibold text-info hover:underline">Xem các chặng</a>} />
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="stagger grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {o.chapters.map((c) => (
             <li key={c.chapter.id} className="rounded-xl border border-line p-3">
               <div className="mb-2 flex items-center justify-between gap-2">
@@ -151,7 +151,7 @@ export function HomePage() {
 
 function QuickAction({ href: to, icon, title, text }: { href: string; icon: React.ReactNode; title: string; text: string }) {
   return (
-    <a href={to} className="block-card flex items-center gap-3 p-4 transition hover:-translate-y-0.5">
+    <a href={to} className="block-card hover-lift hover-wiggle flex items-center gap-3 p-4">
       <span className="grid h-11 w-11 place-items-center rounded-xl bg-good-bg text-accent-ink shadow-[0_3px_0_var(--good-line)]">{icon}</span>
       <span>
         <span className="block font-bold">{title}</span>

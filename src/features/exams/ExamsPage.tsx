@@ -30,7 +30,7 @@ export function ExamsPage() {
           </LinkButton>
         )}
       </header>
-      <ul className="grid gap-4 md:grid-cols-2">
+      <ul className="stagger grid gap-4 md:grid-cols-2">
         {EXAMS.map((e) => {
           let ok = 0
           let bad = 0
@@ -45,7 +45,7 @@ export function ExamsPage() {
           const total = e.questionIds.length
           return (
             <li key={e.id}>
-              <Card className="flex h-full flex-col gap-3">
+              <Card className="hover-lift flex h-full flex-col gap-3">
                 <div className="flex items-start justify-between gap-2">
                   <div>
                     <h2 className="text-lg font-bold">{e.code}</h2>

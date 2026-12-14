@@ -18,7 +18,7 @@ function IconToggle({ label, onClick, children }: { label: string; onClick: () =
       onClick={onClick}
       aria-label={label}
       title={label}
-      className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-surface text-ink-soft shadow-[0_3px_0_var(--line-strong)] transition hover:text-ink active:translate-y-0.5 active:shadow-none"
+      className="hover-wiggle grid h-10 w-10 place-items-center rounded-xl border border-line bg-surface text-ink-soft shadow-[0_3px_0_var(--line-strong)] transition hover:-translate-y-0.5 hover:text-ink active:translate-y-0.5 active:shadow-none"
     >
       {children}
     </button>
@@ -38,7 +38,9 @@ export function PageLayout({ active, children, focus }: { active: string; childr
 
       <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col border-r border-line bg-surface/85 px-4 py-6 backdrop-blur lg:flex">
         <a href="#/" className="mb-8 flex items-center gap-3 px-2">
-          <Logo />
+          <span className="hover-bob inline-flex">
+            <Logo />
+          </span>
           <span>
             <span className="block text-xl font-extrabold tracking-wide text-accent-ink">VNR202</span>
             <span className="block text-xs text-ink-soft">Ôn thi Lịch sử Đảng</span>
@@ -53,7 +55,7 @@ export function PageLayout({ active, children, focus }: { active: string; childr
                 href={'#' + item.path}
                 aria-current={on ? 'page' : undefined}
                 className={cn(
-                  'flex items-center gap-3 rounded-xl px-3 py-2.5 text-[0.95rem] font-semibold transition',
+                  'hover-wiggle flex items-center gap-3 rounded-xl px-3 py-2.5 text-[0.95rem] font-semibold transition',
                   on ? 'bg-good-bg text-accent-ink shadow-[inset_3px_0_0_var(--accent-to)]' : 'text-ink-soft hover:bg-surface-2 hover:text-ink',
                 )}
               >
@@ -106,9 +108,9 @@ export function PageLayout({ active, children, focus }: { active: string; childr
                 <a
                   href={'#' + item.path}
                   aria-current={on ? 'page' : undefined}
-                  className={cn('flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold', on ? 'text-accent-ink' : 'text-ink-faint')}
+                  className={cn('flex flex-col items-center gap-0.5 py-2 text-[11px] font-semibold transition-colors', on ? 'text-accent-ink' : 'text-ink-faint')}
                 >
-                  <item.icon size={20} aria-hidden />
+                  <item.icon size={20} aria-hidden className={on ? 'anim-badge' : undefined} key={on ? 'on' : 'off'} />
                   {item.short}
                 </a>
               </li>

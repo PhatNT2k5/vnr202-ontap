@@ -359,7 +359,10 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
 
       <div className="grid gap-5 lg:grid-cols-[1fr_280px]">
         <Card>
-          <QuestionCard question={q} number={session.index + 1} total={questions.length} selected={selected} revealed={revealed} onPick={pick} multi={multi} />
+          {/* keyed per question (and round) so the next question slides in */}
+          <div key={`${session.round ?? 1}:${q.id}`} className="anim-q">
+            <QuestionCard question={q} number={session.index + 1} total={questions.length} selected={selected} revealed={revealed} onPick={pick} multi={multi} />
+          </div>
 
           {!mock && multi && !revealed && (
             <div className="mt-4">

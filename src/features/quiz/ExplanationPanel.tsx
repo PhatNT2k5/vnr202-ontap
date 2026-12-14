@@ -37,7 +37,7 @@ export function ExplanationPanel({ question, picked, data, open, onToggle }: Pro
   const answerText = question.answer.map((l) => `${l}. ${question.options[l] ?? ''}`).join(' · ')
 
   return (
-    <div className="mt-5 flex flex-col gap-3">
+    <div className="slide-children mt-5 flex flex-col gap-3">
       {!correct && picked.length > 0 && (
         <section aria-label="Vì sao sai" className="rounded-xl border border-bad-line bg-bad-bg p-4 text-sm leading-relaxed">
           <h3 className="mb-2 flex items-center gap-2 font-bold text-bad">
@@ -68,7 +68,7 @@ export function ExplanationPanel({ question, picked, data, open, onToggle }: Pro
           <ChevronDown size={16} aria-hidden className={`ml-auto transition ${open ? 'rotate-180' : ''}`} />
         </button>
         {open && (
-          <div className="border-t border-line px-4 py-3 text-sm leading-relaxed text-ink">
+          <div className="anim-slide-down border-t border-line px-4 py-3 text-sm leading-relaxed text-ink">
             {data === null ? (
               <p className="text-ink-faint">Đang tải giải thích…</p>
             ) : (

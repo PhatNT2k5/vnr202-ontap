@@ -80,6 +80,9 @@
     transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
     user-select: none;
   }
+  .voxel-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+  }
   .voxel-btn:active:not(:disabled) {
     transform: translateY(3px);
   }
@@ -163,6 +166,107 @@
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--accent-ink);
+  }
+}
+
+/* ---------- Motion ---------- */
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes q-in {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.035); }
+  70% { transform: scale(0.99); }
+  100% { transform: scale(1); }
+}
+@keyframes badge-pop {
+  0% { transform: scale(0.4) rotate(-20deg); }
+  60% { transform: scale(1.2) rotate(6deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(2px); }
+}
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-3px) rotate(-4deg); }
+}
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0); }
+  30% { transform: rotate(-12deg); }
+  60% { transform: rotate(8deg); }
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-to) 45%, transparent); }
+  100% { box-shadow: 0 0 0 10px transparent; }
+}
+
+@layer utilities {
+  .anim-page { animation: page-in 380ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .anim-rise { animation: rise-in 460ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .anim-q { animation: q-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .anim-pop { animation: pop 420ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+  .anim-badge { animation: badge-pop 420ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+  .anim-shake { animation: shake 420ms ease both; }
+  .anim-slide-down { animation: slide-down 280ms ease-out both; }
+  .anim-toast { animation: toast-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .anim-bar { transform-origin: left center; animation: bar-grow 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .anim-pulse-ring { animation: pulse-ring 1.6s ease-out infinite; }
+  .slide-children > * { animation: slide-down 280ms ease-out both; }
+  .slide-children > *:nth-child(2) { animation-delay: 70ms; }
+  .slide-children > *:nth-child(3) { animation-delay: 140ms; }
+
+  /* Children rise in one after another (lists of cards, answer options). */
+  .stagger > * { animation: rise-in 460ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .stagger > *:nth-child(2) { animation-delay: 50ms; }
+  .stagger > *:nth-child(3) { animation-delay: 100ms; }
+  .stagger > *:nth-child(4) { animation-delay: 150ms; }
+  .stagger > *:nth-child(5) { animation-delay: 200ms; }
+  .stagger > *:nth-child(6) { animation-delay: 250ms; }
+  .stagger > *:nth-child(7) { animation-delay: 300ms; }
+  .stagger > *:nth-child(8) { animation-delay: 350ms; }
+  .stagger > *:nth-child(9) { animation-delay: 400ms; }
+  .stagger > *:nth-child(10) { animation-delay: 450ms; }
+  .stagger > *:nth-child(n + 11) { animation-delay: 500ms; }
+
+  /* Feedback animations must win over the list entrance when both apply. */
+  .stagger > .anim-pop { animation: pop 420ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+  .stagger > .anim-shake { animation: shake 420ms ease both; }
+
+  /* Cards lift a little under the pointer. */
+  .hover-lift { transition: transform 180ms ease, box-shadow 180ms ease; }
+  @media (hover: hover) {
+    .hover-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-block), 0 14px 28px -16px rgba(30, 60, 20, 0.35);
+    }
+    .hover-wiggle:hover svg { animation: wiggle 420ms ease; }
+    .hover-bob:hover { animation: bob 900ms ease-in-out infinite; }
   }
 }
 

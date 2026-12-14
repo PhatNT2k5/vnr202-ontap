@@ -38,7 +38,7 @@ export function ResultView({ grade, questions, answers, durationSec, label, back
   }, [v.tone])
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="stagger flex flex-col gap-6">
       <Card className="overflow-hidden">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
           <ScoreScale score={s10} />

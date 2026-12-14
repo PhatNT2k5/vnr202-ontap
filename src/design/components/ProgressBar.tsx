@@ -29,7 +29,7 @@ export function ProgressBar({ value, max = 100, label, tone = 'grass', size = 'm
       className={cn('relative w-full overflow-hidden rounded-full bg-surface-3', size === 'sm' ? 'h-2' : 'h-3')}
     >
       {segments ? (
-        <div className="flex h-full">
+        <div className="anim-bar flex h-full">
           {segments.map((s, i) => (
             <div
               key={i}
@@ -39,7 +39,7 @@ export function ProgressBar({ value, max = 100, label, tone = 'grass', size = 'm
           ))}
         </div>
       ) : (
-        <div className={cn('h-full rounded-full transition-[width] duration-500', tones[tone])} style={{ width: `${pct}%` }} />
+        <div className={cn('anim-bar h-full rounded-full transition-[width] duration-500', tones[tone])} style={{ width: `${pct}%` }} />
       )}
     </div>
   )

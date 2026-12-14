@@ -29,14 +29,14 @@ export function ExtraPage() {
       {EXTRA_SETS.length === 0 ? (
         <EmptyState title="Chưa có bộ bổ sung" />
       ) : (
-        <ul className="grid gap-4 md:grid-cols-2">
+        <ul className="stagger grid gap-4 md:grid-cols-2">
           {EXTRA_SETS.map((s) => {
             const ok = s.questionIds.filter((id) => stats[id]?.lastCorrect).length
             const src = { mode: 'extra' as const, id: s.id }
             const np = nextPart(sessions, src, s.questionIds.length)
             return (
               <li key={s.id}>
-                <Card className="flex h-full flex-col gap-3">
+                <Card className="hover-lift flex h-full flex-col gap-3">
                   <div>
                     <h2 className="text-lg font-bold">{s.title}</h2>
                     <p className="text-xs text-ink-faint">{s.subtitle}</p>

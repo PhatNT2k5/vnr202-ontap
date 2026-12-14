@@ -21,7 +21,7 @@ export function ChaptersPage() {
         <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Ôn theo chặng lịch sử</h1>
         <p className="mt-1 text-sm text-ink-soft">Đạt {CHAPTER_DONE} điểm ở một chương để mở khóa công trình của chương đó trên hòn đảo.</p>
       </header>
-      <ul className="flex flex-col gap-4">
+      <ul className="stagger flex flex-col gap-4">
         {CHAPTERS.map((c) => {
           const ids = questionsOfChapter(c.id)
           const score = averageMastery(ids, stats)

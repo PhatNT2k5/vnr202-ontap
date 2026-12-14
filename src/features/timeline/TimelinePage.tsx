@@ -70,7 +70,7 @@ export function TimelinePage() {
             {c.title}
             <span className="text-sm font-normal text-ink-faint">{c.period}</span>
           </h2>
-          <ol className="relative ml-3 border-l-4 border-dashed border-line-strong pl-6">
+          <ol className="stagger relative ml-3 border-l-4 border-dashed border-line-strong pl-6">
             {TIMELINE.filter((e) => e.chapter === c.id).map((e) => {
               const reveal = hide === 'none' || shown.has(e.id)
               return (

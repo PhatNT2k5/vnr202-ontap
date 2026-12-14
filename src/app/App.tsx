@@ -76,7 +76,12 @@ export function App() {
     <PageLayout active={activeNav(path, route.params)} focus={path === '/quiz'}>
       {notice && <NoticeStrip />}
       <PageBoundary resetKey={path + '?' + route.params.toString()}>
-        <Suspense fallback={<Loading />}>{page}</Suspense>
+        <Suspense fallback={<Loading />}>
+          {/* keyed by route so each page plays its entrance */}
+          <div key={path} className="anim-page">
+            {page}
+          </div>
+        </Suspense>
       </PageBoundary>
       <Toasts />
     </PageLayout>
