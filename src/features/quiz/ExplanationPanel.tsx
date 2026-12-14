@@ -39,7 +39,7 @@ export function ExplanationPanel({ question, picked, data, open, onToggle }: Pro
   return (
     <div className="slide-children mt-5 flex flex-col gap-3">
       {!correct && picked.length > 0 && (
-        <section aria-label="Vì sao sai" className="rounded-xl border border-bad-line bg-bad-bg p-4 text-sm leading-relaxed">
+        <section aria-label="Vì sao sai" className="rounded-xl border border-bad-line bg-bad-bg p-4 text-[0.875em] leading-relaxed">
           <h3 className="mb-2 flex items-center gap-2 font-bold text-bad">
             <MessageSquareWarning size={16} aria-hidden /> Vì sao sai?
           </h3>
@@ -55,20 +55,20 @@ export function ExplanationPanel({ question, picked, data, open, onToggle }: Pro
       )}
 
       {question.uncertain && question.note && (
-        <p className="rounded-xl border border-warn-line bg-warn-bg p-3 text-sm text-warn">
+        <p className="rounded-xl border border-warn-line bg-warn-bg p-3 text-[0.875em] text-warn">
           <strong>Lưu ý:</strong> {question.note}
         </p>
       )}
 
       <section className="rounded-xl border border-line bg-surface-2">
-        <button type="button" onClick={onToggle} aria-expanded={open} className="flex w-full items-center gap-2 px-4 py-3 text-left text-sm font-bold text-ink">
+        <button type="button" onClick={onToggle} aria-expanded={open} className="flex w-full items-center gap-2 px-4 py-3 text-left text-[0.875em] font-bold text-ink">
           <BookOpen size={16} aria-hidden className="text-accent-ink" />
           Giải thích
-          <span className="ml-1 text-xs font-normal text-ink-faint">(phím G)</span>
+          <span className="ml-1 text-[0.75em] font-normal text-ink-faint">(phím G)</span>
           <ChevronDown size={16} aria-hidden className={`ml-auto transition ${open ? 'rotate-180' : ''}`} />
         </button>
         {open && (
-          <div className="anim-slide-down border-t border-line px-4 py-3 text-sm leading-relaxed text-ink">
+          <div className="anim-slide-down border-t border-line px-4 py-3 text-[0.875em] leading-relaxed text-ink">
             {data === null ? (
               <p className="text-ink-faint">Đang tải giải thích…</p>
             ) : (

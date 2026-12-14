@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, CheckCheck, Flag, Image as ImageIcon, Repeat, Square, Timer, Zap } from 'lucide-react'
+import { ArrowLeft, ArrowRight, CheckCheck, Flag, Image as ImageIcon, Repeat, Square, Timer, Type, Zap } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Breadcrumb } from '../../design/components/Breadcrumb'
 import { Button } from '../../design/components/Button'
@@ -28,6 +28,7 @@ import { ResultView } from './ResultView'
 import { nextRound, pendingIds } from './rounds'
 import { buildSession, parseQuizParams, resumable, sessionKey, type QuizRequest } from './session'
 import { SourceImageDialog } from './SourceImageDialog'
+import { loadTextSize, saveTextSize, stepTextSize, TEXT_SIZE_LABEL, TEXT_SIZE_REM, TEXT_SIZES, type TextSize } from './textSize'
 import { isDanger, useCountdown } from './timer'
 
 const ROUND_MODES = new Set(['exam', 'chapter', 'extra', 'midterm', 'timeline'])
@@ -101,6 +102,18 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
   const [result, setResult] = useState<{ grade: Grade; durationSec: number; questions: Question[]; answers: Record<string, Letter[]> } | null>(null)
   const [autoNext, setAutoNext] = useState<AutoNextSettings>(loadAutoNext)
   const autoTimer = useRef<number | undefined>(undefined)
+  const [textSize, setTextSizeState] = useState<TextSize>(loadTextSize)
+  const setTextSize = useCallback((s: TextSize) => {
+    setTextSizeState(s)
+    saveTextSize(s)
+  }, [])
+  const bumpTextSize = useCallback((dir: 1 | -1) => {
+    setTextSizeState((cur) => {
+      const next = stepTextSize(cur, dir)
+      saveTextSize(next)
+      return next
+    })
+  }, [])
   const [combo, setCombo] = useState<ComboState>(COMBO_START)
   const comboRef = useRef<ComboState>(COMBO_START)
   const explanations = useExplanations()
@@ -281,10 +294,12 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
       else if (key === 'I') setImageOpen(true)
       else if (key === 'G' && revealed) setExplainOpen((o) => !o)
       else if (key === 'F') toggleFlag()
+      else if (e.key === '+' || e.key === '=') bumpTextSize(1)
+      else if (e.key === '-') bumpTextSize(-1)
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [goTo, mock, next, pending, pick, q, result, revealed, roundDone, session?.index, submit, toggleFlag])
+  }, [goTo, mock, next, pending, pick, q, result, revealed, roundDone, session?.index, bumpTextSize, submit, toggleFlag])
 
   const crumbs = [{ label: backLabel(req), href: backHrefFor(req) }, { label: session?.label ?? 'Làm bài' }]
 
@@ -384,7 +399,7 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
       </div>
 
       <div className="grid gap-5 lg:grid-cols-[1fr_280px]">
-        <Card className="relative">
+        <Card className="relative" style={{ fontSize: TEXT_SIZE_REM[textSize] }}>
           {!mock && <ComboFloat combo={combo} />}
           {/* keyed per question (and round) so the next question slides in */}
           <div key={`${session.round ?? 1}:${q.id}`} className="anim-q">
@@ -438,6 +453,31 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
               )}
             </div>
           </Card>
+          <Card padded={false} className="p-4 text-sm">
+            <p className="mb-2 flex items-center gap-2 font-semibold">
+              <Type size={14} aria-hidden className="text-accent-ink" /> Cỡ chữ
+            </p>
+            <div role="radiogroup" aria-label="Cỡ chữ câu hỏi" className="grid grid-cols-3 gap-1 rounded-xl bg-surface-3 p-1">
+              {TEXT_SIZES.map((s, i) => (
+                <button
+                  key={s}
+                  type="button"
+                  role="radio"
+                  aria-checked={textSize === s}
+                  onClick={() => setTextSize(s)}
+                  className={cn(
+                    'rounded-lg py-1.5 font-semibold transition',
+                    textSize === s ? 'bg-surface text-ink shadow-[0_2px_0_rgba(0,0,0,0.12)]' : 'text-ink-soft hover:text-ink',
+                  )}
+                >
+                  <span aria-hidden style={{ fontSize: `${0.8 + i * 0.15}rem` }}>
+                    A
+                  </span>
+                  <span className="sr-only">{TEXT_SIZE_LABEL[s]}</span>
+                </button>
+              ))}
+            </div>
+          </Card>
           {!mock && (
             <Card padded={false} className="p-4 text-sm">
               <label className="flex items-center gap-2 font-semibold">
@@ -472,7 +512,7 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
                   ))}
                 </select>
               </label>
-              <p className="mt-3 text-xs leading-relaxed text-ink-faint">Phím tắt: A–D hoặc 1–4 chọn · Enter kiểm tra/câu tiếp · ← → chuyển câu · I ảnh gốc · G giải thích · F gắn cờ</p>
+              <p className="mt-3 text-xs leading-relaxed text-ink-faint">Phím tắt: A–D hoặc 1–4 chọn · Enter kiểm tra/câu tiếp · ← → chuyển câu · I ảnh gốc · G giải thích · F gắn cờ · + − cỡ chữ</p>
             </Card>
           )}
         </aside>
