@@ -13,7 +13,7 @@ the 2021 textbook. This script writes:
 A set may repeat a question that an earlier set already has: write it as
   {"n": 7, "ref": "pt1:5"}
 and the set reuses that question (same id, its answer and explanation), so the banks never
-hold two copies of one question. Sets without "dir" have no screenshots.
+hold two copies of one question. "ref": "main:<id>" reuses a question of the FE bank. Sets without "dir" have no screenshots.
 
 Afterwards run `npm run data:explain` so the explanations reach the app.
 """
@@ -33,6 +33,7 @@ BANK_OUT = ROOT / "src" / "data" / "bank" / "midterm.json"
 EXPLAIN_OUT = ROOT / "scripts" / "data" / "explain" / "midterm_01.json"
 DOC_OUT = ROOT / "docs" / "midterm-answers.md"
 PUBLIC = ROOT / "public"
+MAIN_BANK = ROOT / "src" / "data" / "bank" / "main.json"
 LETTERS = ("A", "B", "C", "D")
 CHAPTERS = range(5)
 
@@ -89,6 +90,8 @@ def convert_image(src: Path, dest: Path) -> None:
 def index_items(source: dict) -> dict[str, dict]:
     """"<set>:<n>" -> source item, with refs resolved to the item they point to."""
     raw = {f"{s['id']}:{q['n']}": q for s in source["sets"] for q in s["questions"]}
+    for q in json.loads(MAIN_BANK.read_text("utf-8")):
+        raw[f"main:{q['id']}"] = {"o": q["options"], "ans": "".join(q["answer"]), "src": "Ngân hàng đề FE"}
     out: dict[str, dict] = {}
     for key, item in raw.items():
         seen = {key}
@@ -189,7 +192,14 @@ def main() -> None:
             explain[qid] = entry
         sets.append({"id": set_id, "title": s["title"], "subtitle": s["subtitle"], "questionIds": ids})
 
+    main_ids = {q["id"] for q in json.loads(MAIN_BANK.read_text("utf-8"))}
     for set_id, n, target, ids, slot in refs:
+        if target.startswith("main:"):
+            if target[5:] in main_ids:
+                ids[slot] = target[5:]
+            else:
+                errors.append(f"{set_id} câu {n}: {target} is not in the FE bank")
+            continue
         qid = id_of.get(target)
         if not qid:
             errors.append(f"{set_id} câu {n}: ref {target} is not a question of an earlier set")

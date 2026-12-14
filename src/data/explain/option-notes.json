@@ -4,10 +4,25 @@
   "C": "Bãi công thợ nhuộm 1922 vẫn là đấu tranh tự phát.",
   "D": "Năm 1930 công nhân đã có Đảng lãnh đạo; mốc “bước đầu tự giác” là Ba Son 1925."
  },
+ "m04159ef": {
+  "B": "Không phải sách lược của ta.",
+  "C": "Ta tránh xung đột vũ trang với quân Tưởng.",
+  "D": "Nhật đã đầu hàng."
+ },
  "m04ca13b": {
   "A": "Giai đoạn này Đảng chủ trương hòa hoãn với quân Tưởng ở miền Bắc để tập trung chống Pháp ở Nam Bộ.",
   "B": "Từ 12-1946 là kháng chiến toàn quốc (Chỉ thị Toàn dân kháng chiến).",
   "C": "Tháng 3 đến 9-1945 là cao trào kháng Nhật và tổng khởi nghĩa."
+ },
+ "m0590ddd": {
+  "B": "Dimitrov là Tổng Bí thư Quốc tế Cộng sản từ 1935.",
+  "C": "Zinoviev là Chủ tịch Ban Chấp hành đầu tiên, không phải người sáng lập chính.",
+  "D": "Stalin không phải người thành lập."
+ },
+ "m0593718": {
+  "A": "Hồ Chí Minh là Chủ tịch nước.",
+  "B": "Không phải người được giao.",
+  "C": "Nguyễn Chí Thanh là Chủ nhiệm Tổng cục Chính trị."
  },
  "m066efe5": {
   "A": "Khẩu hiệu đánh đổ đế quốc được tạm gác trong thời kỳ đấu tranh dân chủ công khai.",
@@ -23,6 +38,21 @@
   "A": "Luận cương do Trần Phú soạn theo đường lối Quốc tế Cộng sản, không liên quan tư tưởng cải lương phong kiến.",
   "C": "Cách mạng tư sản Pháp không phải nguồn ảnh hưởng của Luận cương.",
   "D": "Cách mạng tháng Hai (1917) là cách mạng dân chủ tư sản ở Nga, không phải nguồn của Luận cương."
+ },
+ "m0c02383": {
+  "A": "Đúng nhưng chưa đủ.",
+  "C": "Đúng nhưng chưa đủ.",
+  "D": "Đúng nhưng chưa đủ."
+ },
+ "m0d02ce2": {
+  "A": "Việt Nam hóa chiến tranh là chiến lược 1969–1973.",
+  "B": "Chiến tranh cục bộ đặc trưng bởi “tìm diệt”, “bình định”.",
+  "C": "Không có chiến lược mang tên này."
+ },
+ "m0ec0300": {
+  "A": "Sai ngày.",
+  "B": "Sai ngày.",
+  "C": "2-9 là ngày đọc Tuyên ngôn Độc lập."
  },
  "m0f18d90": {
   "A": "Tân Việt là một tổ chức yêu nước riêng lẻ, sau này phân hóa.",
@@ -49,15 +79,55 @@
   "B": "Là một trụ cột của Học thuyết Níchxơn.",
   "C": "Là một trụ cột của Học thuyết Níchxơn."
  },
+ "m13b276d": {
+  "A": "Là lực lượng nòng cốt, nhưng nhân tố quyết định là sự lãnh đạo của Đảng.",
+  "C": "Là điều kiện khách quan.",
+  "D": "Việt Minh là công cụ tập hợp lực lượng do Đảng lãnh đạo."
+ },
+ "m145c268": {
+  "A": "Mác mất năm 1883, trước Cách mạng Nga.",
+  "B": "Không phải câu của Lênin.",
+  "C": "Ăngghen mất năm 1895, trước Cách mạng Nga."
+ },
+ "m1508c94": {
+  "A": "Hà Huy Tập viết Sơ thảo lịch sử phong trào cộng sản Đông Dương (1933).",
+  "B": "Trường Chinh viết Vấn đề dân cày (cùng Võ Nguyên Giáp, 1938).",
+  "C": "Không phải tác phẩm của Nguyễn Ái Quốc."
+ },
+ "m1525ddf": {
+  "A": "Không phải từ trong văn kiện.",
+  "C": "Không phải từ trong văn kiện.",
+  "D": "Tự phê bình và phê bình là quy luật phát triển, không phải nguyên tắc tổ chức cơ bản."
+ },
  "m1723fea": {
   "A": "Diễn đạt gần đúng nhưng thiếu “ba mũi giáp công”, không phải câu giáo trình dùng.",
   "B": "Thiếu “ba mũi giáp công”, không phải câu giáo trình dùng.",
   "D": "Giáo trình nói cả ba vùng chiến lược, không phải “các vùng then chốt”."
  },
+ "m1799b57": {
+  "A": "Không có đấu tranh vũ trang trong thời kỳ này.",
+  "B": "Không có khởi nghĩa trong thời kỳ này.",
+  "D": "Báo chí chỉ là một hình thức; phương án C bao quát hơn."
+ },
  "m179bb1d": {
   "A": "Bản yêu sách (6-1919) vẫn là hành động của người yêu nước.",
   "C": "Ra đi tìm đường cứu nước (1911) là khởi đầu.",
   "D": "Đọc Luận cương (7-1920) là lúc tìm ra con đường cứu nước; việc trở thành người cộng sản là ở Đại hội Tua."
+ },
+ "m17d3677": {
+  "A": "Luận cương thông qua tháng 10-1930.",
+  "B": "Không phải văn kiện của hội nghị.",
+  "C": "Không phải văn kiện của Đảng."
+ },
+ "m17fd69f": {
+  "A": "Là tính chất trước Cách mạng Tháng Tám.",
+  "B": "Thiếu tính chất nửa phong kiến.",
+  "C": "Thiếu tính chất nửa phong kiến."
+ },
+ "m18576ff": {
+  "A": "Nhà tù Phú Quốc (Cây Dừa) lập năm 1949.",
+  "B": "Hỏa Lò xây năm 1896.",
+  "C": "Lao Bảo lập năm 1908."
  },
  "m190e3ce": {
   "A": "Gần với khẩu hiệu đòi dân sinh, dân chủ thời kỳ 1936–1939.",
@@ -74,6 +144,16 @@
   "C": "Không phải từ trong câu gốc.",
   "D": "“Diệt giặc đói” là nhiệm vụ riêng, không nằm trong câu này."
  },
+ "m1c20a51": {
+  "B": "Mâu thuẫn tư sản – vô sản không phải mâu thuẫn cơ bản lúc đó.",
+  "C": "Bỏ mất mâu thuẫn dân tộc.",
+  "D": "Bỏ mất mâu thuẫn dân tộc."
+ },
+ "m1c6570f": {
+  "A": "Cấm vận là chuyện sau 1975.",
+  "B": "ASEAN thành lập năm 1967.",
+  "D": "Năm 1945 chưa có quan hệ với các nước này."
+ },
  "m1eebccd": {
   "A": "Luận cương không chủ trương đấu tranh vũ trang đơn thuần.",
   "B": "Luận cương có đề cập võ trang bạo động; đây không phải hạn chế giáo trình nêu.",
@@ -88,6 +168,36 @@
   "A": "Không phải các chức năng giáo trình nêu.",
   "B": "“Điều tiết, chọn lọc, tìm kiếm” không có trong giáo trình.",
   "D": "“Sàng lọc, tìm kiếm” không có trong giáo trình."
+ },
+ "m24234fe": {
+  "A": "Thanh niên là tờ báo.",
+  "B": "Không phải tác phẩm lý luận chính trị đầu tiên.",
+  "D": "Người cùng khổ là tờ báo ở Pháp."
+ },
+ "m2438c19": {
+  "A": "Không phải nguyên nhân quyết định.",
+  "B": "Không phải nguyên nhân quyết định.",
+  "C": "Không phải nguyên nhân quyết định."
+ },
+ "m260c34f": {
+  "A": "Không phải báo của Hội.",
+  "C": "Không phải báo của Hội.",
+  "D": "Thanh niên là báo của Hội Việt Nam Cách mạng Thanh niên (1925)."
+ },
+ "m2697498": {
+  "B": "Mặt trận Liên Việt lập năm 1946.",
+  "C": "Không đúng tên và thời gian.",
+  "D": "Không có mặt trận mang tên này."
+ },
+ "m2a66425": {
+  "B": "Khẩu hiệu thời kỳ chống Mỹ ở miền Bắc.",
+  "C": "Khẩu hiệu của Hà Nội cuối năm 1946.",
+  "D": "Khẩu hiệu hậu phương thời chống Mỹ."
+ },
+ "m2ae3879": {
+  "B": "Là một phần của kết quả, A bao quát hơn.",
+  "C": "Không phải kết quả của cách mạng.",
+  "D": "Không phải kết quả của cách mạng."
  },
  "m2c08b79": {
   "A": "Đại hội V (1924) là đại hội Nguyễn Ái Quốc dự và phát biểu về thuộc địa.",
@@ -109,35 +219,110 @@
   "C": "Sau Đồng khởi Mỹ lại leo thang, chuyển sang “Chiến tranh đặc biệt” (1961).",
   "D": "Mỹ rút quân sau Hiệp định Pari (1973)."
  },
+ "m32c6990": {
+  "A": "Luận cương đánh giá thấp tư sản dân tộc.",
+  "B": "Hạn chế của Luận cương chính là chưa đặt vấn đề dân tộc lên hàng đầu.",
+  "C": "Luận cương chủ trương võ trang bạo động."
+ },
+ "m33e79e4": {
+  "A": "Chiến dịch Huế – Đà Nẵng diễn ra trước, tháng 3-1975.",
+  "B": "Phương châm ở Điện Biên Phủ là “đánh chắc, tiến chắc”.",
+  "C": "Chiến dịch Tây Nguyên mở màn cuộc Tổng tiến công 1975."
+ },
  "m348f70d": {
   "A": "Không có tên gọi này trong giáo trình.",
   "C": "Biện chứng là phương pháp luận, không phải hình thức thảo luận trên lớp.",
   "D": "Không có tên gọi này trong giáo trình."
+ },
+ "m35cf9e2": {
+  "A": "Chủ trương mặt trận rộng rãi có từ 1936.",
+  "B": "Năm 1932 Nhật chưa vào Đông Dương.",
+  "C": "Không có chủ trương này."
  },
  "m36c164d": {
   "B": "Đầu thế kỷ XX các nước đế quốc đang mạnh lên và tăng cường xâm lược thuộc địa, không phải suy yếu.",
   "C": "Chiến tranh kết thúc chỉ là bối cảnh chung, không phải điều kiện trực tiếp cho việc lập Đảng.",
   "D": "Nước Cộng hòa Nhân dân Trung Hoa ra đời năm 1949, sau khi Đảng ra đời 19 năm."
  },
+ "m375aa17": {
+  "B": "Hà Huy Tập làm Tổng Bí thư năm 1936, khi 30 tuổi.",
+  "C": "Lê Hồng Phong được bầu năm 1935, khi 33 tuổi.",
+  "D": "Trần Phú được bầu năm 1930, khi đã 26 tuổi, lớn hơn Nguyễn Văn Cừ vài tháng."
+ },
+ "m37b4072": {
+  "B": "Đây là phong trào vũ trang.",
+  "C": "Có bạo động, nhưng khuynh hướng (hệ tư tưởng) là phong kiến.",
+  "D": "Khuynh hướng dân chủ tư sản xuất hiện đầu thế kỷ XX."
+ },
+ "m3dc8a01": {
+  "B": "Hiến pháp là bước sau bầu cử Quốc hội.",
+  "C": "Không phải trọng tâm Chỉ thị nhấn mạnh.",
+  "D": "Không phải trọng tâm Chỉ thị nhấn mạnh."
+ },
+ "m3e0707e": {
+  "A": "Không phải mục đích phương pháp luận.",
+  "C": "Cách mạng Việt Nam đi theo con đường vô sản.",
+  "D": "Sứ mệnh lãnh đạo thuộc về giai cấp công nhân."
+ },
  "m416a809": {
   "A": "Chi bộ cộng sản đầu tiên ra đời 3-1929, trước khi lập Đảng.",
   "B": "Không phải sự kiện đánh dấu phục hồi tổ chức.",
   "D": "Hội nghị quân sự Bắc Kỳ (4-1945) gắn với chuẩn bị tổng khởi nghĩa, không phải phục hồi sau khủng bố trắng."
+ },
+ "m41b6156": {
+  "A": "Phong trào công nhân phát triển theo khuynh hướng vô sản, không theo tư sản.",
+  "C": "Không phải điểm mới nổi bật.",
+  "D": "Không phải điểm mới nổi bật."
+ },
+ "m4293dff": {
+  "A": "Là một khía cạnh, chưa phải đặc điểm bao quát.",
+  "B": "Là một khía cạnh, chưa phải đặc điểm bao quát.",
+  "D": "Là một khía cạnh, chưa phải đặc điểm bao quát."
+ },
+ "m4324d03": {
+  "B": "25-8 là Sài Gòn.",
+  "C": "23-8 là Huế.",
+  "D": "18-8 là ngày một số tỉnh như Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền."
  },
  "m443931a": {
   "A": "Năm 1930 Người chủ trì Hội nghị thành lập Đảng ở Hồng Kông.",
   "B": "Năm 1945 Người đã ở trong nước, lãnh đạo tổng khởi nghĩa.",
   "D": "Năm 1935 Người đang ở Liên Xô."
  },
+ "m4501059": {
+  "A": "Đấu tranh nghị trường là hình thức của thời kỳ 1936–1939.",
+  "B": "Không phải cách diễn đạt của Cương lĩnh.",
+  "D": "Cương lĩnh nêu rõ không thỏa hiệp."
+ },
+ "m455c7a7": {
+  "B": "Đúng nhưng chưa đủ.",
+  "C": "Đúng nhưng chưa đủ.",
+  "D": "Đúng nhưng chưa đủ."
+ },
+ "m457318d": {
+  "B": "Chỉ giảng hòa là chưa đủ; cần thống nhất thành một đảng.",
+  "C": "Không giải tán mà hợp nhất.",
+  "D": "Không phải yêu cầu bức thiết."
+ },
  "m45a64e2": {
   "A": "Chủ nghĩa tư bản không chuyển sang công hữu.",
   "B": "Bị bỏ mất chữ “độc quyền”, không đúng thuật ngữ.",
   "C": "Không đúng tiến trình."
  },
+ "m45f0f81": {
+  "A": "Không phải giai đoạn kháng chiến.",
+  "C": "Khẩu hiệu gắn với kháng chiến chống Pháp.",
+  "D": "Khẩu hiệu gắn với kháng chiến chống Pháp."
+ },
  "m46bbd15": {
   "A": "Pháp được giải phóng (8-1944) không trực tiếp dẫn đến chính phủ này.",
   "C": "Khi Nhật đầu hàng (8-1945) thì chính phủ Trần Trọng Kim đã tồn tại và sắp sụp đổ.",
   "D": "Đức đầu hàng (5-1945) sau khi chính phủ này được lập."
+ },
+ "m48f1db1": {
+  "A": "Không phải nơi họp.",
+  "C": "Không phải nơi họp.",
+  "D": "Tuyên Quang là nơi họp Đại hội II (1951)."
  },
  "m49b4bde": {
   "B": "3-2-1930 là ngày thành lập Đảng.",
@@ -149,10 +334,35 @@
   "B": "Không phải từ trong câu gốc.",
   "C": "Không phải từ trong câu gốc."
  },
+ "m4ab00fa": {
+  "A": "Đây là cách gọi cũ trong Cương lĩnh 1930, không phải tính chất của Cách mạng Tháng Tám.",
+  "B": "Cách mạng Tháng Tám chưa phải cách mạng xã hội chủ nghĩa.",
+  "D": "Lực lượng là toàn dân tộc, không riêng nông dân."
+ },
+ "m4b4130c": {
+  "A": "“Quyết định trực tiếp” là vai trò của cách mạng miền Nam.",
+  "C": "Không phải cách diễn đạt của Đại hội.",
+  "D": "Không phải cách diễn đạt của Đại hội."
+ },
  "m4bafedf": {
   "A": "Đúng với kinh nghiệm thứ nhất trong giáo trình.",
   "B": "Đúng với kinh nghiệm thứ tư trong giáo trình.",
   "D": "Đúng với kinh nghiệm thứ ba trong giáo trình."
+ },
+ "m4bd5087": {
+  "A": "Lập năm 1938.",
+  "C": "Lập năm 1955.",
+  "D": "Tên chung chung; mặt trận năm 1941 mang tên Việt Minh."
+ },
+ "m4be2209": {
+  "B": "Với quân Tưởng là “Hoa – Việt thân thiện”.",
+  "C": "Không phải đối tượng của phương châm.",
+  "D": "Với quân Tưởng là “Hoa – Việt thân thiện”."
+ },
+ "m4bf0fa3": {
+  "A": "Diệm kiểm soát miền Nam.",
+  "C": "Pháp rút khỏi miền Bắc (5-1955).",
+  "D": "Đó là miền Nam."
  },
  "m4c2cbb9": {
   "B": "Miền Nam là tiền tuyến lớn, nhưng nhiệm vụ được xác định cho cả dân tộc.",
@@ -164,20 +374,60 @@
   "B": "Xã hội đã bị biến thành thuộc địa, không còn phong kiến thuần túy.",
   "D": "Dân chủ kiểu mới là mục tiêu cách mạng hướng tới sau này."
  },
+ "m4c8cdee": {
+  "A": "Sai ngày.",
+  "C": "Sai ngày.",
+  "D": "Sai ngày."
+ },
+ "m4e4a131": {
+  "A": "Đúng nhưng chưa đủ.",
+  "C": "Đúng nhưng chưa đủ.",
+  "D": "Đúng nhưng chưa đủ."
+ },
  "m4e659e0": {
   "A": "Sai ngày.",
   "B": "Sai ngày; tháng 1-1954 hội nghị Giơnevơ còn chưa họp.",
   "C": "27-1 gợi nhớ ngày ký Hiệp định Pari (27-1-1973)."
+ },
+ "m52dacf7": {
+  "B": "Việt Nam Giải phóng quân lập năm 1945.",
+  "C": "Hội Phục Việt là tổ chức năm 1925.",
+  "D": "Mặt trận Tổ quốc lập năm 1955."
  },
  "m5328bbd": {
   "B": "Gian-xơn-xi-ti (Junction City) là cuộc hành quân năm 1967 ở miền Đông Nam Bộ, trong mùa khô thứ hai.",
   "C": "Ánh sáng sao (Starlite, 8-1965) là cuộc hành quân bị đánh bại ở Vạn Tường.",
   "D": "Không có cuộc hành quân nào của Mỹ mang tên này."
  },
+ "m5520291": {
+  "A": "Câu nói nói về đảng cách mạng, không riêng tư tưởng.",
+  "B": "Lãnh đạo là vai trò của Đảng; vấn đề được nói là chính Đảng.",
+  "D": "Chuẩn bị về tổ chức là chuyện Hội Thanh niên; câu này nói về Đảng."
+ },
  "m55bb8ac": {
   "A": "Bắc Sơn gắn với khởi nghĩa Bắc Sơn (9-1940).",
   "B": "Võ Nhai gắn với căn cứ Bắc Sơn – Võ Nhai thời 1940–1945.",
   "C": "Pác Bó là nơi họp Hội nghị Trung ương 8 (5-1941)."
+ },
+ "m56e38f8": {
+  "A": "Sai năm.",
+  "B": "Sai năm.",
+  "C": "Sai năm."
+ },
+ "m573e80a": {
+  "A": "Phan Bội Châu chủ trương bạo động, cầu viện Nhật.",
+  "B": "Hoàng Hoa Thám lãnh đạo khởi nghĩa vũ trang Yên Thế.",
+  "D": "Đặng Nguyên Cẩn là chí sĩ tham gia Duy Tân, không phải người nêu quan điểm này."
+ },
+ "m5b5cd5a": {
+  "A": "Khởi nghĩa Yên Bái diễn ra năm 1930, không phải 1927.",
+  "B": "Khởi nghĩa Yên Bái do Việt Nam Quốc dân Đảng lãnh đạo, không dùng cờ đỏ sao vàng.",
+  "D": "Binh biến Đô Lương diễn ra sau khởi nghĩa Nam Kỳ."
+ },
+ "m5ba1c62": {
+  "B": "Không có chức vụ này.",
+  "C": "Không có chức vụ này.",
+  "D": "Không đúng tên tiểu ban."
  },
  "m5cadab2": {
   "A": "Hội nghị Trung ương 6 (11-1939) họp ở Bà Điểm, Hóc Môn, Gia Định.",
@@ -189,25 +439,70 @@
   "B": "Đó là con đường cải lương của Phan Bội Châu (Đông Du), không phải Đường Kách mệnh.",
   "C": "Cách diễn đạt này nằm trong Chánh cương vắn tắt (2-1930), không phải Đường Kách mệnh."
  },
+ "m5d4e679": {
+  "B": "“Thóc không thiếu một cân…” là khẩu hiệu hậu phương thời chống Mỹ.",
+  "C": "Vế sau không có trong giáo trình.",
+  "D": "Không có trong giáo trình."
+ },
  "m5e2733c": {
   "A": "Không phải khẩu hiệu của cao trào này.",
   "C": "Khẩu hiệu ruộng đất đã được tạm gác từ 1939–1941.",
   "D": "Khẩu hiệu đấu tranh kinh tế của công nhân thời kỳ trước."
+ },
+ "m5f1fd1c": {
+  "A": "Luận cương không coi tư sản dân tộc là động lực.",
+  "C": "Không phải cách xác định của Luận cương.",
+  "D": "Luận cương không coi địa chủ là động lực."
+ },
+ "m5f5f222": {
+  "A": "Tên đổi tại Hội nghị Trung ương 10-1930.",
+  "B": "Tên một tổ chức cộng sản năm 1929.",
+  "C": "Tên từ Đại hội II (1951)."
+ },
+ "m60c3764": {
+  "A": "Quân Tưởng vào Việt Nam sau tháng 8-1945.",
+  "B": "Pháp đã bị Nhật lật đổ.",
+  "D": "Đức không có mặt ở Đông Dương."
+ },
+ "m61623cc": {
+  "A": "Thiếu yếu tố bạo lực vũ trang.",
+  "B": "Ngược lại với tinh thần nghị quyết.",
+  "C": "Không đúng cách diễn đạt của nghị quyết."
  },
  "m6364e17": {
   "A": "Quốc tế Cộng sản không đề ra nhiệm vụ riêng nào như vậy cho Việt Nam.",
   "C": "Lênin chỉ con đường cách mạng vô sản, không phải cách mạng tư sản.",
   "D": "Năm 1920 Quốc tế Cộng sản chưa có sự giúp đỡ cụ thể nào cho phong trào Việt Nam."
  },
+ "m63efcfd": {
+  "B": "Đây là chiến lược chung do Đại hội III (1960) xác định, không phải nhiệm vụ trước mắt năm 1954.",
+  "C": "Không phải cách diễn đạt nhiệm vụ trước mắt.",
+  "D": "Không phải cách diễn đạt nhiệm vụ trước mắt."
+ },
  "m63f0620": {
   "A": "Hiệp định không có điều khoản này.",
   "C": "Mỹ không có quân bộ ở miền Bắc; Mỹ rút quân khỏi miền Nam.",
   "D": "Không phải nội dung chính tạo bước ngoặt."
  },
+ "m64a6ea9": {
+  "A": "Không có liên kết như vậy.",
+  "B": "Không đặt mục tiêu giành chính quyền.",
+  "C": "Không có đấu tranh vũ trang."
+ },
+ "m64ad163": {
+  "A": "Đấu tranh chính trị đã có từ trước.",
+  "B": "Mít tinh, biểu tình đã có từ 1930–1931.",
+  "D": "Bãi khóa, bãi công đã có từ những năm 1920."
+ },
  "m64fd275": {
   "A": "Không có tên gọi này; tháng 11-1945 Đảng tuyên bố tự giải tán (thực chất rút vào bí mật).",
   "B": "Không liên quan đến địa vị pháp lý của Nhà nước.",
   "D": "Tên Cộng hòa xã hội chủ nghĩa Việt Nam có từ năm 1976."
+ },
+ "m6528d92": {
+  "A": "Không có tên gọi này.",
+  "B": "Không có tên gọi này.",
+  "C": "Không có tên gọi này."
  },
  "m655473e": {
   "A": "Quân Tưởng nguy hiểm nhưng Đảng chủ trương hòa hoãn với chúng.",
@@ -229,15 +524,60 @@
   "C": "Năm 1945 mới “hướng tới” chủ nghĩa xã hội, chưa phải tiến nhanh lên.",
   "D": "Công nghiệp hóa – hiện đại hóa là nhiệm vụ thời kỳ đổi mới."
  },
+ "m6a29cf8": {
+  "B": "Diệm không tuyên bố như vậy.",
+  "C": "Diệm bị đảo chính và giết năm 1963.",
+  "D": "Diệm không đưa quân ra miền Bắc."
+ },
+ "m6af2782": {
+  "B": "Hồ Chí Minh là thượng khách, không dẫn đầu phái đoàn đàm phán.",
+  "C": "Không phải trưởng đoàn.",
+  "D": "Huỳnh Thúc Kháng ở lại làm Quyền Chủ tịch nước."
+ },
  "m6b21b15": {
   "A": "Nguyễn Văn Cừ đã hy sinh năm 1941.",
   "B": "Nguyễn Chí Thanh không thuộc danh sách này.",
   "D": "Võ Nguyên Giáp là Bộ trưởng Bộ Nội vụ trong Chính phủ lâm thời; việc ông rút ra để nhường ghế cho Việt Quốc, Việt Cách là chuyện của Chính phủ liên hiệp lâm thời (1-1946), không phải sự kiện câu hỏi nói."
  },
+ "m6b4be70": {
+  "B": "Tính cả người chủ trì thì 5 người, nhưng đại biểu là 4.",
+  "C": "Sai số lượng.",
+  "D": "Sai số lượng."
+ },
+ "m6b5fe22": {
+  "A": "Không phải câu chữ của Cương lĩnh.",
+  "C": "Diễn đạt chung chung, không phải câu chữ của Cương lĩnh.",
+  "D": "Thuật ngữ của Đại hội II (1951)."
+ },
+ "m6bd04c8": {
+  "A": "Không phải nguyên nhân trực tiếp gây đói.",
+  "B": "Không phải nguyên nhân trực tiếp gây đói.",
+  "C": "Không phải nguyên nhân trực tiếp gây đói."
+ },
  "m6c52913": {
   "A": "1976–1980 là kế hoạch 5 năm lần thứ hai (cả nước, theo Đại hội IV).",
   "C": "1955–1960 là thời kỳ khôi phục kinh tế và cải tạo xã hội chủ nghĩa ở miền Bắc.",
   "D": "1971–1975 không phải kế hoạch 5 năm lần thứ nhất."
+ },
+ "m6db2ed6": {
+  "A": "Phan Bội Châu lãnh đạo phong trào Đông Du đầu thế kỷ XX.",
+  "C": "Hoàng Hoa Thám lãnh đạo khởi nghĩa Yên Thế.",
+  "D": "Nguyễn Thái Học lãnh đạo Việt Nam Quốc dân Đảng."
+ },
+ "m731c91b": {
+  "A": "Dồn dân lập ấp là thủ đoạn của địch.",
+  "B": "Không phải phong trào đấu tranh.",
+  "C": "Là chính sách của chính quyền Diệm."
+ },
+ "m7505ae7": {
+  "B": "Không phải nội dung kiểm điểm.",
+  "C": "Không phải nội dung kiểm điểm.",
+  "D": "Không phải nội dung kiểm điểm."
+ },
+ "m75979ef": {
+  "A": "Sai ngày.",
+  "B": "Sai ngày.",
+  "D": "Sai ngày."
  },
  "m759b5fb": {
   "B": "Hiệp định thương mại ASEAN – Trung Quốc là văn kiện khác.",
@@ -254,6 +594,11 @@
   "B": "Quảng Châu là nơi Hội Việt Nam Cách mạng Thanh niên hoạt động (1925–1927).",
   "D": "Hồng Kông là nơi họp Hội nghị thành lập Đảng (1930)."
  },
+ "m7bfd69c": {
+  "A": "Thanh niên xung phong không phải một “thứ quân”.",
+  "B": "Thiếu dân quân du kích.",
+  "C": "Thiếu bộ đội chủ lực."
+ },
  "m7cef568": {
   "A": "Là nhiệm vụ thứ ba của Đại hội I.",
   "B": "Là nhiệm vụ thứ nhất của Đại hội I.",
@@ -264,10 +609,20 @@
   "B": "Không phải từ trong văn kiện.",
   "C": "Thuật ngữ này dùng từ năm 1951 (Đại hội II)."
  },
+ "m7eba0c7": {
+  "A": "Sai số lượng (Lời kêu gọi được ra sau hội nghị).",
+  "B": "Sai số lượng.",
+  "D": "Sai số lượng."
+ },
  "m7f9a1a8": {
   "A": "Mặt trận là tổ chức chính trị, không phải tổ chức xã hội từ thiện.",
   "C": "Đối ngoại chỉ là một mặt hoạt động, không phải bản chất của Mặt trận.",
   "D": "Lực lượng vũ trang là Quân giải phóng miền Nam (2-1961); Việt Minh là mặt trận thời 1941–1951."
+ },
+ "m8305736": {
+  "B": "Không phải lực lượng chính.",
+  "C": "Thiếu công nhân.",
+  "D": "Vô lý."
  },
  "m83dec9a": {
   "B": "“Non sông thu về một mối” là sau 1975.",
@@ -279,10 +634,55 @@
   "B": "Cao trào kháng Nhật (3–8/1945) là bước trực tiếp tiền khởi nghĩa.",
   "D": "1930–1931 là cuộc diễn tập lần thứ nhất."
  },
+ "m8847e19": {
+  "B": "Phong kiến (địa chủ) không phải động lực chính.",
+  "C": "Tư sản mại bản là đối tượng của cách mạng.",
+  "D": "Tư sản mại bản là đối tượng của cách mạng."
+ },
+ "m8942076": {
+  "A": "Không phải nhân tố trực tiếp.",
+  "C": "Hồng quân Liên Xô chiến thắng, không thất bại.",
+  "D": "Không có chiến trường này."
+ },
+ "m8c8c472": {
+  "A": "Cách mạng vô sản là mục tiêu lâu dài.",
+  "B": "Không phải cách gọi của Cương lĩnh.",
+  "D": "Xã hội chủ nghĩa là giai đoạn sau."
+ },
  "m8cfbf6f": {
   "A": "Hiệp ước Giáp Tuất (1874) mới công nhận sáu tỉnh Nam Kỳ thuộc Pháp.",
   "C": "Hiệp ước Nhâm Tuất (1862) cắt ba tỉnh miền Đông Nam Kỳ.",
   "D": "Hiệp ước Hácmăng (1883) đặt nền bảo hộ, nhưng Patơnốt (1884) mới là hiệp ước cuối cùng, chính thức."
+ },
+ "m8d4fbd1": {
+  "A": "Không phải hạn chế giáo trình nêu.",
+  "B": "Hơn 2 triệu hộ nông dân lao động đã được chia ruộng.",
+  "C": "Không phải hạn chế giáo trình nêu."
+ },
+ "m8de903b": {
+  "B": "Sai thời gian.",
+  "C": "Sai thời gian.",
+  "D": "Sai thời gian."
+ },
+ "m8e1ba54": {
+  "A": "Ba tổ chức còn phân tán, chưa đủ mạnh.",
+  "B": "Khủng hoảng đường lối chỉ được giải quyết khi Đảng ra đời với Cương lĩnh (2-1930).",
+  "D": "Không phải ý nghĩa của sự kiện này."
+ },
+ "m8e44343": {
+  "B": "Tân Việt là tiền thân của Đông Dương Cộng sản Liên đoàn.",
+  "C": "Không phải tiền thân của hai tổ chức này.",
+  "D": "Tâm tâm xã là tổ chức yêu nước ở Quảng Châu (1923), trước Hội Thanh niên."
+ },
+ "m901fe03": {
+  "A": "Sai số liệu.",
+  "C": "Sai số liệu.",
+  "D": "Sai số liệu."
+ },
+ "m91d7bfc": {
+  "A": "Là khẩu hiệu đi kèm, còn phương pháp là cải cách.",
+  "C": "Không phải chủ trương của ông.",
+  "D": "Bạo động là chủ trương của Phan Bội Châu."
  },
  "m91dcabd": {
   "A": "Cả Nam Bộ cũng giành chính quyền.",
@@ -294,10 +694,35 @@
   "C": "Hội nghị nói rõ giai đoạn này không phải cách mạng tư sản dân quyền giải quyết hai vấn đề phản đế và điền địa.",
   "D": "Xã hội chủ nghĩa là giai đoạn sau."
  },
+ "m95107ec": {
+  "A": "Vô lý.",
+  "B": "Ngược lại, dân quân tự vệ được phát triển.",
+  "D": "Năm 1946 ta chưa có hải quân và chưa có quan hệ như vậy."
+ },
  "m963891e": {
   "A": "Sứ mệnh lãnh đạo thuộc về giai cấp công nhân, không phải nông dân.",
   "B": "Phong trào đưa cán bộ vào nhà máy, hầm mỏ, đồn điền với công nhân là chính.",
   "D": "Đập phá máy móc là đấu tranh tự phát, ngược với mục đích phong trào."
+ },
+ "m978133e": {
+  "B": "Luận cương thu hẹp lực lượng, không lập được mặt trận rộng rãi.",
+  "C": "Ngược lại; đó là điểm mạnh của Cương lĩnh.",
+  "D": "Không phải điểm khác biệt giáo trình nêu."
+ },
+ "m9812011": {
+  "A": "Tuyên ngôn Đảng Cộng sản ra đời năm 1848.",
+  "B": "Luận cương của Lênin được thông qua tháng 7-1920.",
+  "C": "Cách mạng Tháng Mười diễn ra năm 1917."
+ },
+ "m9c13b56": {
+  "A": "Đấu tranh giai cấp phải phục tùng nhiệm vụ dân tộc.",
+  "B": "Canh tân là chủ trương cải lương, không giải quyết được ách thuộc địa.",
+  "D": "Ruộng đất là nhiệm vụ quan trọng nhưng đứng sau giải phóng dân tộc."
+ },
+ "ma0021f7": {
+  "A": "Cải tổ theo mô hình Đông Âu là bài học thất bại, không phải mục đích.",
+  "B": "“Tự diễn biến”, “tự chuyển hóa” là điều Đảng kiên quyết phê phán.",
+  "D": "Con đường của Việt Nam là xã hội chủ nghĩa, không phải tư bản chủ nghĩa."
  },
  "ma0946d2": {
   "A": "Nhật đầu hàng là thời cơ khách quan, không phải yếu tố quyết định.",
@@ -314,10 +739,30 @@
   "C": "Nông dân mới là giai cấp đông đảo nhất.",
   "D": "Chịu ba tầng áp bức là đặc điểm của công nhân Việt Nam."
  },
+ "ma566354": {
+  "B": "Là một nhiệm vụ cơ bản, không phải nhiệm vụ chính trước mắt.",
+  "C": "Là một nhiệm vụ cơ bản, không phải nhiệm vụ chính trước mắt.",
+  "D": "Chưa đặt ra năm 1951."
+ },
+ "ma650729": {
+  "A": "Không phải ý nghĩa được nêu.",
+  "C": "Lực lượng là quần chúng rộng rãi, không riêng trí thức.",
+  "D": "Đảng không theo con đường cải cách."
+ },
+ "ma6ace45": {
+  "B": "Chiến dịch Trung du (1950–1951) diễn ra sau.",
+  "C": "Chiến thắng Biên giới (1950) giành quyền chủ động chiến lược.",
+  "D": "Chiến dịch Hà Nam Ninh (1951) diễn ra sau."
+ },
  "ma9ab978": {
   "A": "Quá dài; cả cuộc tổng khởi nghĩa chỉ diễn ra trong nửa cuối tháng 8.",
   "C": "Không đúng, chỉ khoảng hai tuần.",
   "D": "Không đúng, chỉ khoảng hai tuần."
+ },
+ "maa79219": {
+  "B": "Không phải nguyên nhân.",
+  "C": "Các phong trào có lãnh tụ (Phan Bội Châu, Phan Châu Trinh, Nguyễn Thái Học…).",
+  "D": "Các phong trào được nhân dân ủng hộ rộng rãi."
  },
  "mabb2d87": {
   "A": "Chiến tranh biên giới Tây Nam bùng nổ năm 1978–1979.",
@@ -329,15 +774,35 @@
   "B": "Đại hội IX kế thừa quan điểm đã có.",
   "D": "Đại hội VI chưa nêu quan điểm này."
  },
+ "madd5506": {
+  "A": "Không phải chiến dịch năm 1951.",
+  "B": "Chiến dịch Tây Bắc diễn ra thu đông 1952.",
+  "D": "Chiến dịch Thượng Lào diễn ra năm 1953."
+ },
+ "mae731b6": {
+  "A": "Sai năm.",
+  "C": "Sai năm.",
+  "D": "Sai năm."
+ },
  "mafdb36d": {
   "B": "Tư sản mại bản là đối tượng phải đánh đổ; lại thiếu công nhân.",
   "C": "Chỉ công – nông là quan điểm hẹp của Luận cương tháng 10-1930.",
   "D": "Tư sản mại bản và đại địa chủ phản cách mạng là kẻ thù, không phải lực lượng."
  },
+ "mb0115ab": {
+  "A": "Kháng chiến chống Pháp là lâu dài, không phải đánh nhanh thắng nhanh.",
+  "C": "Kháng chiến toàn diện, không chỉ quân sự.",
+  "D": "Không phải cách giáo trình nêu kinh nghiệm."
+ },
  "mb21a548": {
   "A": "Con rồng tre là vở kịch châm biếm vua Khải Định (1922), không phải tác phẩm vạch trần chính sách thực dân nói chung.",
   "B": "Nhật ký trong tù là tập thơ viết khi bị giam ở Trung Quốc (1942–1943).",
   "C": "Đường Kách mệnh (1927) là tài liệu huấn luyện cán bộ, trình bày con đường cách mạng, không nhằm tố cáo “khai hóa văn minh”."
+ },
+ "mb2ed65a": {
+  "B": "Không phải cách gọi phổ biến.",
+  "C": "Không phải cách gọi phổ biến.",
+  "D": "Không phải cách gọi phổ biến."
  },
  "mb326348": {
   "A": "Đảng vẫn lãnh đạo, chỉ chuyển sang hoạt động bí mật.",
@@ -349,20 +814,60 @@
   "B": "Hương Khê (1885–1896) do Phan Đình Phùng lãnh đạo, thuộc phong trào Cần Vương.",
   "D": "Bãi Sậy (1883–1892) do Nguyễn Thiện Thuật lãnh đạo, thuộc phong trào Cần Vương."
  },
+ "mb4912b2": {
+  "A": "Vẫn được nêu trong các khẩu hiệu dân sinh.",
+  "C": "Vẫn được nêu trong các khẩu hiệu dân sinh.",
+  "D": "Đây là khẩu hiệu mới thay thế, không bị gác lại."
+ },
  "mb542abe": {
   "B": "Hội Phục Việt là tên cũ của Tân Việt, không phải tổ chức cộng sản.",
   "C": "Hội Thanh niên, Tân Việt là tổ chức yêu nước tiền thân; Việt Nam Quốc dân Đảng theo khuynh hướng dân chủ tư sản.",
   "D": "Việt Nam Cách mạng Đồng chí Hội và Tân Việt không phải tổ chức cộng sản."
+ },
+ "mb606ef9": {
+  "A": "Năm 1946 chưa đặt ra xây dựng chủ nghĩa xã hội.",
+  "B": "Tổng tuyển cử đã diễn ra ngày 6-1-1946.",
+  "C": "Vô lý."
+ },
+ "mb6f5e06": {
+  "A": "Không phải từ trong Cương lĩnh.",
+  "B": "Thuật ngữ dùng sau này.",
+  "C": "Thuật ngữ của Đại hội II (1951)."
  },
  "mb896de3": {
   "A": "Khởi nghĩa từng phần là giai đoạn trước, không phải nguyên tắc tổng khởi nghĩa.",
   "B": "Không phải cách diễn đạt của Hội nghị.",
   "C": "Không phải cách diễn đạt của Hội nghị."
  },
+ "mb926e5a": {
+  "B": "Địa chủ có từ thời phong kiến.",
+  "C": "Nông dân có từ thời phong kiến.",
+  "D": "Quý tộc có từ thời phong kiến."
+ },
+ "mba0b07f": {
+  "A": "Tổng khởi nghĩa chỉ phát động tháng 8-1945.",
+  "B": "Không phải nhiệm vụ Hội nghị đề ra.",
+  "C": "Là nhiệm vụ của thời kỳ 1936–1939."
+ },
+ "mbaf4011": {
+  "A": "Đúng nhưng chưa đủ.",
+  "C": "Đúng nhưng chưa đủ.",
+  "D": "Đúng nhưng chưa đủ."
+ },
+ "mbc41270": {
+  "A": "Không phải quyết định của hội nghị.",
+  "B": "Ở Nam Bộ ta kháng chiến chống Pháp từ 23-9-1945.",
+  "D": "Không phải quyết định của hội nghị."
+ },
  "mbc9eca7": {
   "A": "Không có phương châm “cầm chừng”.",
   "C": "“Đánh chắc, tiến chắc” là phương châm tác chiến ở Điện Biên Phủ, không phải phương châm kháng chiến.",
   "D": "Kháng chiến chống Pháp là lâu dài, không phải đánh nhanh thắng nhanh."
+ },
+ "mbe48ce9": {
+  "B": "Không đúng thực tế.",
+  "C": "Không đúng thực tế.",
+  "D": "Thời kỳ này không có phong trào vũ trang."
  },
  "mbecda0e": {
   "A": "Không có chủ trương này.",
@@ -374,6 +879,16 @@
   "C": "Không liên quan đến tính chất dân chủ.",
   "D": "Lật đổ tư sản không phải nhiệm vụ của cách mạng dân tộc dân chủ."
  },
+ "mc16b149": {
+  "A": "Hà Huy Tập đã bị bắt năm 1938.",
+  "B": "Trường Chinh được bầu làm Tổng Bí thư tại hội nghị, không phải người chủ trì.",
+  "D": "Lê Hồng Phong bị bắt năm 1939."
+ },
+ "mc197f74": {
+  "A": "Không phải câu chữ của giáo trình.",
+  "C": "Không phải câu chữ của giáo trình.",
+  "D": "Không phải câu chữ của giáo trình."
+ },
  "mc23d440": {
   "A": "Tả khuynh, giáo điều là thứ Hồ Chí Minh phê phán, không phải yêu cầu duy trì.",
   "C": "Ngược lại, Đảng chủ trương kiện toàn bộ máy chính quyền các cấp (bầu cử Quốc hội, Hội đồng nhân dân các cấp).",
@@ -384,6 +899,11 @@
   "C": "Sai số ngày.",
   "D": "Sai số ngày."
  },
+ "mc424e0d": {
+  "A": "Không phải cách giáo trình nêu nhiệm vụ.",
+  "B": "Đối tượng là Đảng Cộng sản Việt Nam, không phải các đảng trên thế giới.",
+  "C": "Lịch sử Đảng tái hiện cả thành công và hạn chế, không chọn lọc một chiều."
+ },
  "mc43c0c2": {
   "B": "Không phải mục đích; nếp sống mới dựa trên truyền thống dân tộc.",
   "C": "Hội nhập quốc tế là chủ trương của thời kỳ đổi mới.",
@@ -393,6 +913,31 @@
   "A": "Là biện pháp kinh tế nhưng không phải dấu hiệu chủ quyền tài chính.",
   "B": "Quỹ độc lập, Tuần lễ vàng là huy động đóng góp, không phải khẳng định chủ quyền.",
   "D": "Chính phủ bãi bỏ thuế thân và nhiều thứ thuế vô lý thời Pháp."
+ },
+ "mc581182": {
+  "B": "Châu Văn Liêm là đại biểu An Nam Cộng sản Đảng dự hội nghị.",
+  "C": "Nguyễn Đức Cảnh là đại biểu Đông Dương Cộng sản Đảng dự hội nghị.",
+  "D": "Nguyễn Ái Quốc là đại diện Quốc tế Cộng sản, chủ trì hội nghị."
+ },
+ "mc6750f8": {
+  "A": "Pháp đã rút khỏi miền Bắc (5-1955).",
+  "B": "Là bối cảnh chung, không phải khó khăn đặc thù giáo trình nêu.",
+  "D": "Mỹ không đưa quân bộ ra miền Bắc."
+ },
+ "mc77fe9c": {
+  "B": "Sai ngày.",
+  "C": "Sai ngày.",
+  "D": "Sai ngày."
+ },
+ "mc8292da": {
+  "B": "Không phải cách diễn đạt của Luận cương.",
+  "C": "Là quan điểm của Cương lĩnh, Luận cương không đặt mâu thuẫn dân tộc lên hàng đầu.",
+  "D": "Không phải cách diễn đạt của Luận cương."
+ },
+ "mca297de": {
+  "B": "Không phải ý nghĩa của phong trào.",
+  "C": "Lực lượng chính là công nhân, nông dân.",
+  "D": "Phong trào không giành chính quyền cả nước."
  },
  "mcafa264": {
   "A": "Phong trào được cổ vũ là của các dân tộc thuộc địa, không phải các quốc gia tư bản.",
@@ -419,20 +964,105 @@
   "B": "Ba tổ chức ra đời còn phân tán, phải hợp nhất.",
   "D": "Công hội đỏ là tổ chức công đoàn, không phải sự kiện được đánh giá như vậy."
  },
+ "md0794a3": {
+  "A": "Là nhiệm vụ trước mắt của Hội nghị.",
+  "B": "Là nhiệm vụ trước mắt của Hội nghị.",
+  "D": "Là nhiệm vụ trước mắt của Hội nghị."
+ },
+ "md11c729": {
+  "B": "Năm 1921 Người lập Hội Liên hiệp thuộc địa.",
+  "C": "Sai năm.",
+  "D": "Năm 1923 Người sang Liên Xô."
+ },
  "md15a923": {
   "A": "Không có tổ chức này.",
   "C": "Không có tổ chức này.",
   "D": "Không có tổ chức này."
+ },
+ "md15ff8c": {
+  "B": "Không phải mô tả một bước chuyển giai đoạn.",
+  "C": "Là hệ quả, không phải bước chuyển giai đoạn.",
+  "D": "B và C không trả lời câu hỏi chuyển giai đoạn."
+ },
+ "md1d1ac3": {
+  "A": "Thiếu.",
+  "C": "Chỉ đúng nếu không tính tầng lớp tiểu tư sản; đề hỏi theo cách đếm phổ biến là 5.",
+  "D": "Hai giai cấp cũ chỉ là phần xã hội phong kiến."
+ },
+ "md1fb1bb": {
+  "A": "Không phải mục đích.",
+  "C": "Không phải cách diễn đạt mục đích.",
+  "D": "Ta không tìm liên minh quân sự."
+ },
+ "md4ac7f5": {
+  "A": "Tên từ 10-1930 đến 1945.",
+  "B": "Tên từ 2-1930 và từ Đại hội IV (1976).",
+  "D": "Tên một tổ chức cộng sản năm 1929."
+ },
+ "md5c4e69": {
+  "A": "Đại hội I họp năm 1935.",
+  "B": "Hội nghị Trung ương 6 họp năm 1939.",
+  "C": "Hội nghị hợp nhất (2-1930) thông qua Chánh cương, Sách lược vắn tắt."
+ },
+ "md6161f6": {
+  "A": "Thời kỳ này không lập chính quyền.",
+  "C": "Không đặt mục tiêu đánh đổ đế quốc.",
+  "D": "Không giành chính quyền."
+ },
+ "md7138d9": {
+  "A": "Khủng hoảng 1929–1933 đã qua.",
+  "B": "Không có chiến tranh như vậy năm 1936.",
+  "D": "Không phải bối cảnh chính."
+ },
+ "md97a8d8": {
+  "B": "Pháp không đình chiến mà gây hấn.",
+  "C": "Năm 1946 ta chưa có hải quân, không quân.",
+  "D": "Nhật đã đầu hàng năm 1945."
+ },
+ "md9e5646": {
+  "A": "Công nghiệp hóa là nhiệm vụ, không phải đặc điểm được nêu.",
+  "B": "Miền Bắc đi lên chủ nghĩa xã hội.",
+  "D": "Không phải cách diễn đạt của Đại hội."
  },
  "mdae909d": {
   "A": "Không phải mục đích giáo trình nêu.",
   "B": "Tổng kết thực tiễn không nhằm thống kê thành tựu.",
   "D": "Không phải mục đích của một phương pháp nghiên cứu khoa học."
  },
+ "mdb414d0": {
+  "B": "Người khẳng định con đường cách mạng vô sản, không cải lương.",
+  "C": "Không phải sự chuẩn bị trực tiếp cho việc lập Đảng.",
+  "D": "Không có liên minh “công – nông – sĩ”."
+ },
  "mdce5c61": {
   "B": "Nhiệm vụ chống phong kiến được tạm gác, chỉ thực hiện từng bước.",
   "C": "Đòi dân chủ là mục tiêu của giai đoạn 1936–1939.",
   "D": "Đánh đổ tư sản không phải nhiệm vụ của cách mạng giải phóng dân tộc."
+ },
+ "mdd47184": {
+  "A": "Tài chính mới chỉ bắt đầu được xây dựng sau đó.",
+  "B": "Không phải đặc điểm nổi bật giáo trình nêu.",
+  "D": "Quân Tưởng tung tiền mất giá nhưng đặc điểm nổi bật là ngân khố trống rỗng."
+ },
+ "mdec5617": {
+  "A": "Trung, tiểu địa chủ chỉ cần lợi dụng hoặc trung lập.",
+  "B": "Trí thức, tiểu tư sản là lực lượng cần liên lạc, lôi kéo.",
+  "C": "Tư sản dân tộc cần lợi dụng hoặc trung lập."
+ },
+ "mdf3c35c": {
+  "A": "Chủ nghĩa duy lý không thuộc phương pháp luận mác-xít.",
+  "B": "Chủ nghĩa duy lý không thuộc phương pháp luận mác-xít.",
+  "D": "Chủ nghĩa duy tâm đối lập với phương pháp luận mác-xít."
+ },
+ "mdfbed0a": {
+  "A": "Cách mạng do Đảng Cộng sản lãnh đạo, bằng bạo lực cách mạng.",
+  "C": "Không tự phát, mà được chuẩn bị lâu dài.",
+  "D": "Vô lý."
+ },
+ "me12b7b3": {
+  "A": "Bầu cử bỏ phiếu kín, không giơ tay.",
+  "B": "Không dùng đại cử tri đoàn.",
+  "C": "Không có hình thức này."
  },
  "me19c474": {
   "A": "Miền Bắc đi lên chủ nghĩa xã hội từ sau 1954.",
@@ -449,6 +1079,21 @@
   "C": "1950 không liên quan.",
   "D": "1942 Nhật còn đang thắng thế ở châu Á – Thái Bình Dương."
  },
+ "me33aa5a": {
+  "A": "Là khẩu hiệu của cao trào kháng Nhật năm 1945.",
+  "C": "Khẩu hiệu ruộng đất được tạm gác.",
+  "D": "Lập Việt Minh là một biện pháp, không phải nhiệm vụ trung tâm."
+ },
+ "me3ebd77": {
+  "B": "Quân Tưởng rút về nước theo hiệp ước này.",
+  "C": "Mỹ không phải bên ký.",
+  "D": "Nhật đã đầu hàng."
+ },
+ "me48f82b": {
+  "B": "Chia để trị là chính sách, không phải người nắm quyền.",
+  "C": "B không trả lời câu hỏi “thâu tóm bởi ai”.",
+  "D": "Vua quan là bù nhìn, không nắm quyền."
+ },
  "me535677": {
   "A": "Không phải tổn thất chính.",
   "C": "Ảnh hưởng của Đảng vẫn ăn sâu trong quần chúng (“tinh thần Xô viết”).",
@@ -464,6 +1109,11 @@
   "B": "1930–1945 là thời kỳ Đảng lãnh đạo đấu tranh giành chính quyền.",
   "D": "1945–1975 bao gồm cả kháng chiến chống Mỹ."
  },
+ "me5f93d9": {
+  "A": "Không phải nơi họp.",
+  "B": "Hà Quảng (Cao Bằng) có Pác Bó, nơi họp Hội nghị Trung ương 8.",
+  "D": "Định Hóa (Thái Nguyên) là an toàn khu thời chống Pháp."
+ },
  "me743204": {
   "A": "Sai ngày (26-7 gợi nhớ Hội nghị Thượng Hải 26-7-1936).",
   "C": "Sai ngày.",
@@ -474,10 +1124,35 @@
   "C": "Nguyễn Văn Cừ là Tổng Bí thư 1938–1940, tác giả “Tự chỉ trích”.",
   "D": "Lê Hồng Phong đứng đầu Ban Chỉ huy ở ngoài (1934)."
  },
+ "me884360": {
+  "A": "Trần Đại Nghĩa là nhà khoa học quân sự.",
+  "B": "Năm 1919 Nguyễn Ái Quốc ở Pháp, gửi Bản yêu sách tới Hội nghị Vécxây.",
+  "D": "Lênin là lãnh tụ nước Nga Xô viết."
+ },
+ "me906f75": {
+  "B": "Trần Phú để lại câu “Hãy giữ vững chí khí chiến đấu”.",
+  "C": "Không phải câu nói của Nguyễn Đức Cảnh.",
+  "D": "Không phải câu nói của Ngô Gia Tự."
+ },
+ "meb3f8d8": {
+  "A": "Không có văn bản tên này.",
+  "C": "Không có văn bản tên này.",
+  "D": "Tạm ước ký ngày 14-9-1946."
+ },
+ "mec9831a": {
+  "A": "Bài học thời cơ rõ nhất ở Cách mạng Tháng Tám.",
+  "B": "Sai; khởi nghĩa từng phần là bước chuẩn bị cho tổng khởi nghĩa.",
+  "D": "Không liên quan."
+ },
  "med1b6ae": {
   "A": "Nguyễn Hải Thần (Việt Cách) là Phó Chủ tịch Chính phủ liên hiệp (1-1946).",
   "C": "Hồ Chí Minh là Chủ tịch Chính phủ.",
   "D": "Phạm Văn Đồng là Bộ trưởng Bộ Tài chính trong Chính phủ lâm thời."
+ },
+ "mee60b62": {
+  "A": "Gần ngày ký Hiệp định Giơnevơ (21-7-1954).",
+  "B": "Sai ngày.",
+  "C": "Sai ngày."
  },
  "mee99d5b": {
   "A": "Cương lĩnh coi giải phóng dân tộc là trước hết, không đặt giải phóng giai cấp làm điều kiện tiên quyết.",
@@ -488,6 +1163,26 @@
   "A": "Bản án tố cáo tội ác thực dân, chưa nêu cương lĩnh.",
   "B": "Không phải tác phẩm chuẩn bị cương lĩnh.",
   "C": "Nhật ký trong tù là tập thơ viết sau khi Đảng ra đời 13 năm."
+ },
+ "mf5940b3": {
+  "A": "Gần với vế “đòi thi hành Hiệp định” nhưng không phải cách diễn đạt của nghị quyết.",
+  "B": "Là nhiệm vụ của miền Bắc.",
+  "C": "Vô lý."
+ },
+ "mf6037ac": {
+  "B": "Không phải bối cảnh chính.",
+  "C": "Khủng hoảng kinh tế 1929–1933 tác động giai đoạn trước.",
+  "D": "Cách mạng Đông Âu diễn ra sau 1944–1945."
+ },
+ "mf72f936": {
+  "A": "Không đúng tên văn kiện.",
+  "B": "Không đúng tên văn kiện.",
+  "C": "Không đúng tên văn kiện."
+ },
+ "mf922d0f": {
+  "B": "Hồ Chí Minh qua đời ngày 2-9-1969.",
+  "C": "Phạm Văn Đồng là Thủ tướng.",
+  "D": "Nguyễn Lương Bằng được bầu làm Phó Chủ tịch."
  },
  "q00a1cb2": {
   "B": "Xây dựng CNXH là mục tiêu xuyên suốt, không phải điểm mới của Đại hội X.",

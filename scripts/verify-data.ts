@@ -61,7 +61,8 @@ for (const e of exams) {
 }
 for (const s of extra.sets) for (const id of s.questionIds) if (!ids.has(id)) errors.push(`extra ${s.id}: unknown question ${id}`)
 const midtermIds = new Set(midterm.questions.map((q) => q.id))
-for (const s of midterm.sets) for (const id of s.questionIds) if (!midtermIds.has(id)) errors.push(`midterm ${s.id}: unknown question ${id}`)
+// A set may reuse an FE-bank question instead of copying it.
+for (const s of midterm.sets) for (const id of s.questionIds) if (!midtermIds.has(id) && !mainIds.has(id)) errors.push(`midterm ${s.id}: unknown question ${id}`)
 const midtermUsed = new Set(midterm.sets.flatMap((s) => s.questionIds))
 for (const q of midterm.questions) if (!midtermUsed.has(q.id)) errors.push(`${q.id}: midterm question in no set`)
 const used = new Set(exams.flatMap((e) => e.questionIds))

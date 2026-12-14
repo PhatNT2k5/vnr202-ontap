@@ -127,8 +127,260 @@ Sinh từ `scripts/data/midterm.json` bằng `scripts/build_midterm.py`. Đừng
 | 24 | **A** | Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng, Đông Dương Cộng sản Liên đoàn | Giáo trình LSĐ CSVN tr.25–26 (trùng pt1 câu 9) |
 | 25 | **C** | 1941 | Giáo trình LSĐ CSVN tr.43 |
 
+## SEB · PT2 (04/11)
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **C** | Giải phóng dân tộc | Giáo trình LSĐ CSVN tr.17–20 |
+| 2 | **A** | Thông qua luật 10/59, đặt những người cộng sản ra khỏi vòng pháp luật | Giáo trình LSĐ CSVN tr.92–93 |
+| 3 | **D** | Bộ đội chủ lực, bộ đội địa phương, dân quân du kích | Giáo trình LSĐ CSVN tr.75 |
+| 4 | **B** | Phương pháp làm việc nhóm | Giáo trình LSĐ CSVN tr.9 (trùng pt1 câu 8) |
+| 5 | **B** | Mặt trận Dân chủ Đông Dương | Giáo trình LSĐ CSVN tr.41 (trùng seb1907 câu 6) |
+| 6 | **C** | Đấu tranh công khai, hợp pháp và nửa hợp pháp thông qua các hội nghị, kiến nghị | Giáo trình LSĐ CSVN tr.39–41 |
+| 7 | **C** | Chiến dịch Hoà Bình | Giáo trình LSĐ CSVN tr.80 |
+| 8 | **B** | Bãi công của thợ máy xưởng Ba Son cảng Sài Gòn (1925) | Kiến thức lịch sử (giáo trình không nêu) (trùng pt1 câu 27) |
+| 9 | **A** | Mặt trận Dân chủ Đông Dương nhằm tập hợp các lực lượng yêu nước tiến bộ | Giáo trình LSĐ CSVN tr.41 |
+| 10 | **D** | Đấu tranh đòi hiệp thương tổng tuyển cử | Giáo trình LSĐ CSVN tr.92 |
+| 11 | **C** | Chưa có quốc gia nào ủng hộ lập trường độc lập và công nhận địa vị pháp lý về mặt nhà nước của Việt Nam | Giáo trình LSĐ CSVN tr.62 |
+| 12 | **B** | Báo hiệu sự thắng lợi của nhân dân các dân tộc bị áp bức, sự sụp đổ của chủ nghĩa thực dân | Giáo trình LSĐ CSVN tr.85 (trùng pt1 câu 15) |
+| 13 | **D** | Chiến tranh đặc biệt | Kiến thức lịch sử (giáo trình tr.98) |
+| 14 | **C** | Cách mạng Việt Nam đã có bước phát triển về chất, phù hợp với yêu cầu của lịch sử | Giáo trình LSĐ CSVN tr.26 |
+| 15 | **D** | Giải phóng dân tộc là nhiệm vụ hàng đầu | Giáo trình LSĐ CSVN tr.43 |
+| 16 | **C** | Tích cực mua sắm vũ khí, lương thực | Kiến thức lịch sử (giáo trình tr.64–65) |
+| 17 | **D** | Bản án chế độ thực dân Pháp | Kiến thức lịch sử (giáo trình không nêu) (trùng pt1 câu 3) |
+| 18 | **B** | Một quá trình nổi dậy liên tục từ đầu thế kỷ XX đến 1945 | Giáo trình LSĐ CSVN tr.56 |
+| 19 | **B** | Gắn với chủ nghĩa Mác - Lênin và mang tính chính trị rõ rệt | Giáo trình LSĐ CSVN tr.23–25 |
+| 20 | **C** | Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử | Giáo trình LSĐ CSVN tr.7 |
+| 21 | **D** | Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh | Giáo trình LSĐ CSVN tr.5 |
+| 22 | **C** | Yên Bái | Giáo trình LSĐ CSVN tr.20 (trùng pt1 câu 14) |
+| 23 | **D** | Khẳng định rõ ràng vai trò của công - nông trong cách mạng | Giáo trình LSĐ CSVN tr.34–35 |
+| 24 | **A** | Thiên về đấu tranh giai cấp và coi nhẹ dân tộc | Giáo trình LSĐ CSVN tr.35 |
+| 25 | **A** | Công nhân, nông dân, tiểu tư sản và tư sản dân tộc | Giáo trình LSĐ CSVN tr.78 |
+| 26 | **C** | Đấu tranh nghị trường | Giáo trình LSĐ CSVN tr.41 |
+| 27 | **D** | Chuẩn bị lực lượng mọi mặt cho cuộc kháng chiến với Pháp | Giáo trình LSĐ CSVN tr.68 |
+| 28 | **D** | Do chủ quan, giáo điều, không xuất phát từ tình hình thực tiễn ở nông thôn miền Bắc sau ngày giải phóng | Giáo trình LSĐ CSVN tr.89 (trùng pt1 câu 18) |
+| 29 | **D** | Độc đoán, quan liêu, gây ra oan sai không đáng có | Giáo trình LSĐ CSVN tr.89–90 |
+| 30 | **D** | Đấu tranh công khai về dân sinh, dân chủ trong khuôn khổ pháp luật thực dân | Giáo trình LSĐ CSVN tr.38–42 |
+
+## SEB · GD1904
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **D** | Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh | Giáo trình LSĐ CSVN tr.5 (trùng sebpt2 câu 21) |
+| 2 | **A** | Truyền bá chủ nghĩa Mác - Lênin, đào tạo cán bộ, thống nhất tổ chức | Giáo trình LSĐ CSVN tr.22–24 |
+| 3 | **D** | Quân giải phóng miền Nam Việt Nam | Giáo trình LSĐ CSVN tr.99 |
+| 4 | **D** | Phổ thông đầu phiếu | Giáo trình LSĐ CSVN tr.64 |
+| 5 | **D** | Cách mạng giải phóng dân tộc mở đường tiến lên chủ nghĩa xã hội | Giáo trình LSĐ CSVN tr.22–23 (trùng seb1907 câu 12) |
+| 6 | **A** | Chiến tranh thế giới thứ hai bùng nổ | Giáo trình LSĐ CSVN tr.42–43 |
+| 7 | **A** | Mâu thuẫn giữa dân tộc ta với thực dân Pháp, mâu thuẫn giữa nông dân với địa chủ phong kiến | Giáo trình LSĐ CSVN tr.17 |
+| 8 | **A** | 19/8/1945 | Giáo trình LSĐ CSVN tr.53 |
+| 9 | **C** | Khởi nghĩa vũ trang và chiến tranh du kích | Giáo trình LSĐ CSVN tr.46 |
+| 10 | **A** | Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử | Giáo trình LSĐ CSVN tr.1–2 (trùng seb1907 câu 17) |
+| 11 | **D** | Công nhân và nông dân | Giáo trình LSĐ CSVN tr.29 |
+| 12 | **C** | Một cuộc cách mạng dân tộc dân chủ nhân dân | Giáo trình LSĐ CSVN tr.56–57 |
+| 13 | **C** | Khuynh hướng vô sản | Kiến thức lịch sử (giáo trình tr.23–25) (trùng seb1907 câu 20) |
+| 14 | **C** | Chủ nghĩa phát xít lên cầm quyền ở Đức, Ý, Nhật đe dọa hòa bình thế giới | Giáo trình LSĐ CSVN tr.37–38 |
+| 15 | **D** | Chống phát-xít, chống chiến tranh đế quốc, chống bọn phản động thuộc địa, đòi tự do, dân chủ, cơm áo hòa bình | Giáo trình LSĐ CSVN tr.38–39 (trùng seb1907 câu 9) |
+| 16 | **B** | Một tổ chức chính trị để tập hợp rộng rãi quần chúng nhân dân đoàn kết đấu tranh chống lại chính quyền độc tài của Ngô Đình Diệm | Giáo trình LSĐ CSVN tr.93 (trùng pt1 câu 11) |
+| 17 | **B** | Hà Nội | Giáo trình LSĐ CSVN tr.94 |
+| 18 | **B** | Giao thiệp thân thiện, ứng xử mềm dẻo, linh hoạt với yêu sách của quân Tưởng và tay sai | Giáo trình LSĐ CSVN tr.63 (trùng seb1907 câu 8) |
+| 19 | **D** | Hạnh phúc, tự do | Kiến thức lịch sử (giáo trình không trích câu này) (trùng seb1907 câu 11) |
+| 20 | **D** | Dân quyền cách mạng | Giáo trình LSĐ CSVN tr.28 |
+| 21 | **C** | Khởi nghĩa Nam Kì (1940) | Kiến thức lịch sử (giáo trình tr.46) |
+| 22 | **D** | Chuẩn bị lực lượng mọi mặt cho cuộc kháng chiến với Pháp | Giáo trình LSĐ CSVN tr.68 (trùng sebpt2 câu 27) |
+| 23 | **C** | Bạo lực cách mạng do công - nông lãnh đạo | Giáo trình LSĐ CSVN tr.29 |
+| 24 | **C** | Đất nước ta bị chia làm hai miền với hai chế độ khác biệt | Giáo trình LSĐ CSVN tr.88 |
+| 25 | **B** | Phương pháp làm việc nhóm | Giáo trình LSĐ CSVN tr.9 (trùng pt1 câu 8) |
+| 26 | **D** | Đường Kách mệnh (1927) | Giáo trình LSĐ CSVN tr.22–23 (trùng seb1907 câu 18) |
+| 27 | **A** | Thực dân Pháp | Giáo trình LSĐ CSVN tr.67–68 |
+| 28 | **D** ⚠️ chưa chắc | Tập hợp mọi lực lượng đấu tranh nhằm lật đổ chính quyền bù nhìn thân Mỹ, hoàn thành thống nhất Tổ quốc | Giáo trình LSĐ CSVN tr.92 |
+| 29 | **D** | 1945 | Giáo trình LSĐ CSVN tr.64 |
+| 30 | **C** | Đả đảo đế quốc - Đả đảo phong kiến | Kiến thức lịch sử (giáo trình tr.32–33) (trùng seb1908 câu 9) |
+
+## SEB · PT2 (05/11)
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **B** | Chuẩn bị khởi nghĩa vũ trang | Giáo trình LSĐ CSVN tr.45 |
+| 2 | **C** | Giáo dục lý tưởng, truyền thống đấu tranh của Đảng, bồi đắp niềm tin vào sự lãnh đạo của Đảng | Giáo trình LSĐ CSVN tr.4–5 |
+| 3 | **A** | Hội Việt Nam Cách mạng Thanh niên | Giáo trình LSĐ CSVN tr.25–26 |
+| 4 | **D** | Tập trung, thống nhất và kịp thời | Giáo trình LSĐ CSVN tr.52 (trùng seb1908 câu 11) |
+| 5 | **A** | Có sự tham gia vào đời sống chính trị, kinh tế của chính quyền thực dân Pháp | Giáo trình LSĐ CSVN tr.17 (trùng seb1907 câu 21) |
+| 6 | **A** | Giải phóng dân tộc và thành lập nước Việt Nam Dân chủ Cộng hòa | Giáo trình LSĐ CSVN tr.58 |
+| 7 | **A** | Quân Pháp ở Việt Nam bộc lộ rõ thái độ bội ước, quyết tâm muốn xâm lược nước ta một lần nữa | Giáo trình LSĐ CSVN tr.69–70 |
+| 8 | **C** | Cách mạng dân tộc dân chủ | Giáo trình LSĐ CSVN tr.28 |
+| 9 | **D** | Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh | Giáo trình LSĐ CSVN tr.5 (trùng sebpt2 câu 21) |
+| 10 | **A** | Thiên về đấu tranh giai cấp và coi nhẹ dân tộc | Giáo trình LSĐ CSVN tr.35 (trùng sebpt2 câu 24) |
+| 11 | **A** | Sự ủng hộ của Quốc tế Cộng sản và ảnh hưởng của Cách mạng Tháng Mười Nga | Giáo trình LSĐ CSVN tr.15 (trùng pt1 câu 2) |
+| 12 | **C** | Quân Nhật | Giáo trình LSĐ CSVN tr.48 |
+| 13 | **B** | Phương pháp làm việc nhóm | Giáo trình LSĐ CSVN tr.9 (trùng pt1 câu 8) |
+| 14 | **B** | Hệ thống tổ chức bị phá vỡ, nhiều cán bộ lãnh đạo hy sinh | Giáo trình LSĐ CSVN tr.36–37 (trùng seb1907 câu 24) |
+| 15 | **D** | Bắt người dân nhổ lúa, trồng đay lấy nguyên liệu phục vụ chiến tranh | Kiến thức lịch sử (giáo trình tr.48–50) |
+| 16 | **B** | Kết hợp chặt chẽ và giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ cơ bản vừa kháng chiến vừa kiến quốc | Giáo trình LSĐ CSVN tr.85–86 |
+| 17 | **B** | Rút quân khỏi Việt Nam, tạo thế xoay chuyển có lợi cho cách mạng | Giáo trình LSĐ CSVN tr.112 (trùng seb1908 câu 23) |
+| 18 | **D** | Hội nghị lần thứ nhất Ban Chấp hành Trung ương lâm thời | Giáo trình LSĐ CSVN tr.33 |
+| 19 | **D** | Do chủ quan, giáo điều, không xuất phát từ tình hình thực tiễn ở nông thôn miền Bắc sau ngày giải phóng | Giáo trình LSĐ CSVN tr.89 (trùng pt1 câu 18) |
+| 20 | **A** | Công nhân và nông dân | Giáo trình LSĐ CSVN tr.32–33 |
+| 21 | **D** | Hạnh phúc, tự do | Kiến thức lịch sử (giáo trình không trích câu này) (trùng seb1907 câu 11) |
+| 22 | **B** | Để nhận thức tiến trình cách mạng do Đảng Cộng sản Việt Nam lãnh đạo | Giáo trình LSĐ CSVN tr.7 |
+| 23 | **D** | Phổ thông đầu phiếu | Giáo trình LSĐ CSVN tr.64 (trùng seb1904 câu 4) |
+| 24 | **C** | Củng cố lực lượng, kiên quyết đẩy lùi cuộc tấn công của quân Pháp | Kiến thức lịch sử (giáo trình tr.65–66) |
+| 25 | **A** | Triệt để lợi dụng mâu thuẫn kẻ thù, hòa hoãn, nhân nhượng có nguyên tắc với quân Tưởng | Giáo trình LSĐ CSVN tr.65–66 |
+| 26 | **B** | Hiệp định sơ bộ | Giáo trình LSĐ CSVN tr.68 |
+| 27 | **C** | Tuyên truyền và huấn luyện cán bộ cách mạng theo tư tưởng Mác – Lênin | Giáo trình LSĐ CSVN tr.24 (trùng pt1 câu 6) |
+| 28 | **B** | Được hoàn toàn giải phóng, phát triển theo con đường xã hội chủ nghĩa | Giáo trình LSĐ CSVN tr.88 |
+| 29 | **A** | Không có đường lối rõ ràng dẫn đến thất bại và bị thực dân Pháp đàn áp một cách nặng nề | Giáo trình LSĐ CSVN tr.20 |
+| 30 | **D** | Đường Kách mệnh (1927) | Giáo trình LSĐ CSVN tr.22–23 (trùng seb1907 câu 18) |
+
+## SEB · SE1805
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **C** | Tôn Đức Thắng | Giáo trình LSĐ CSVN tr.18 |
+| 2 | **D** | Gây dựng một đoàn thể bí mật, có kỷ luật nghiêm ngặt, cứng như sắt, vững như đồng | Giáo trình LSĐ CSVN tr.37 |
+| 3 | **B** | Hơn 20 vạn quân đội | Giáo trình LSĐ CSVN tr.62 |
+| 4 | **C** | Về xây dựng lực lượng cách mạng trên cơ sở liên minh công - nông, chỉ cần khơi dậy tinh thần công - nông | Giáo trình LSĐ CSVN tr.59 (trùng pt2 câu 15) |
+| 5 | **D** | Xã hội dân chủ nhân dân, một phần thuộc địa và nửa phong kiến | Giáo trình LSĐ CSVN tr.78 |
+| 6 | **D** | Kết hợp đấu tranh chính trị với đấu tranh quân sự, tiến tới khởi nghĩa vũ trang giành chính quyền về tay nhân dân | Giáo trình LSĐ CSVN tr.93 |
+| 7 | **A** | Mâu thuẫn giai cấp | Giáo trình LSĐ CSVN tr.33–35 |
+| 8 | **C** | Phan Châu Trinh | Giáo trình LSĐ CSVN tr.19 |
+| 9 | **A** | Ngày 8/5/1954 | Kiến thức lịch sử (giáo trình tr.84–85) |
+| 10 | **A** | Quân đội Pháp | Giáo trình LSĐ CSVN tr.63 |
+| 11 | **C** | Ngày 10/10/1954 | Giáo trình LSĐ CSVN tr.89 |
+| 12 | **C** | Nguyễn Ái Quốc | Giáo trình LSĐ CSVN tr.43 |
+| 13 | **A** | V.I. Lênin | Giáo trình LSĐ CSVN tr.15 |
+| 14 | **B** | Cách mạng ruộng đất | Giáo trình LSĐ CSVN tr.43 |
+| 15 | **B** | Tháng 10/1961 | Giáo trình LSĐ CSVN tr.99 |
+| 16 | **D** | Đại hội II của Quốc tế Cộng sản | Giáo trình LSĐ CSVN tr.15 (trùng pt2 câu 9) |
+| 17 | **A** | “luyện quân lập công” và “rèn cán, chỉnh quân” | Giáo trình LSĐ CSVN tr.75 |
+| 18 | **A** | Bầu cử Quốc hội | Giáo trình LSĐ CSVN tr.63 |
+| 19 | **A** | Tập trung đấu tranh chống xâm lược, hoàn thành công cuộc giải phóng dân tộc | Giáo trình LSĐ CSVN tr.78 |
+| 20 | **B** | Chưa làm cách mạng ruộng đất | Giáo trình LSĐ CSVN tr.57–58 (trùng pt2 câu 12) |
+
+## SEB · Lớp 199
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **C** | Ngân khố nhà nước trống rỗng | Giáo trình LSĐ CSVN tr.62 |
+| 2 | **C** | Giải phóng dân tộc | Giáo trình LSĐ CSVN tr.17–20 (trùng sebpt2 câu 1) |
+| 3 | **D** | Không có sự lãnh đạo của một giai cấp tiên tiến với lý luận cách mạng khoa học | Giáo trình LSĐ CSVN tr.20 |
+| 4 | **D** | Chính cương vắn tắt và Sách lược vắn tắt | Giáo trình LSĐ CSVN tr.27–28 |
+| 5 | **D** | Do chủ quan, giáo điều, không xuất phát từ tình hình thực tiễn ở nông thôn miền Bắc sau ngày giải phóng | Giáo trình LSĐ CSVN tr.89 (trùng pt1 câu 18) |
+| 6 | **D** | Thực dân Pháp | Giáo trình LSĐ CSVN tr.63 (trùng seb1908 câu 22) |
+| 7 | **A** | Khẳng định vai trò lãnh đạo của Đảng và tinh thần đấu tranh của quần chúng | Giáo trình LSĐ CSVN tr.33 |
+| 8 | **C** | Chức năng nhận thức, giáo dục, dự báo và phê phán | Giáo trình LSĐ CSVN tr.4–5 (trùng seb1907 câu 10) |
+| 9 | **A** | Đông Dương đại hội - nơi tập hợp yêu cầu cải thiện dân sinh, dân chủ | Giáo trình LSĐ CSVN tr.39–40 |
+| 10 | **B** | Rút quân khỏi Việt Nam, tạo thế xoay chuyển có lợi cho cách mạng | Giáo trình LSĐ CSVN tr.112 (trùng seb1908 câu 23) |
+| 11 | **B** | Bỏ phiếu tán thành việc gia nhập Quốc tế III và tham gia thành lập Đảng Cộng sản Pháp | Giáo trình LSĐ CSVN tr.21 (trùng seb1907 câu 23) |
+| 12 | **B** | Tập trung dân chủ | Giáo trình LSĐ CSVN tr.1 |
+| 13 | **A** | Tháng 12 năm 1944 | Giáo trình LSĐ CSVN tr.47 |
+| 14 | **B** | Công nhân - nông dân | Giáo trình LSĐ CSVN tr.34 |
+| 15 | **D** | Võ Nguyên Giáp | Giáo trình LSĐ CSVN tr.83 |
+| 16 | **C** | Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử | Giáo trình LSĐ CSVN tr.7 (trùng sebpt2 câu 20) |
+| 17 | **C** | Làm rõ kinh nghiệm, bài học, quy luật phát triển của cách mạng Việt Nam | Giáo trình LSĐ CSVN tr.6–9 (trùng pt1 câu 22) |
+| 18 | **D** | Công nhân và nông dân | Giáo trình LSĐ CSVN tr.29 (trùng seb1904 câu 11) |
+| 19 | **A** | Thà chết tự do còn hơn sống nô lệ | Kiến thức lịch sử (giáo trình tr.65) |
+| 20 | **C** | 1946 - 1954 | Giáo trình LSĐ CSVN tr.70–90 (trùng pt1 câu 29) |
+| 21 | **B** | Sự đầu hàng vô điều kiện của phát-xít Nhật | Giáo trình LSĐ CSVN tr.52 |
+| 22 | **A** | 1945 - 11/8/1945 | Giáo trình LSĐ CSVN tr.52 (trùng seb1907 câu 30) |
+| 23 | **A** | Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử | Giáo trình LSĐ CSVN tr.1–2 (trùng seb1907 câu 17) |
+| 24 | **A** | Công nhân, nông dân, tiểu tư sản và tư sản dân tộc | Giáo trình LSĐ CSVN tr.78 (trùng sebpt2 câu 25) |
+| 25 | **B** | Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản | Giáo trình LSĐ CSVN tr.28 |
+
+## SEB · MC1804
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **A** | Nhiệm vụ của cả dân tộc | Giáo trình LSĐ CSVN tr.101–102 (trùng pt2 câu 1) |
+| 2 | **A** | Công nhân | Giáo trình LSĐ CSVN tr.17 |
+| 3 | **A** | Khôi phục kinh tế, hàn gắn vết thương chiến tranh, đòi thi hành Hiệp định Giơnevơ | Giáo trình LSĐ CSVN tr.88, 92 |
+| 4 | **C** | Tân Trào | Giáo trình LSĐ CSVN tr.53 |
+| 5 | **B** | Giữ vai trò quyết định nhất đối với sự phát triển của cách mạng cả nước | Giáo trình LSĐ CSVN tr.95 |
+| 6 | **D** | Đại hội II của Quốc tế Cộng sản | Giáo trình LSĐ CSVN tr.15 (trùng pt2 câu 9) |
+| 7 | **D** | Nhà tù Côn Đảo | Kiến thức lịch sử (giáo trình không nêu) |
+| 8 | **D** | Một trận địa cách mạng | Giáo trình LSĐ CSVN tr.47 (trùng pt2 câu 7) |
+| 9 | **A** | Phạm Văn Đồng | Kiến thức lịch sử (giáo trình tr.69) |
+| 10 | **B** | Chống Pháp | Giáo trình LSĐ CSVN tr.72 |
+| 11 | **D** | 30/8/1945 | Giáo trình LSĐ CSVN tr.55 |
+| 12 | **D** | 27/01/1973 | Giáo trình LSĐ CSVN tr.112 |
+| 13 | **C** | Đánh đổ phong kiến | Giáo trình LSĐ CSVN tr.38–39 |
+| 14 | **D** | Gây dựng một đoàn thể bí mật, có kỷ luật nghiêm ngặt, cứng như sắt, vững như đồng | Giáo trình LSĐ CSVN tr.37 (trùng seb1805 câu 2) |
+| 15 | **A** | Trưởng Tiểu ban Nghiên cứu về Đông Dương | Giáo trình LSĐ CSVN tr.22 |
+| 16 | **B** | Nhật đảo chính Pháp | Giáo trình LSĐ CSVN tr.49 (trùng pt2 câu 5) |
+| 17 | **A** | Tôn Đức Thắng | Giáo trình LSĐ CSVN tr.108 |
+| 18 | **A** | Cải cách ruộng đất và chỉnh đốn tổ chức, công khai tự phê bình trước nhân dân | Giáo trình LSĐ CSVN tr.90 |
+| 19 | **C** | Một Đảng lãnh đạo hai cuộc cách mạng khác nhau, hai miền đất nước có hai chế độ chính trị khác nhau | Giáo trình LSĐ CSVN tr.88 |
+| 20 | **A** | Việt Bắc | Giáo trình LSĐ CSVN tr.74 |
+
+## SEB · SE1901-NET
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **B** | Quốc dân Đại hội | Giáo trình LSĐ CSVN tr.53 (trùng pt1 câu 1) |
+| 2 | **C** | Từ một nền kinh tế nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn tư bản chủ nghĩa | Giáo trình LSĐ CSVN tr.95–96 |
+| 3 | **A** | Thống nhất các tổ chức cộng sản | Giáo trình LSĐ CSVN tr.26 |
+| 4 | **B** | Bỏ phiếu tán thành việc gia nhập Quốc tế III và tham gia thành lập Đảng Cộng sản Pháp | Giáo trình LSĐ CSVN tr.21 (trùng seb1907 câu 23) |
+| 5 | **A** | Được rèn luyện qua thực tiễn đấu tranh dân chủ, trở thành nòng cốt cho các phong trào sau | Giáo trình LSĐ CSVN tr.42 |
+| 6 | **C** | Củng cố lực lượng, kiên quyết đẩy lùi cuộc tấn công của quân Pháp | Kiến thức lịch sử (giáo trình tr.65–66) (trùng sebpt2b câu 24) |
+| 7 | **B** | Để nhận thức tiến trình cách mạng do Đảng Cộng sản Việt Nam lãnh đạo | Giáo trình LSĐ CSVN tr.7 (trùng sebpt2b câu 22) |
+| 8 | **B** | Rút quân khỏi Việt Nam, tạo thế xoay chuyển có lợi cho cách mạng | Giáo trình LSĐ CSVN tr.112 (trùng seb1908 câu 23) |
+| 9 | **A** | Pháo đài không thể công phá | Giáo trình LSĐ CSVN tr.82–83 |
+| 10 | **C** | Đảng Lao động Việt Nam | Giáo trình LSĐ CSVN tr.78 |
+| 11 | **A** | Giải phóng dân tộc | Giáo trình LSĐ CSVN tr.43–45 (trùng pt1 câu 24) |
+| 12 | **A** | Có sự tham gia vào đời sống chính trị, kinh tế của chính quyền thực dân Pháp | Giáo trình LSĐ CSVN tr.17 (trùng seb1907 câu 21) |
+| 13 | **B** | Báo hiệu sự thắng lợi của nhân dân các dân tộc bị áp bức, sự sụp đổ của chủ nghĩa thực dân | Giáo trình LSĐ CSVN tr.85 (trùng pt1 câu 15) |
+| 14 | **B** | Khắc phục và bỏ ngay những thói hư, tật xấu | Giáo trình LSĐ CSVN tr.62–64 (trùng pt1 câu 4) |
+| 15 | **D** | Khẳng định, chứng minh giá trị khoa học của những mục tiêu chiến lược và sách lược cách mạng mà Đảng đề ra trong cương lĩnh | Giáo trình LSĐ CSVN tr.5 (trùng sebpt2 câu 21) |
+| 16 | **B** | Mặt trận Việt Minh | Giáo trình LSĐ CSVN tr.44–45 |
+| 17 | **B** | Là cơ sở quan trọng chuẩn bị về tổ chức, lực lượng và kinh nghiệm cho tổng khởi nghĩa sau này | Giáo trình LSĐ CSVN tr.42 |
+| 18 | **A** | Sự ra đời, phát triển và hoạt động lãnh đạo của Đảng qua các thời kỳ lịch sử | Giáo trình LSĐ CSVN tr.1–2 (trùng seb1907 câu 17) |
+| 19 | **B** | Tiêu diệt tay sai, thúc đẩy nhanh quân Tưởng về nước | Giáo trình LSĐ CSVN tr.68 |
+| 20 | **A** | Đông Dương đại hội - nơi tập hợp yêu cầu cải thiện dân sinh, dân chủ | Giáo trình LSĐ CSVN tr.39–40 (trùng seb199 câu 9) |
+| 21 | **B** | Đông Dương Cộng sản Đảng | Ngân hàng đề FE (trùng main câu qf9d5e73) |
+| 22 | **D** | Hồ Chí Minh | Giáo trình LSĐ CSVN tr.114 |
+| 23 | **A** | Chiến tranh thế giới thứ hai bùng nổ | Giáo trình LSĐ CSVN tr.42–43 (trùng seb1904 câu 6) |
+| 24 | **B** | Được hoàn toàn giải phóng, phát triển theo con đường xã hội chủ nghĩa | Giáo trình LSĐ CSVN tr.88 (trùng sebpt2b câu 28) |
+| 25 | **B** | Người cùng khổ | Giáo trình LSĐ CSVN tr.22 |
+| 26 | **B** | Mở rộng mặt trận đoàn kết dân tộc và giành được một số quyền lợi dân sinh cụ thể | Giáo trình LSĐ CSVN tr.42 |
+| 27 | **D** | Bản án chế độ thực dân Pháp | Kiến thức lịch sử (giáo trình không nêu) (trùng pt1 câu 3) |
+| 28 | **C** | Một cuộc cách mạng dân tộc dân chủ nhân dân | Giáo trình LSĐ CSVN tr.56–57 (trùng seb1904 câu 12) |
+| 29 | **A** | Thà chết tự do còn hơn sống nô lệ | Kiến thức lịch sử (giáo trình tr.65) (trùng seb199 câu 19) |
+| 30 | **B** | Sự lãnh đạo của Đảng | Giáo trình LSĐ CSVN tr.56 |
+
+## SEB · BA1807
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **C** | Vấn đề Đảng Cộng sản | Giáo trình LSĐ CSVN tr.23 |
+| 2 | **A** | Lý Tự Trọng | Kiến thức lịch sử (giáo trình không nêu) |
+| 3 | **A** | Tự do cạnh tranh sang giai đoạn độc quyền | Giáo trình LSĐ CSVN tr.14 |
+| 4 | **A** | Trịnh Đình Cửu | Kiến thức lịch sử (giáo trình tr.28 không nêu tên) |
+| 5 | **C** | Đường cách mệnh | Giáo trình LSĐ CSVN tr.22–23 |
+| 6 | **B** | Cải cách | Giáo trình LSĐ CSVN tr.19 |
+| 7 | **C** | 4 văn kiện | Giáo trình LSĐ CSVN tr.27 |
+| 8 | **A** | Có 4 đại biểu | Giáo trình LSĐ CSVN tr.27 |
+| 9 | **D** | Dân tộc/thuộc địa | Giáo trình LSĐ CSVN tr.15 |
+| 10 | **A** | Nguyễn Văn Cừ | Kiến thức lịch sử (giáo trình tr.41) |
+| 11 | **D** | Đảng Cộng sản Việt Nam | Giáo trình LSĐ CSVN tr.27 |
+| 12 | **A** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.16 |
+| 13 | **B** | 5 giai cấp | Giáo trình LSĐ CSVN tr.17 |
+| 14 | **D** | Quốc tế Cộng sản | Giáo trình LSĐ CSVN tr.15 |
+| 15 | **B** | Tôn Thất Thuyết và vua Hàm Nghi | Giáo trình LSĐ CSVN tr.18 |
+| 16 | **B** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.26 |
+| 17 | **D** | Nguyễn Văn Cừ | Giáo trình LSĐ CSVN tr.41 |
+| 18 | **B** | Ngày 24/2/1930 | Giáo trình LSĐ CSVN tr.28 |
+| 19 | **B** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.1–2 |
+| 20 | **B** | Ba nhận định trên đúng | Giáo trình LSĐ CSVN tr.31 |
+| 21 | **A** ⚠️ chưa chắc | Quyền lực thuộc về tay Toàn quyền Đông Dương | Giáo trình LSĐ CSVN tr.16 |
+| 22 | **A** | Khuynh hướng phong kiến | Giáo trình LSĐ CSVN tr.18 |
+| 23 | **D** | Nguyễn Ái Quốc | Kiến thức lịch sử (Đường Kách mệnh, 1927) |
+| 24 | **A** | Năm 1927 | Giáo trình LSĐ CSVN tr.22–23 |
+| 25 | **B** | Cách mạng Tháng 10 Nga năm 1917 | Giáo trình LSĐ CSVN tr.15 |
+
 ## Câu chưa chắc
 
 - Progress Test 1 câu 12: Giáo trình ghi nhiệm vụ là đánh đổ đế quốc Pháp và tay sai, giành độc lập hoàn toàn. Không phương án nào chép đúng câu này; B gần nhất vì có vế chống phát xít, đế quốc và tay sai. A, C, D chắc chắn sai.
 - Progress Test 1 câu 28: Bài học thứ nhất trong giáo trình (giương cao ngọn cờ giải phóng dân tộc) không có trong các phương án. D ứng với bài học “xây dựng lực lượng trên cơ sở liên minh công nông” xếp ngay sau đó, nên là phương án gần nhất.
 - SEB · MKT1908 câu 16: A và C cùng chỉ Ma Cao, có lẽ đề lỗi. App chấm C vì giáo trình ghi đầy đủ “Ma Cao (Trung Quốc)”; nếu đi thi gặp lại thì chọn phương án ghi đầy đủ.
+- SEB · GD1904 câu 28: Nghị quyết nêu “tập hợp mọi lực lượng dân tộc, dân chủ, hòa bình, thống nhất, độc lập”, không có vế “lật đổ chính quyền”. D gần nhất với nhiệm vụ này; A chỉ ứng với vế “đòi thi hành Hiệp định”.
+- SEB · BA1807 câu 21: Nhiều đề dùng phương án “Ba nhận định trên đúng” làm đáp án, nhưng ở đây vế B (chính sách chia để trị) không trả lời được câu hỏi “thâu tóm bởi ai”. App chấm A (Toàn quyền Đông Dương); nếu đi thi gặp lại thì cân nhắc C.
