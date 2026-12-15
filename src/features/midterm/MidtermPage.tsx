@@ -20,7 +20,7 @@ export function MidtermPage() {
     <div>
       <header className="mb-5 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="eyebrow mb-1">Progress test, đề SEB & quiz Coursera · không tính vào điểm thành thạo</p>
+          <p className="eyebrow mb-1">Progress test, đề SEB, quiz Coursera & đề AI tạo · không tính vào điểm thành thạo</p>
           <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">Đề giữa kỳ</h1>
           <p className="mt-1 text-sm text-ink-soft">
             Đáp án đối chiếu giáo trình 2021, mỗi câu có giải thích và nguồn (số trang giáo trình nếu có). Câu trùng giữa các đề được gộp, làm đúng ở đề này thì đề kia cũng tính.

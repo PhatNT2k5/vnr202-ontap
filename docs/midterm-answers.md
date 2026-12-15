@@ -402,6 +402,61 @@ Sinh từ `scripts/data/midterm.json` bằng `scripts/build_midterm.py`. Đừng
 | 19 | **D** | Độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Tổ quốc | Coursera VNR202, Final quiz |
 | 20 | **B** | Kinh tế tư nhân | Coursera VNR202, Final quiz |
 
+## Đề AI tạo · Lịch sử Trắc nghiệm
+
+| Câu | Đáp án | Nội dung đáp án | Nguồn |
+|---|---|---|---|
+| 1 | **A** | Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 và sự thành lập Quốc tế Cộng sản năm 1919. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.15) |
+| 2 | **D** | Phá vỡ khối đoàn kết cộng đồng quốc gia dân tộc của nhân dân Việt Nam. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.15) |
+| 3 | **C** | Biến Đông Dương thành thị trường tiêu thụ hàng hóa của chính quốc, vơ vét tài nguyên và bóc lột lao động rẻ mạt. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.16) |
+| 4 | **A** | Một bộ phận câu kết làm tay sai cho Pháp, một bộ phận nêu cao tinh thần dân tộc chống Pháp, một số lãnh đạo nông dân hoặc chuyển sang kinh doanh tư bản. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.16) |
+| 5 | **D** | Chủ yếu xuất thân từ nông dân, lực lượng còn nhỏ bé nhưng sớm tiếp thu tư tưởng tiên tiến và nhanh chóng phát triển từ "tự phát" đến "tự giác". | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.17) |
+| 6 | **C** | Do địa vị kinh tế bấp bênh, thái độ hay dao động và thiếu tính kiên định. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.17) |
+| 7 | **C** | Mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp và phong kiến phản động. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.17) |
+| 8 | **C** | Tính chất hấp tấp tiểu tư sản, hăng hái nhất thời và nền tảng không vững chắc, non yếu của phong trào tư sản. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.20) |
+| 9 | **B** | Thiếu đường lối chính trị đúng đắn, thiếu tổ chức vững mạnh để tập hợp toàn dân và chưa xác định được phương pháp đấu tranh thích hợp. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.20) |
+| 10 | **D** | Cách mạng giải phóng dân tộc ở thuộc địa không phụ thuộc vào chính quốc mà có thể giành thắng lợi trước, góp phần thúc đẩy cách mạng ở chính quốc. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.23) |
+| 11 | **B** | Truyền bá tư tưởng vô sản vào phong trào công nhân, rèn luyện cán bộ và xây dựng tổ chức của công nhân. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.23) |
+| 12 | **C** | Là tổ chức tiền thân trực tiếp truyền bá chủ nghĩa Mác-Lênin vào Việt Nam và chuẩn bị về tổ chức cho việc thành lập chính đảng của giai cấp công nhân. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.23) |
+| 13 | **A** | Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.25) |
+| 14 | **A** | Phải nhanh chóng thống nhất các tổ chức cộng sản thành một chính đảng duy nhất để khắc phục tình trạng phân tán lực lượng. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.26) |
+| 15 | **A** | Bỏ mọi thành kiến xung đột cũ, thành thật hợp tác để thống nhất các nhóm cộng sản Đông Dương. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.27) |
+| 16 | **B** | Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.28) |
+| 17 | **A** | Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.28) |
+| 18 | **ACD** | Thâu hết sản nghiệp lớn của tư bản đế quốc Pháp để giao cho Chính phủ công nông binh quản lý.; Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo và bỏ sưu thuế cho dân cày nghèo.; Dân chúng được tự do tổ chức, nam nữ bình quyền và phổ thông giáo dục theo công nông hóa. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.29) |
+| 19 | **C** | Phải lợi dụng, ít lâu mới làm cho họ đứng trung lập. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.29) |
+| 20 | **D** | Chấm dứt sự khủng hoảng bế tắc về đường lối cứu nước, đưa cách mạng Việt Nam sang bước ngoặt vĩ đại gắn liền với cách mạng vô sản thế giới. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.30) |
+| 21 | **C** | Tác động của cuộc khủng hoảng kinh tế 1929-1933 kết hợp với chính sách tăng cường bóc lột và chiến dịch khủng bố trắng của thực dân Pháp. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.31) |
+| 22 | **D** | Các ủy ban tự quản theo kiểu Xô viết do ban chấp hành nông hội ở thôn, xã thực hiện dưới sự lãnh đạo của tổ chức đảng. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.32) |
+| 23 | **D** | Không nêu rõ mâu thuẫn chủ yếu của xã hội thuộc địa, không nhấn mạnh nhiệm vụ giải phóng dân tộc mà nặng về đấu tranh giai cấp và cách mạng ruộng đất. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.33) |
+| 24 | **A** | Là chủ trương mới nhằm xây dựng tổ chức mặt trận đầu tiên để tập hợp, đoàn kết các giai cấp, tầng lớp dân tộc chống đế quốc. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.34) |
+| 25 | **C** | Khẳng định vai trò lãnh đạo và vị thế trưởng thành của Đảng trong phong trào cách mạng Đông Dương. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.36) |
+| 26 | **A** | Bí mật lập chi bộ, tổ chức học văn hóa, huấn luyện lý luận Mác-Lênin, dịch tài liệu và ra báo chí bí mật để đấu tranh tư tưởng. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.36) |
+| 27 | **B** | Chưa đặt nhiệm vụ giải phóng dân tộc lên hàng đầu và chưa đề ra chủ trương chiến lược tập hợp lực lượng toàn dân tộc. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.37) |
+| 28 | **A** | Thẳng thắn chỉ rõ sai lầm, khuyết điểm và nêu bài học về tự phê bình, phê bình nhằm nâng cao năng lực lãnh đạo của Đảng. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.41) |
+| 29 | **ABD** | Xây dựng mặt trận thống nhất rộng rãi phù hợp với nhiệm vụ chính trị để phân hóa và cô lập kẻ thù nguy hiểm nhất.; Kết hợp linh hoạt các hình thức tổ chức bí mật và công khai cùng các phương pháp đấu tranh nghị trường, báo chí, bãi công.; Giải quyết đúng đắn mối quan hệ giữa mục tiêu chiến lược lâu dài và mục tiêu cụ thể trước mắt. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.41) |
+| 30 | **B** | Đứng trên lập trường giải phóng dân tộc, lấy quyền lợi dân tộc làm tối cao, tập trung đánh đổ đế quốc Pháp và tay sai. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.43) |
+| 31 | **A** | Vẫn còn trăn trở và cho rằng cách mạng phản đế và cách mạng thổ địa phải đồng thời tiến, chưa thật dứt khoát đặt giải phóng dân tộc lên hàng đầu. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.43) |
+| 32 | **BCD** | Khẳng định dứt khoát chủ trương thay đổi chiến lược: chưa làm cách mạng tư sản dân quyền mà làm cách mạng giải phóng dân tộc.; Nhấn mạnh mâu thuẫn chủ yếu cấp bách là mâu thuẫn giữa dân tộc Việt Nam với đế quốc phát xít Pháp-Nhật.; Giải quyết vấn đề dân tộc trong khuôn khổ từng nước ở Đông Dương, thực hiện chính sách "dân tộc tự quyết". | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.44) |
+| 33 | **D** | Việt Nam giải phóng quân. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.50) |
+| 34 | **A** | Thổi bùng ngọn lửa căm thù trong nhân dân và phát động quần chúng vùng dậy với khí thế cách mạng hừng hực tiến tới tổng khởi nghĩa. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.50) |
+| 35 | **ACD** | Hệ thống xã hội chủ nghĩa hình thành với Liên Xô là thành trì; phong trào giải phóng dân tộc ở châu Á, châu Phi, Mỹ Latinh dâng cao.; Việt Nam trở thành quốc gia độc lập, nhân dân từ thân phận nô lệ trở thành chủ nhân của chế độ dân chủ mới.; Đảng Cộng sản trở thành Đảng cầm quyền, Chủ tịch Hồ Chí Minh là trung tâm của khối đại đoàn kết toàn dân. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.61) |
+| 36 | **B** | Âm mưu và hành động quay trở lại thống trị Việt Nam một lần nữa của thực dân Pháp. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.62) |
+| 37 | **B** | Hơn 20 vạn quân Tưởng Giới Thạch ở Bắc vĩ tuyến 16, 2 vạn quân Anh-Ấn ở phía Nam cùng 6 vạn quân Nhật chưa được giải giáp. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.62) |
+| 38 | **A** | Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.63) |
+| 39 | **C** | Kẻ thù chính là thực dân Pháp xâm lược; khẩu hiệu là "Dân tộc trên hết, Tổ quốc trên hết". | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.63) |
+| 40 | **C** | Làm cho nước mình ít kẻ thù và nhiều bạn đồng minh hơn hết: với Tàu Tưởng thì "Hoa-Việt thân thiện", với Pháp thì "độc lập về chính trị, nhân nhượng về kinh tế". | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.63) |
+| 41 | **A** | Nghiêm khắc kiểm điểm sai lầm, công khai tự phê bình trước nhân dân, thi hành kỷ luật cán bộ liên quan và chỉ đạo công tác sửa sai. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.90) |
+| 42 | **D** | Phát triển kinh tế, văn hóa và cải tạo xã hội chủ nghĩa để xây dựng, củng cố miền Bắc thành cơ sở vững mạnh cho đấu tranh thống nhất nước nhà. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.90) |
+| 43 | **ABD** | Tự nguyện.; Cùng có lợi.; Quản lý dân chủ. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.90) |
+| 44 | **A** | Vẫn coi họ là thành viên Mặt trận Tổ quốc; không tịch thu tư liệu sản xuất mà dùng chính sách chuộc lại thông qua công tư hợp doanh. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.90) |
+| 45 | **D** | Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công, từ khởi nghĩa từng phần sang chiến tranh cách mạng. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.93) |
+| 46 | **C** | Thực hiện đồng thời hai chiến lược cách mạng khác nhau ở hai miền nhằm mục tiêu chung là giải phóng miền Nam, hòa bình, thống nhất đất nước. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.94) |
+| 47 | **C** | Cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò quyết định nhất; cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò quyết định trực tiếp. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.94) |
+| 48 | **C** | Làm phá sản chiến lược "Chiến tranh cục bộ" của Mỹ, buộc Mỹ phải chấp nhận đàm phán với Việt Nam tại Hội nghị Paris. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.107) |
+| 49 | **C** | Không kiểm điểm, rút kinh nghiệm kịp thời, đánh giá chưa đúng tương quan lực lượng và tiếp tục mở các đợt tiến công vào đô thị khi đã mất yếu tố bất ngờ. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.107) |
+| 50 | **BC** | Có thời điểm đánh giá so sánh lực lượng giữa ta và địch chưa thật đầy đủ.; Còn có những biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội ở miền Bắc. | Đề AI tạo “Lịch sử Trắc nghiệm” (giáo trình tr.116) |
+
 ## Câu chưa chắc
 
 - Progress Test 1 câu 12: Giáo trình ghi nhiệm vụ là đánh đổ đế quốc Pháp và tay sai, giành độc lập hoàn toàn. Không phương án nào chép đúng câu này; B gần nhất vì có vế chống phát xít, đế quốc và tay sai. A, C, D chắc chắn sai.
