@@ -49,7 +49,8 @@ export function ExplanationPanel({ question, picked, data, open, onToggle }: Pro
             </p>
           ))}
           <p className="text-ink">
-            <strong className="text-good">Đáp án đúng: {answerText}.</strong> {why ?? ''}
+            {/* The open panel below already repeats the "why" text, so skip it here. */}
+            <strong className="text-good">Đáp án đúng: {answerText}.</strong> {open ? '' : (why ?? '')}
           </p>
         </section>
       )}

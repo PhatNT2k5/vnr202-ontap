@@ -95,7 +95,7 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
   const [init] = useState(() => initSession(req, fresh))
   const [session, setSession] = useState<SavedSession | null>(init.session)
   const [pending, setPending] = useState<Letter[]>([])
-  const [explainOpen, setExplainOpen] = useState(false)
+  const [explainOpen, setExplainOpen] = useState(true)
   const [imageOpen, setImageOpen] = useState(false)
   const [confirmOpen, setConfirmOpen] = useState(false)
   const [roundDone, setRoundDone] = useState(false)
@@ -179,7 +179,7 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
       window.clearTimeout(autoTimer.current)
       const index = Math.max(0, Math.min(questions.length - 1, i))
       setPending([])
-      setExplainOpen(false)
+      setExplainOpen(true)
       commit({ ...session, index })
     },
     [commit, questions.length, session],
@@ -216,7 +216,7 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
       const updated = { ...session, answers: { ...session.answers, [q.id]: letters }, firstAnswers }
       commit(updated)
       setPending([])
-      setExplainOpen(false)
+      setExplainOpen(true)
       const c = nextCombo(comboRef.current, correct)
       comboRef.current = c
       setCombo(c)
@@ -232,7 +232,7 @@ function QuizRunner({ req, fresh, onRestart }: { req: QuizRequest; fresh: boolea
             if (canResume) progressStore.getState().saveSession(moved)
             return moved
           })
-          setExplainOpen(false)
+          setExplainOpen(true)
         }, autoNext.delay)
       }
     },
